@@ -5,14 +5,11 @@ const JUMP_VELOCITY = -600.0
 const GRAVITY = 980.0
 const FALL_LIMIT = 900.0   # si Bingo descend plus bas que ça (position Y du monde), il meurt
 const RESPAWN_DELAY = 0.8  # durée de l'animation de mort avant de réapparaître
-
+const MENU_SCENE := "res://scenes/main_menu.tscn"
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
-var spawn_position: Vector2
-var is_dead := false
 
-func _ready() -> void:
-	spawn_position = global_position  # point de départ = point de réapparition
+var is_dead := false
 
 func _physics_process(delta: float) -> void:
 	if is_dead:
@@ -50,9 +47,4 @@ func die() -> void:
 	velocity = Vector2.ZERO
 	animated_sprite.play("Dead")
 	await get_tree().create_timer(RESPAWN_DELAY).timeout
-	respawn()
-
-func respawn() -> void:
-	global_position = spawn_position
-	velocity = Vector2.ZERO
-	is_dead = false
+	get_tree().change_scene_to_file(MENU_SCENE)

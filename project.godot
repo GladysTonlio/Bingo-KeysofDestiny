@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Bingo_Keys_of_Destiny"
-run/main_scene="uid://bkry2a3i5obep"
+run/main_scene="uid://c2f4n67kbb1la"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
