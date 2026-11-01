@@ -1,11 +1,53 @@
 extends Control
 
+const UITheme = preload("res://ui_theme.gd")
 const LEVEL_SCENE := "res://scenes/level_1.tscn"
 
+var _loading := false
+
 func _ready() -> void:
-	%Play.pressed.connect(_on_play_pressed)
-	%Quit.pressed.connect(get_tree().quit)
-	%Play.grab_focus()
+	theme = UITheme.create()
+	ResourceLoader.load_threaded_request(LEVEL_SCENE)   # préchargement pendant le menu
+	%OptionsPanel.visible = false
+	%MusicSlider.value = MusicPlayer.music_volume
+	%SfxSlider.value = MusicPlayer.sfx_volume
+	%PlayButton.pressed.connect(_on_play_pressed)
+	%OptionsButton.pressed.connect(_on_options_pressed)
+	%QuitButton.pressed.connect(get_tree().quit)
+	%BackButton.pressed.connect(_on_back_pressed)
+	%MusicSlider.value_changed.connect(MusicPlayer.set_music_volume)
+	%SfxSlider.value_changed.connect(_on_sfx_changed)
+	%PlayButton.grab_focus()
 
 func _on_play_pressed() -> void:
-	get_tree().change_scene_to_file(LEVEL_SCENE)
+	GameData.reset_all()
+	%PlayButton.disabled = true
+	%PlayButton.text = "Chargement..."
+	_loading = true
+
+func _process(_delta: float) -> void:
+	if not _loading:
+		return
+	var status := ResourceLoader.load_threaded_get_status(LEVEL_SCENE)
+	if status == ResourceLoader.THREAD_LOAD_LOADED:
+		_loading = false
+		get_tree().change_scene_to_packed(ResourceLoader.load_threaded_get(LEVEL_SCENE))
+	elif status == ResourceLoader.THREAD_LOAD_FAILED:
+		_loading = false
+		%PlayButton.disabled = false
+		%PlayButton.text = "Play"
+		push_error("Impossible de charger " + LEVEL_SCENE)
+
+func _on_sfx_changed(v: float) -> void:
+	MusicPlayer.set_sfx_volume(v)
+	MusicPlayer.play_sfx(preload("res://audio/sfx_click.wav"))
+
+func _on_options_pressed() -> void:
+	%MenuBox.visible = false
+	%OptionsPanel.visible = true
+	%BackButton.grab_focus()
+
+func _on_back_pressed() -> void:
+	%OptionsPanel.visible = false
+	%MenuBox.visible = true
+	%OptionsButton.grab_focus()

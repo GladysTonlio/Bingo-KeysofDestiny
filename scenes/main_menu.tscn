@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://c2f4n67kbb1la"]
 
 [ext_resource type="Script" uid="uid://csiryakeoqd2u" path="res://scenes/main_menu.gd" id="1_ekxnf"]
-[ext_resource type="Texture2D" uid="uid://dpx53kfdaoydq" path="res://assets/bg/BG.png" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://dpx53kfdaoydq" path="res://characters/assets/bg/BG.png" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://c4ufvsv63cwrk" path="res://characters/Idle (1).png" id="3_bqqt6"]
 
 [node name="MainMenu" type="Control" unique_id=1112943150]
 layout_mode = 3
@@ -27,7 +28,95 @@ texture = ExtResource("1_l6cm7")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1794235113]
+[node name="Shade" type="ColorRect" parent="." unique_id=675963011]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.039215688, 0.078431375, 0.4509804)
+
+[node name="BingoPreview" type="TextureRect" parent="." unique_id=32743498]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -542.0
+offset_right = 401.0
+offset_bottom = 58.0
+grow_vertical = 0
+pivot_offset = Vector2(70, 450)
+pivot_offset_ratio = Vector2(-400, 40)
+texture = ExtResource("3_bqqt6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MenuBox" type="VBoxContainer" parent="." unique_id=1794235113]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -257.0
+offset_right = 250.0
+offset_bottom = 257.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Title" type="Label" parent="MenuBox" unique_id=1393296748]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85882354, 0.3019608, 1)
+theme_override_font_sizes/font_size = 84
+text = "Bingo: "
+horizontal_alignment = 1
+
+[node name="Substitle" type="Label" parent="MenuBox" unique_id=776203915]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 1, 0.6509804, 1)
+theme_override_font_sizes/font_size = 56
+text = "Keys of Destiny"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="MenuBox" unique_id=956294090]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="MenuBox" unique_id=514788859]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+text = "Play"
+
+[node name="OptionsButton" type="Button" parent="MenuBox" unique_id=754819754]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+text = "Options"
+
+[node name="QuitButton" type="Button" parent="MenuBox" unique_id=2003880772]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+text = "Quit"
+
+[node name="Help" type="Label" parent="MenuBox" unique_id=1838338627]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "A / D ou ← / → : se déplacer • Espace : sauter"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OptionsPanel" type="PanelContainer" parent="." unique_id=395420416]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(520, 260)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -40,21 +129,64 @@ offset_right = 20.0
 offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
-alignment = 1
 
-[node name="Label" type="Label" parent="VBoxContainer" unique_id=1393296748]
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-text = "Bingo: Keys of Destiny"
-
-[node name="Play" type="Button" parent="VBoxContainer" unique_id=514788859]
+[node name="OptionsBox" type="VBoxContainer" parent="OptionsPanel" unique_id=1668565775]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(250, 60)
 layout_mode = 2
-text = "Play"
 
-[node name="Quit" type="Button" parent="VBoxContainer" unique_id=2003880772]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(250, 60)
+[node name="Label" type="Label" parent="OptionsPanel/OptionsBox" unique_id=2093533158]
 layout_mode = 2
-text = "Quit"
+theme_override_colors/font_color = Color(1, 0.85882354, 0.3019608, 1)
+theme_override_font_sizes/font_size = 44
+text = "Options"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="OptionsPanel/OptionsBox" unique_id=412646388]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="OptionsPanel/OptionsBox/HBoxContainer" unique_id=478922206]
+custom_minimum_size = Vector2(130, 0)
+layout_mode = 2
+text = "Music"
+
+[node name="MusicSlider" type="HSlider" parent="OptionsPanel/OptionsBox/HBoxContainer" unique_id=1083683384]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 1.0
+step = 0.05
+value = 0.7
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="OptionsPanel/OptionsBox" unique_id=132320917]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="OptionsPanel/OptionsBox/HBoxContainer2" unique_id=1340911280]
+custom_minimum_size = Vector2(130, 0)
+layout_mode = 2
+text = "Effects"
+
+[node name="SfxSlider" type="HSlider" parent="OptionsPanel/OptionsBox/HBoxContainer2" unique_id=166549446]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 1.0
+step = 0.05
+value = 0.5
+
+[node name="BackButton" type="Button" parent="OptionsPanel/OptionsBox" unique_id=1072323723]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Back"
+
+[node name="Credits" type="Label" parent="." unique_id=299157007]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 16
+text = "Projet scolaire — Yann Léonce Kwuimi & Marie Gladys Tonlio — Godot 4.7"
+horizontal_alignment = 1

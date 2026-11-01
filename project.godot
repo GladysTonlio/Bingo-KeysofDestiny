@@ -22,6 +22,7 @@ driver/output_latency=30
 [autoload]
 
 GameData="*uid://ep8vx5hty8xj"
+MusicPlayer="*uid://cgqy4o58wha0t"
 
 [display]
 

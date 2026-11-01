@@ -3,9 +3,10 @@ extends CharacterBody2D
 const SPEED = 250.0
 const JUMP_VELOCITY = -700.0
 const GRAVITY = 980.0
-const FALL_LIMIT = 900.0   # si Bingo descend plus bas que ça (position Y du monde), il meurt
-const RESPAWN_DELAY = 0.8  # durée de l'animation de mort avant de réapparaître
-const MENU_SCENE := "res://scenes/main_menu.tscn"
+const FALL_LIMIT = 800.0   # si Bingo descend plus bas que ça (position Y du monde), il meurt
+const RESPAWN_DELAY = 0.8  # durée de l'animation de mort avant l'écran « Recommencer »
+const GAME_OVER_SCENE = preload("res://game_over.tscn")
+
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var jump_sound: AudioStreamPlayer = $JumpSound
 @onready var lose_sound: AudioStreamPlayer = $LoseSound
@@ -42,12 +43,12 @@ func _physics_process(delta: float) -> void:
 		die()
 
 # À appeler depuis n'importe où : chute, lave, ennemi...  (ex: body.die())
-func die() -> void:
+func die(delay: float = RESPAWN_DELAY) -> void:
 	if is_dead:
 		return
 	is_dead = true
 	velocity = Vector2.ZERO
 	animated_sprite.play("Dead")
 	lose_sound.play()
-	await get_tree().create_timer(RESPAWN_DELAY).timeout
-	get_tree().change_scene_to_file(MENU_SCENE)
+	await get_tree().create_timer(delay).timeout
+	get_tree().current_scene.add_child(GAME_OVER_SCENE.instantiate())
