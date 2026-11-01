@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dy34gr3axo3if"]
+
+[ext_resource type="Script" uid="uid://be87tcqkvl7mt" path="res://scenes/key.gd" id="1_wy8tx"]
+[ext_resource type="Texture2D" uid="uid://h6gjnplpcubn" path="res://assets/objects/Key (1).png" id="2_brs3p"]
+[ext_resource type="AudioStream" uid="uid://ksrrewgncow4" path="res://audio/sfx_key.wav" id="3_jcln5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mq8aq"]
+radius = 41.109608
+
+[node name="Key" type="Area2D" unique_id=1012723132]
+script = ExtResource("1_wy8tx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2094385048]
+position = Vector2(16, 9.125001)
+scale = Vector2(0.8333333, 0.7005495)
+texture = ExtResource("2_brs3p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1284800918]
+position = Vector2(13, 6)
+shape = SubResource("CircleShape2D_mq8aq")
+
+[node name="KeySound" type="AudioStreamPlayer" parent="." unique_id=351894735]
+stream = ExtResource("3_jcln5")
