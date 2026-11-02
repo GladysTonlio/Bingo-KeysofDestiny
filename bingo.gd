@@ -29,6 +29,12 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 
+	for i in get_slide_collision_count():
+		var collision := get_slide_collision(i)
+		var collider := collision.get_collider()
+		if collider and collider.has_method("on_player_stepped") and collision.get_normal().y < -0.7:
+			collider.on_player_stepped()
+
 	if not is_on_floor():
 		animated_sprite.play("Jump")
 	elif direction != 0:

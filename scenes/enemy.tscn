@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://cpganiat75l7l"]
+
+[ext_resource type="Script" uid="uid://bshetxwkr5ol3" path="res://scenes/enemy.gd" id="1_5uy6h"]
+[ext_resource type="Texture2D" uid="uid://b1iexf8a1cahi" path="res://enemies/slime_purple_1.png" id="2_c4w8v"]
+[ext_resource type="Texture2D" uid="uid://cwvmd61v2ucoh" path="res://enemies/slime_purple_2.png" id="3_xwavj"]
+[ext_resource type="AudioStream" uid="uid://dx2ubsyuil0lv" path="res://characters/audio/sfx_stomp.wav" id="4_nenq2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y65gy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_c4w8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xwavj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_db2ip"]
+size = Vector2(71, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5evb1"]
+size = Vector2(66, 34)
+
+[node name="enemy" type="CharacterBody2D" unique_id=1244660459]
+collision_layer = 2
+script = ExtResource("1_5uy6h")
+
+[node name="Walk" type="AnimatedSprite2D" parent="." unique_id=1461471042]
+position = Vector2(3, -10)
+scale = Vector2(0.91666675, 0.79062474)
+sprite_frames = SubResource("SpriteFrames_y65gy")
+autoplay = "default"
+frame = 1
+frame_progress = 0.98057705
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=46137088]
+position = Vector2(0.5, 3.5)
+shape = SubResource("RectangleShape2D_db2ip")
+
+[node name="FloorCheck" type="RayCast2D" parent="." unique_id=1256678171]
+position = Vector2(28, 0)
+target_position = Vector2(0, 40)
+
+[node name="HitBox" type="Area2D" parent="." unique_id=1492913096]
+position = Vector2(4, 0)
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=368325548]
+position = Vector2(-2, 2)
+shape = SubResource("RectangleShape2D_5evb1")
+
+[node name="StompSound" type="AudioStreamPlayer" parent="." unique_id=422771339]
+stream = ExtResource("4_nenq2")
