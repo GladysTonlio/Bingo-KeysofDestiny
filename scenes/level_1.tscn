@@ -125,6 +125,7 @@
 [ext_resource type="Texture2D" uid="uid://dn0850y0iok7o" path="res://characters/assets/tiles/brick/Ground (8).png" id="124_2ermk"]
 [ext_resource type="PackedScene" uid="uid://duppy76wuosya" path="res://scenes/statue.tscn" id="125_2ermk"]
 [ext_resource type="PackedScene" uid="uid://cpganiat75l7l" path="res://scenes/enemy.tscn" id="126_db2ip"]
+[ext_resource type="Script" uid="uid://bshetxwkr5ol3" path="res://scenes/enemy.gd" id="126_sk0hn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kfvix"]
 size = Vector2(184, 27)
@@ -21506,9 +21507,7 @@ script = ExtResource("12_ryguw")
 position = Vector2(-58.56249, 225.875)
 scale = Vector2(0.17960216, 0.14714018)
 sprite_frames = SubResource("SpriteFrames_51fql")
-animation = &"Run"
-frame = 7
-frame_progress = 1.0
+animation = &"Jump"
 
 [node name="Camera2D" type="Camera2D" parent="Bingo" unique_id=750839398]
 position = Vector2(224, 216.155)
@@ -21857,18 +21856,6 @@ position = Vector2(1, 7)
 position = Vector2(10544, -351)
 shape = SubResource("RectangleShape2D_51fql")
 
-[node name="enemy" parent="." unique_id=1244660459 instance=ExtResource("126_db2ip")]
-position = Vector2(232, 242)
-
-[node name="enemy2" parent="." unique_id=1906286072 instance=ExtResource("126_db2ip")]
-position = Vector2(162, 500)
-
-[node name="enemy3" parent="." unique_id=1520983453 instance=ExtResource("126_db2ip")]
-position = Vector2(3396, 457)
-
-[node name="enemy4" parent="." unique_id=1581750829 instance=ExtResource("126_db2ip")]
-position = Vector2(1138, 496)
-
 [node name="Statue" parent="." unique_id=886905680 instance=ExtResource("125_2ermk")]
 position = Vector2(7832, 64)
 scale = Vector2(0.7, 0.7)
@@ -21878,3 +21865,7 @@ fall_distance = 150.0
 position = Vector2(7248, 63)
 scale = Vector2(0.7, 0.7)
 fall_distance = 150.0
+
+[node name="enemy" parent="." unique_id=1420375093 instance=ExtResource("126_db2ip")]
+position = Vector2(446, 500)
+script = ExtResource("126_sk0hn")
