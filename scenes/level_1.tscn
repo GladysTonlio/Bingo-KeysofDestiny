@@ -21574,6 +21574,16 @@ layout_mode = 2
 text = "0/3
 "
 
+[node name="Banner" type="Label" parent="HUD" unique_id=1473523117]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 120.0
+offset_bottom = 169.0
+grow_horizontal = 2
+text = "Niveau 1:
+   La forêt enchantée"
+horizontal_alignment = 1
+
 [node name="Coin2" parent="." unique_id=1336934941 instance=ExtResource("114_x7yw7")]
 position = Vector2(281, 235)
 

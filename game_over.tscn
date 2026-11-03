@@ -46,7 +46,7 @@ layout_mode = 2
 layout_mode = 2
 theme_override_colors/font_color = Color(0.76862746, 1, 0.05882353, 1)
 theme_override_font_sizes/font_size = 48
-text = "Bingo est tombé…"
+text = "Bingo est Mort…"
 horizontal_alignment = 1
 
 [node name="RetryButton" type="Button" parent="Root/CenterContainer/PanelContainer/VBoxContainer" unique_id=1304824735]
