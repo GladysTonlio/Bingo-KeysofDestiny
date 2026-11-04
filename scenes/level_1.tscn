@@ -21518,7 +21518,7 @@ limit_bottom = 646
 position_smoothing_enabled = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Bingo" unique_id=328974355]
-position = Vector2(-60, 223)
+position = Vector2(-83, 223)
 shape = SubResource("CapsuleShape2D_51fql")
 
 [node name="JumpSound" type="AudioStreamPlayer" parent="Bingo" unique_id=889265424]
@@ -21535,6 +21535,10 @@ layer = -10
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = -17.0
+offset_right = 7.0
+offset_bottom = -17.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("29_qsp4k")
