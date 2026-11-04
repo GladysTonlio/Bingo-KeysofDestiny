@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const SPEED = 250.0
-const JUMP_VELOCITY = -700.0
+const JUMP_VELOCITY = -550.0
 const GRAVITY = 980.0
 const FALL_LIMIT = 800.0   # si Bingo descend plus bas que ça (position Y du monde), il meurt
 const RESPAWN_DELAY = 0.8  # durée de l'animation de mort avant l'écran « Recommencer »
@@ -15,6 +15,10 @@ var is_dead := false
 
 func _physics_process(delta: float) -> void:
 	if is_dead:
+		velocity.x = 0.0
+		if not is_on_floor():
+			velocity.y += GRAVITY * delta
+		move_and_slide()
 		return
 
 	if not is_on_floor():

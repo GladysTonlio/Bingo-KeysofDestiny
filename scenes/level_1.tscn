@@ -21282,7 +21282,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("74_am8a1")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"Dead",
 "speed": 5.0
 }, {
@@ -21507,7 +21507,7 @@ script = ExtResource("12_ryguw")
 position = Vector2(-58.56249, 225.875)
 scale = Vector2(0.17960216, 0.14714018)
 sprite_frames = SubResource("SpriteFrames_51fql")
-animation = &"Jump"
+animation = &"Dead"
 
 [node name="Camera2D" type="Camera2D" parent="Bingo" unique_id=750839398]
 position = Vector2(224, 216.155)
@@ -21684,6 +21684,27 @@ position = Vector2(8433, 307)
 
 [node name="Coin70" parent="." unique_id=1417746442 instance=ExtResource("114_x7yw7")]
 position = Vector2(7471, 226)
+
+[node name="Coin74" parent="." unique_id=311220881 instance=ExtResource("114_x7yw7")]
+position = Vector2(7898, 229)
+
+[node name="Coin75" parent="." unique_id=1041919661 instance=ExtResource("114_x7yw7")]
+position = Vector2(7838, 227)
+
+[node name="Coin76" parent="." unique_id=1946531512 instance=ExtResource("114_x7yw7")]
+position = Vector2(7784, 232)
+
+[node name="Coin77" parent="." unique_id=1076824629 instance=ExtResource("114_x7yw7")]
+position = Vector2(7719, 232)
+
+[node name="Coin78" parent="." unique_id=1517528819 instance=ExtResource("114_x7yw7")]
+position = Vector2(7658, 232)
+
+[node name="Coin79" parent="." unique_id=1587440160 instance=ExtResource("114_x7yw7")]
+position = Vector2(7593, 229)
+
+[node name="Coin80" parent="." unique_id=1584019410 instance=ExtResource("114_x7yw7")]
+position = Vector2(7530, 229)
 
 [node name="Coin71" parent="." unique_id=59692146 instance=ExtResource("114_x7yw7")]
 position = Vector2(7401, 228)
@@ -21868,4 +21889,68 @@ fall_distance = 150.0
 
 [node name="enemy" parent="." unique_id=1420375093 instance=ExtResource("126_db2ip")]
 position = Vector2(446, 500)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy2" parent="." unique_id=1794902275 instance=ExtResource("126_db2ip")]
+position = Vector2(219, 240)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy3" parent="." unique_id=410446589 instance=ExtResource("126_db2ip")]
+position = Vector2(746, 128)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy4" parent="." unique_id=1105540579 instance=ExtResource("126_db2ip")]
+position = Vector2(1086, 495)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy5" parent="." unique_id=854535184 instance=ExtResource("126_db2ip")]
+position = Vector2(1498, 222)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy6" parent="." unique_id=782618619 instance=ExtResource("126_db2ip")]
+position = Vector2(2882, 514)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy7" parent="." unique_id=1935711452 instance=ExtResource("126_db2ip")]
+position = Vector2(3680, 455)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy8" parent="." unique_id=153187864 instance=ExtResource("126_db2ip")]
+position = Vector2(4104, 451)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy9" parent="." unique_id=998065744 instance=ExtResource("126_db2ip")]
+position = Vector2(5308, 438)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy10" parent="." unique_id=878627813 instance=ExtResource("126_db2ip")]
+position = Vector2(5097, 122)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy11" parent="." unique_id=1436800737 instance=ExtResource("126_db2ip")]
+position = Vector2(5678, 81)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy12" parent="." unique_id=504661008 instance=ExtResource("126_db2ip")]
+position = Vector2(7106, 242)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy13" parent="." unique_id=1811852082 instance=ExtResource("126_db2ip")]
+position = Vector2(7350, 241)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy14" parent="." unique_id=1833270184 instance=ExtResource("126_db2ip")]
+position = Vector2(7616, 243)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy15" parent="." unique_id=710363517 instance=ExtResource("126_db2ip")]
+position = Vector2(7951, 242)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy16" parent="." unique_id=1973770245 instance=ExtResource("126_db2ip")]
+position = Vector2(8411, 316)
+script = ExtResource("126_sk0hn")
+
+[node name="enemy17" parent="." unique_id=1965905035 instance=ExtResource("126_db2ip")]
+position = Vector2(8784, 378)
 script = ExtResource("126_sk0hn")
