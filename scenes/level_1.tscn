@@ -126,6 +126,10 @@
 [ext_resource type="PackedScene" uid="uid://duppy76wuosya" path="res://scenes/statue.tscn" id="125_2ermk"]
 [ext_resource type="PackedScene" uid="uid://cpganiat75l7l" path="res://scenes/enemy.tscn" id="126_db2ip"]
 [ext_resource type="Script" uid="uid://bshetxwkr5ol3" path="res://scenes/enemy.gd" id="126_sk0hn"]
+[ext_resource type="PackedScene" uid="uid://dmobuy6idg6f8" path="res://scenes/magnet.tscn" id="127_jy80b"]
+[ext_resource type="Script" uid="uid://c4mux4lri032l" path="res://scenes/magnet.gd" id="128_5evb1"]
+[ext_resource type="Texture2D" uid="uid://c5gaeaw4ocjf" path="res://assets/Magnet.png" id="128_x00f4"]
+[ext_resource type="AudioStream" uid="uid://ksrrewgncow4" path="res://audio/sfx_key.wav" id="129_5evb1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kfvix"]
 size = Vector2(242, 27)
@@ -21417,6 +21421,9 @@ size = Vector2(136, 98)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_51fql"]
 size = Vector2(40, 2000)
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_pth0n"]
+radius = 30.0
+
 [node name="Main" type="Node2D" unique_id=1945609688]
 
 [node name="MovingPlatform" type="AnimatableBody2D" parent="." unique_id=1947121994]
@@ -21959,3 +21966,18 @@ script = ExtResource("126_sk0hn")
 [node name="enemy17" parent="." unique_id=1965905035 instance=ExtResource("126_db2ip")]
 position = Vector2(8784, 378)
 script = ExtResource("126_sk0hn")
+
+[node name="Magnet" parent="." unique_id=1539247595 instance=ExtResource("127_jy80b")]
+script = ExtResource("128_5evb1")
+
+[node name="Sprite2D" type="Sprite2D" parent="Magnet" unique_id=29472766]
+position = Vector2(5110, 415)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("128_x00f4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Magnet" unique_id=1522108572]
+position = Vector2(5109, 412)
+shape = SubResource("CircleShape2D_pth0n")
+
+[node name="PickupSound" type="AudioStreamPlayer" parent="Magnet" unique_id=812165584]
+stream = ExtResource("129_5evb1")
