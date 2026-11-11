@@ -27,4 +27,4 @@ func _on_body_entered(body: Node2D) -> void:
 	if sound:
 		sound.play()
 		await sound.finished
-	queue_free()
+	queue_free()  
