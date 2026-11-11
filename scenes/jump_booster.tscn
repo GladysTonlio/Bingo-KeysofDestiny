@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bmsd5a5hp6a2u"]
+
+[ext_resource type="Texture2D" uid="uid://cwityhxh7slye" path="res://assets/Booster.png" id="1_f5ati"]
+[ext_resource type="AudioStream" uid="uid://ch2irk3w7wg5p" path="res://characters/audio/sfx_jump.wav" id="2_qxe18"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eldx4"]
+radius = 30.0
+
+[node name="JumpBooster" type="Area2D" unique_id=1617906308]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=663297276]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_f5ati")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2130844364]
+shape = SubResource("CircleShape2D_eldx4")
+
+[node name="PickupSound" type="AudioStreamPlayer" parent="." unique_id=1479690253]
+stream = ExtResource("2_qxe18")
