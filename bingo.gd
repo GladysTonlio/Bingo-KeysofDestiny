@@ -14,6 +14,7 @@ const GAME_OVER_SCENE = preload("res://game_over.tscn")
 var is_dead := false
 
 func _physics_process(delta: float) -> void:
+	animated_sprite.modulate = Color(0.7, 1.0, 0.7) if GameData.is_jump_boost_active() else Color.WHITE
 	if is_dead:
 		velocity.x = 0.0
 		if not is_on_floor():
@@ -25,7 +26,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y += GRAVITY * delta
 
 	if Input.is_action_just_pressed("jump") and is_on_floor():
-		velocity.y = JUMP_VELOCITY
+		velocity.y = JUMP_VELOCITY * GameData.jump_multiplier()
 		jump_sound.play()
 
 	var direction := Input.get_axis("left", "right")

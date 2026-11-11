@@ -129,7 +129,9 @@
 [ext_resource type="PackedScene" uid="uid://dmobuy6idg6f8" path="res://scenes/magnet.tscn" id="127_jy80b"]
 [ext_resource type="Script" uid="uid://c4mux4lri032l" path="res://scenes/magnet.gd" id="128_5evb1"]
 [ext_resource type="Texture2D" uid="uid://c5gaeaw4ocjf" path="res://assets/Magnet.png" id="128_x00f4"]
-[ext_resource type="AudioStream" uid="uid://ksrrewgncow4" path="res://audio/sfx_key.wav" id="129_5evb1"]
+[ext_resource type="AudioStream" uid="uid://ksrrewgncow4" path="res://characters/audio/sfx_key.wav" id="129_5evb1"]
+[ext_resource type="PackedScene" uid="uid://bmsd5a5hp6a2u" path="res://scenes/jump_booster.tscn" id="131_5k42d"]
+[ext_resource type="Script" uid="uid://chwx2av6msb30" path="res://scenes/jump_booster.gd" id="132_0hcie"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kfvix"]
 size = Vector2(242, 27)
@@ -21981,3 +21983,7 @@ shape = SubResource("CircleShape2D_pth0n")
 
 [node name="PickupSound" type="AudioStreamPlayer" parent="Magnet" unique_id=812165584]
 stream = ExtResource("129_5evb1")
+
+[node name="JumpBooster" parent="." unique_id=1617906308 instance=ExtResource("131_5k42d")]
+position = Vector2(3542, 428)
+script = ExtResource("132_0hcie")
