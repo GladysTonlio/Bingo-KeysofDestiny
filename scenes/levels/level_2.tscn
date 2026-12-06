@@ -111,6 +111,7 @@
 [ext_resource type="Texture2D" uid="uid://bjl1s88pd5cng" path="res://assets/volcano/Separate/128/Tileset/Tile (58).png" id="121_yq68u"]
 [ext_resource type="Texture2D" uid="uid://ctsxfvoqd0oca" path="res://assets/volcano/Separate/128/Tileset/Tile (59).png" id="122_6rubh"]
 [ext_resource type="Texture2D" uid="uid://6g3hqlmrxmva" path="res://assets/volcano/Separate/128/Tileset/Tile (60).png" id="123_m5su1"]
+[ext_resource type="Script" uid="uid://bwr8wswiuryyj" path="res://scripts/objects/moving_platform.gd" id="123_sa842"]
 [ext_resource type="Texture2D" uid="uid://clw2f4eiro0eh" path="res://assets/volcano/Separate/128/Tileset/Tile (61).png" id="124_n5qch"]
 [ext_resource type="Texture2D" uid="uid://biy3bw640tnw2" path="res://assets/volcano/Separate/128/Tileset/Tile (62).png" id="125_t14rs"]
 [ext_resource type="Texture2D" uid="uid://cohbyjekbmp0d" path="res://assets/volcano/Separate/128/Tileset/Tile (63).png" id="126_7t00k"]
@@ -131,8 +132,11 @@
 [ext_resource type="Texture2D" uid="uid://btjqmmhfe4pi3" path="res://assets/volcano/Separate/128/Static Objects/Diamond (3).png" id="139_yctfo"]
 [ext_resource type="Texture2D" uid="uid://krtxrymfg2wm" path="res://assets/volcano/Separate/128/Static Objects/Door (1).png" id="140_q0twg"]
 [ext_resource type="Texture2D" uid="uid://dt7lkcxhsvd5k" path="res://assets/volcano/Separate/128/Static Objects/Door (2).png" id="141_cira6"]
+[ext_resource type="PackedScene" uid="uid://11svc80ksh8u" path="res://scenes/characters/enemy_volcano.tscn" id="142_ifskl"]
 [ext_resource type="Texture2D" uid="uid://dxh1qh0d1khmd" path="res://assets/volcano/Separate/128/Static Objects/Door (3).png" id="143_b6chc"]
+[ext_resource type="Script" uid="uid://cpymod730uru3" path="res://scripts/characters/enemy_volcano.gd" id="143_qxpbx"]
 [ext_resource type="Texture2D" uid="uid://ccyxdvt3nvgbf" path="res://assets/volcano/Separate/128/Static Objects/Lamp (1).png" id="144_igh7j"]
+[ext_resource type="AudioStream" uid="uid://qooetfyo55in" path="res://assets/audio/music/music_volcano.wav" id="144_qxpbx"]
 [ext_resource type="Texture2D" uid="uid://b441m17uexrpc" path="res://assets/volcano/Separate/128/Static Objects/Lamp (2).png" id="145_o0cvm"]
 [ext_resource type="Texture2D" uid="uid://b5w106sia4h1l" path="res://assets/volcano/Separate/128/Static Objects/Sign (1).png" id="146_qvsp1"]
 [ext_resource type="Texture2D" uid="uid://ds6kasct2co2p" path="res://assets/volcano/Separate/128/Static Objects/Sign (2).png" id="147_0gp5l"]
@@ -140,172 +144,6 @@
 [ext_resource type="Texture2D" uid="uid://ba4ngna71ag8g" path="res://assets/volcano/Separate/128/Static Objects/Sign (4).png" id="149_nmxk2"]
 [ext_resource type="Texture2D" uid="uid://cdu0bysoqrr05" path="res://assets/volcano/Separate/128/Static Objects/Vase (1).png" id="150_pndn1"]
 [ext_resource type="Texture2D" uid="uid://d12hhav8bdpo5" path="res://assets/volcano/Separate/128/Static Objects/Vase (2).png" id="151_cl4v5"]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_51fql"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("65_inymm")
-}, {
-"duration": 1.0,
-"texture": ExtResource("66_jcxqu")
-}, {
-"duration": 1.0,
-"texture": ExtResource("67_0arob")
-}, {
-"duration": 1.0,
-"texture": ExtResource("68_dij0e")
-}, {
-"duration": 1.0,
-"texture": ExtResource("69_k1udn")
-}, {
-"duration": 1.0,
-"texture": ExtResource("70_wat4s")
-}, {
-"duration": 1.0,
-"texture": ExtResource("71_ywjan")
-}, {
-"duration": 1.0,
-"texture": ExtResource("72_m74q3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("73_tko6h")
-}, {
-"duration": 1.0,
-"texture": ExtResource("74_am8a1")
-}],
-"loop": 0,
-"name": &"Dead",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("2_efxa6")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_dg77c")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_ycdy4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_w48qg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_vivmo")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_2cqfq")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_yaehf")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_074og")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_cegan")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_82xsv")
-}],
-"loop": 1,
-"name": &"Idle",
-"speed": 8.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("75_h6isl")
-}, {
-"duration": 1.0,
-"texture": ExtResource("76_53bls")
-}, {
-"duration": 1.0,
-"texture": ExtResource("77_lwnsi")
-}, {
-"duration": 1.0,
-"texture": ExtResource("78_41lik")
-}, {
-"duration": 1.0,
-"texture": ExtResource("79_jbvwl")
-}, {
-"duration": 1.0,
-"texture": ExtResource("80_sn1fb")
-}, {
-"duration": 1.0,
-"texture": ExtResource("81_yvsr8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("82_vieuh")
-}, {
-"duration": 1.0,
-"texture": ExtResource("83_yjja3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("84_l0gw7")
-}],
-"loop": 1,
-"name": &"Jump",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("75_4obbf")
-}, {
-"duration": 1.0,
-"texture": ExtResource("76_ovcoh")
-}, {
-"duration": 1.0,
-"texture": ExtResource("77_ppx11")
-}, {
-"duration": 1.0,
-"texture": ExtResource("78_1yv1y")
-}, {
-"duration": 1.0,
-"texture": ExtResource("79_5yh34")
-}, {
-"duration": 1.0,
-"texture": ExtResource("80_pjuso")
-}, {
-"duration": 1.0,
-"texture": ExtResource("81_23xmf")
-}, {
-"duration": 1.0,
-"texture": ExtResource("82_swlj1")
-}],
-"loop": 0,
-"name": &"Run",
-"speed": 10.0
-}, {
-"frames": [],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3tak8"]
-size = Vector2(44, 72)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_pth0n"]
-size = Vector2(2098.5, 30.625)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_eldx4"]
-size = Vector2(129, 24)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_453yv"]
-size = Vector2(679.5, 61)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_t5byb"]
-size = Vector2(1277, 30.5)
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sa842"]
-load_path = "res://.godot/imported/Door_open.png-7a36a0445fcd8bc727ef868a97c66479.ctex"
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mq8aq"]
-size = Vector2(136, 98)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_51fql"]
-size = Vector2(40, 2000)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t65om"]
 texture = ExtResource("64_hcbvb")
@@ -2393,7 +2231,7 @@ texture_region_size = Vector2i(128, 128)
 texture = ExtResource("105_4nefw")
 texture_region_size = Vector2i(128, 128)
 0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-62.663498, -61.49221, 57.978363, -61.49221, 64.371994, 15.004005, 52.755997, 34.364006, 60.320923, 62.663483, -62.436005, 61.46801)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.404007, -66.30801, 57.978363, -61.49221, 64.371994, 15.004005, 52.755997, 34.364006, 63.404007, 63.404, -62.436005, 61.46801)
 1:0/0 = 0
 2:0/0 = 0
 3:0/0 = 0
@@ -4641,7 +4479,182 @@ sources/86 = SubResource("TileSetAtlasSource_m4ys7")
 sources/87 = SubResource("TileSetAtlasSource_cj4yx")
 sources/88 = SubResource("TileSetAtlasSource_skn1p")
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_51fql"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("65_inymm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_jcxqu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_0arob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_dij0e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_k1udn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_wat4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_ywjan")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_m74q3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_tko6h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_am8a1")
+}],
+"loop": 0,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_efxa6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dg77c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ycdy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_w48qg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vivmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2cqfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yaehf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_074og")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_cegan")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_82xsv")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("75_h6isl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_53bls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_lwnsi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_41lik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_jbvwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_sn1fb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_yvsr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_vieuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_yjja3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_l0gw7")
+}],
+"loop": 1,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("75_4obbf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_ovcoh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_ppx11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_1yv1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_5yh34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_pjuso")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_23xmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_swlj1")
+}],
+"loop": 0,
+"name": &"Run",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sisp0"]
+radius = 15.0
+height = 70.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pth0n"]
+size = Vector2(2098.5, 30.625)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eldx4"]
+size = Vector2(129, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_453yv"]
+size = Vector2(679.5, 61)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t5byb"]
+size = Vector2(1277, 30.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sa842"]
+load_path = "res://.godot/imported/Door_open.png-7a36a0445fcd8bc727ef868a97c66479.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mq8aq"]
+size = Vector2(136, 98)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_51fql"]
+size = Vector2(40, 2000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ikf8"]
+size = Vector2(107.25, 39.25)
+
 [node name="Main" type="Node2D" unique_id=1945609688]
+
+[node name="terrain" type="TileMapLayer" parent="." unique_id=475927147]
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray("AAAEAEsADwAAAAAAAAAMAEsADwAAAAAAAAAUAEsADwAAAAAAAAAcAEsADAAAAAAAAAAcAEMADQAAAAAAAAAEAEMADQAAAAAAAAAUAEMADQAAAAAAAAAMAEMADQAAAAAAAABBAEsACwAAAAAAAABJAEsACwAAAAAAAABRAEsACwAAAAAAAABZAEsACwAAAAAAAABBAEMABQAAAAAAAABJADsAFgAAAAAAAABJAEMAFQAAAAAAAABRAEMAFQAAAAAAAABZAEMAFQAAAAAAAABRADsABAAAAAAAAABZADsABQAAAAAAAAA5AEMADQAAAAAAABA5AEsADAAAAAAAABAdADYANwAAAAAAAAA5ADYANwAAAAAAAAArAC0ANwAAAAAAAABgADUAVgAAAAAAAAAjAEsAAQAAAAAAAAArAEsAAQAAAAAAAAAzAEsAAQAAAAAAAAAkAEMAAAAAAAAAAAAsAEMAAAAAAAAAAAAyAEMAAAAAAAAAAABwAEsAAQAAAAAAAAB4AEsAAQAAAAAAAACAAEsAAQAAAAAAAACIAEsAAQAAAAAAAACQAEsAAQAAAAAAAABwAEMAAAAAAAAAAAB4AEMAAAAAAAAAAACAAEMAAAAAAAAAAACIAEMAAAAAAAAAAACQAEMAAAAAAAAAAABDABoALwAAAAAAAABLABoAMgAAAAAAAABlACgALwAAAAAAAABtACgAMgAAAAAAAAB1ACQANQAAAAAAAAB9ACQAMgAAAAAAAACFACQAMgAAAAAAAACNACQAMgAAAAAAAACVACQANQAAAAAAABCdACgAMgAAAAAAAAClACgAMAAAAAAAAACYAEsAAQAAAAAAAACgAEsAAQAAAAAAAACoAEsAAQAAAAAAAACYAEMAAAAAAAAAAACgAEMAAAAAAAAAAACoAEMAAAAAAAAAAABoAEsAAQAAAAAAAABoAEMAAAAAAAAAAABgAEsADAAAAAAAAABgAEMADAAAAAAAAACwAEMADQAAAAAAABCwAEsADAAAAAAAABC4AEMABQAAAAAAAAC4AEsACwAAAAAAAADAAEsACwAAAAAAAADIAEsACwAAAAAAAADAAEMACwAAAAAAAADIAEMACwAAAAAAAADAADsADQAAAAAAABDIADsABQAAAAAAAABgADsABQAAAAAAAADQAEsABQAAAAAAAADYAEsABQAAAAAAAADfAEsABQAAAAAAAADQAEMAAgAAAAAAAADXAEMAAgAAAAAAAADfAEMAAgAAAAAAAADnADsABQAAAAAAAADnAEMACwAAAAAAAADnAEsACwAAAAAAAADvADsABQAAAAAAAADvAEMACwAAAAAAAADvAEsACwAAAAAAAAD3ADMACAAAAAAAAAD/ADMACQAAAAAAABD3ADsACwAAAAAAAAD3AEMACwAAAAAAAAD/ADsADAAAAAAAAAD/AEMADAAAAAAAAAD/AEsADAAAAAAAAAD3AEsACwAAAAAAAAAGAUMAAAAAAAAAAAAGAUsAAQAAAAAAAAAOAUMAAAAAAAAAAAAOAUsAAQAAAAAAAAAWAUMAAAAAAAAAAAAWAUsAAQAAAAAAAAARASgALwAAAAAAAAAZASgAMgAAAAAAAAAhASgAMAAAAAAAAAA5ATcALwAAAAAAAABBATcAMgAAAAAAAABJATcAMAAAAAAAAAAeAUMAAAAAAAAAAAAeAUsAAQAAAAAAAAAmAUMAAAAAAAAAAAAmAUsAAQAAAAAAAAAuAUMAAAAAAAAAAAAuAUsAAQAAAAAAAAA2AUMAAAAAAAAAAAA2AUsAAQAAAAAAAAA+AUMAAAAAAAAAAAA+AUsAAQAAAAAAAABGAUMAAAAAAAAAAABGAUsAAQAAAAAAAABOAUsACgAAAAAAAABOAUMACQAAAAAAAABWAUMABQAAAAAAAABeAUMABQAAAAAAAABmAUMABQAAAAAAAABWAUsACwAAAAAAAABeAUsACwAAAAAAAABmAUsACwAAAAAAAAAFAAEAJwAAAAAAAAAUAAEAIAAAAAAAAAAcAAEAIAAAAAAAAAAkAAEAIAAAAAAAAAAsAAEAIAAAAAAAAAA0AAEAIAAAAAAAAAA8AAEAIAAAAAAAAABEAAEAIAAAAAAAAABMAAEAIAAAAAAAAABUAAEAIAAAAAAAAABcAAEAIAAAAAAAAABkAAEAIAAAAAAAAABrAAEAIAAAAAAAAAByAAEAIAAAAAAAAAB6AAEAIQAAAAAAAAAMAAEAIQAAAAAAABCCAAEAJwAAAAAAAAB6AAkAKQAAAAAAAAB6ABEAKQAAAAAAAAB6ABkAKQAAAAAAAAB6ABwAKQAAAAAAAACCAAkAJwAAAAAAAACCABEAJwAAAAAAAACCABkAJwAAAAAAAACCABwAJwAAAAAAAACKAAEAJQAAAAAAAACKAAgAJQAAAAAAAACKAA8AJQAAAAAAAACKABcAJQAAAAAAAACKABwAJQAAAAAAAAB5ACgARgAAAAAAAAB5ADAARQAAAAAAAAB5ADgARQAAAAAAAAB5AD0ARQAAAAAAAACAACgAQwAAAAAAAACAAC8AQwAAAAAAAACAADcAQwAAAAAAAACAAD0AQwAAAAAAAACLACgAQAAAAAAAAACLADAAQQAAAAAAAACKADgAQQAAAAAAAACKAD4AQQAAAAAAAACFACkAQwAAAAAAAACGADAAQwAAAAAAAACGADgAQwAAAAAAAACFAD4AQwAAAAAAAABTABoAMAAAAAAAAAB6AUsALAAAAAAAAACCAUsALAAAAAAAABCCAUMALAAAAAAAABB6AUMALAAAAAAAAAB6ATsAKwAAAAAAAACCATsAKwAAAAAAABCXATsAKwAAAAAAAACXAUMALAAAAAAAAACXAUsALAAAAAAAAACfATsAKwAAAAAAABCfAUMALAAAAAAAABCfAUsALAAAAAAAABC0ATsAKwAAAAAAAAC0AUMALAAAAAAAAAC0AUsALAAAAAAAAAC8ATsAKwAAAAAAABC8AUMALAAAAAAAABC8AUsALAAAAAAAABDTAUMALAAAAAAAAADTAUsALAAAAAAAAADTASsAKwAAAAAAAADTATMALAAAAAAAAADTATsALAAAAAAAAADbATMAQwAAAAAAAADbATsAQwAAAAAAAADbAUMAQwAAAAAAAADbAUsAQwAAAAAAAADbASsALgAAAAAAAADjASsALgAAAAAAAADjATMAQwAAAAAAAADjATsAQwAAAAAAAADjAUMAQwAAAAAAAADjAUsAQwAAAAAAAADrASsALgAAAAAAAADrATMAQwAAAAAAAADrATsAQwAAAAAAAADrAUMAQwAAAAAAAADrAUsAQwAAAAAAAADzASsAKwAAAAAAABDzATMALAAAAAAAABDzATsALAAAAAAAABDzAUMALAAAAAAAABDzAUsALAAAAAAAABBuAUsAAQAAAAAAAABzAUsAAQAAAAAAAACKAUsAAQAAAAAAAACQAUsAAQAAAAAAAACmAUsAAQAAAAAAAACtAUsAAQAAAAAAAADEAUsAAQAAAAAAAABuAUQAAAAAAAAAAABzAUQAAAAAAAAAAACmAUMAAAAAAAAAAACtAUMAAAAAAAAAAADDAUMAAAAAAAAAAADLAUMAAAAAAAAAAACQAUMAAAAAAAAAAACKAUMAAAAAAAAAAADLAUsAAQAAAAAAAAAMAjsAKwAAAAAAAAAMAkMALAAAAAAAAAAMAksALAAAAAAAAAAUAjsAKwAAAAAAABAUAkMALAAAAAAAABAUAksALAAAAAAAABApAkMAKwAAAAAAAAApAksALAAAAAAAAAAxAkMAKwAAAAAAABAxAksALAAAAAAAABBGAksAKwAAAAAAAABOAksABQAAAAAAAABWAksABQAAAAAAAABeAksABQAAAAAAAABmAksABQAAAAAAAABuAksABQAAAAAAAAB2AksAKwAAAAAAABDaAkoACgAAAAAAAADiAkoACwAAAAAAAADqAkoACwAAAAAAAADyAkoACwAAAAAAAADaAjsACQAAAAAAAADaAkMACgAAAAAAAADiAjsABQAAAAAAAADiAkMACwAAAAAAAADqAjsABQAAAAAAAADqAkMACwAAAAAAAADyAjsABQAAAAAAAADyAkMACwAAAAAAAAD6AjsABQAAAAAAAAD6AkMACwAAAAAAAAD6AkoACwAAAAAAAAACAzsABQAAAAAAAAACA0MACwAAAAAAAAACA0oACwAAAAAAAAAKAzsABQAAAAAAAAAKA0MACwAAAAAAAAAKA0oACwAAAAAAAAASAzsABQAAAAAAAAASA0MACwAAAAAAAAASA0oACwAAAAAAAAAaAzsABQAAAAAAAAAaA0MACwAAAAAAAAAaA0oACwAAAAAAAAAiAzsABQAAAAAAAAAiA0MACwAAAAAAAAAiA0oACwAAAAAAAAA=")
+tile_set = SubResource("TileSet_mq8aq")
 
 [node name="Bingo" type="CharacterBody2D" parent="." unique_id=38847164 groups=["player"]]
 position = Vector2(100, 100)
@@ -4664,7 +4677,7 @@ position_smoothing_enabled = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Bingo" unique_id=328974355]
 position = Vector2(-75, 224)
-shape = SubResource("RectangleShape2D_3tak8")
+shape = SubResource("CapsuleShape2D_sisp0")
 
 [node name="JumpSound" type="AudioStreamPlayer" parent="Bingo" unique_id=889265424]
 stream = ExtResource("110_8j51k")
@@ -4786,7 +4799,199 @@ position = Vector2(1, 7)
 position = Vector2(10544, -351)
 shape = SubResource("RectangleShape2D_51fql")
 
-[node name="terrain" type="TileMapLayer" parent="." unique_id=475927147]
-scale = Vector2(0.5, 0.5)
-tile_map_data = PackedByteArray("AAAEAEsADwAAAAAAAAAMAEsADwAAAAAAAAAUAEsADwAAAAAAAAAcAEsADAAAAAAAAAAcAEMADQAAAAAAAAAEAEMADQAAAAAAAAAUAEMADQAAAAAAAAAMAEMADQAAAAAAAABBAEsACwAAAAAAAABJAEsACwAAAAAAAABRAEsACwAAAAAAAABZAEsACwAAAAAAAABBAEMABQAAAAAAAABJADsAFgAAAAAAAABJAEMAFQAAAAAAAABRAEMAFQAAAAAAAABZAEMAFQAAAAAAAABRADsABAAAAAAAAABZADsABQAAAAAAAAA5AEMADQAAAAAAABA5AEsADAAAAAAAABAdADYANwAAAAAAAAA5ADYANwAAAAAAAAArAC0ANwAAAAAAAABgADUAVgAAAAAAAAAjAEsAAQAAAAAAAAArAEsAAQAAAAAAAAAzAEsAAQAAAAAAAAAkAEMAAAAAAAAAAAAsAEMAAAAAAAAAAAAyAEMAAAAAAAAAAABwAEsAAQAAAAAAAAB4AEsAAQAAAAAAAACAAEsAAQAAAAAAAACIAEsAAQAAAAAAAACQAEsAAQAAAAAAAABwAEMAAAAAAAAAAAB4AEMAAAAAAAAAAACAAEMAAAAAAAAAAACIAEMAAAAAAAAAAACQAEMAAAAAAAAAAABDABoALwAAAAAAAABLABoAMgAAAAAAAABlACgALwAAAAAAAABtACgAMgAAAAAAAAB1ACQANQAAAAAAAAB9ACQAMgAAAAAAAACFACQAMgAAAAAAAACNACQAMgAAAAAAAACVACQANQAAAAAAABCdACgAMgAAAAAAAAClACgAMAAAAAAAAACYAEsAAQAAAAAAAACgAEsAAQAAAAAAAACoAEsAAQAAAAAAAACYAEMAAAAAAAAAAACgAEMAAAAAAAAAAACoAEMAAAAAAAAAAABoAEsAAQAAAAAAAABoAEMAAAAAAAAAAABgAEsADAAAAAAAAABgAEMADAAAAAAAAACwAEMADQAAAAAAABCwAEsADAAAAAAAABC4AEMABQAAAAAAAAC4AEsACwAAAAAAAADAAEsACwAAAAAAAADIAEsACwAAAAAAAADAAEMACwAAAAAAAADIAEMACwAAAAAAAADAADsADQAAAAAAABDIADsABQAAAAAAAABgADsABQAAAAAAAADQAEsABQAAAAAAAADYAEsABQAAAAAAAADfAEsABQAAAAAAAADQAEMAAgAAAAAAAADXAEMAAgAAAAAAAADfAEMAAgAAAAAAAADnADsABQAAAAAAAADnAEMACwAAAAAAAADnAEsACwAAAAAAAADvADsABQAAAAAAAADvAEMACwAAAAAAAADvAEsACwAAAAAAAAD3ADMACAAAAAAAAAD/ADMACQAAAAAAABD3ADsACwAAAAAAAAD3AEMACwAAAAAAAAD/ADsADAAAAAAAAAD/AEMADAAAAAAAAAD/AEsADAAAAAAAAAD3AEsACwAAAAAAAAAGAUMAAAAAAAAAAAAGAUsAAQAAAAAAAAAOAUMAAAAAAAAAAAAOAUsAAQAAAAAAAAAWAUMAAAAAAAAAAAAWAUsAAQAAAAAAAAARASgALwAAAAAAAAAZASgAMgAAAAAAAAAhASgAMAAAAAAAAAA5ATcALwAAAAAAAABBATcAMgAAAAAAAABJATcAMAAAAAAAAAAeAUMAAAAAAAAAAAAeAUsAAQAAAAAAAAAmAUMAAAAAAAAAAAAmAUsAAQAAAAAAAAAuAUMAAAAAAAAAAAAuAUsAAQAAAAAAAAA2AUMAAAAAAAAAAAA2AUsAAQAAAAAAAAA+AUMAAAAAAAAAAAA+AUsAAQAAAAAAAABGAUMAAAAAAAAAAABGAUsAAQAAAAAAAABOAUsACgAAAAAAAABOAUMACQAAAAAAAABWAUMABQAAAAAAAABeAUMABQAAAAAAAABmAUMABQAAAAAAAABWAUsACwAAAAAAAABeAUsACwAAAAAAAABmAUsACwAAAAAAAAAFAAEAJwAAAAAAAAAUAAEAIAAAAAAAAAAcAAEAIAAAAAAAAAAkAAEAIAAAAAAAAAAsAAEAIAAAAAAAAAA0AAEAIAAAAAAAAAA8AAEAIAAAAAAAAABEAAEAIAAAAAAAAABMAAEAIAAAAAAAAABUAAEAIAAAAAAAAABcAAEAIAAAAAAAAABkAAEAIAAAAAAAAABrAAEAIAAAAAAAAAByAAEAIAAAAAAAAAB6AAEAIQAAAAAAAAAMAAEAIQAAAAAAABCCAAEAJwAAAAAAAAB6AAkAKQAAAAAAAAB6ABEAKQAAAAAAAAB6ABkAKQAAAAAAAAB6ABwAKQAAAAAAAACCAAkAJwAAAAAAAACCABEAJwAAAAAAAACCABkAJwAAAAAAAACCABwAJwAAAAAAAACKAAEAJQAAAAAAAACKAAgAJQAAAAAAAACKAA8AJQAAAAAAAACKABcAJQAAAAAAAACKABwAJQAAAAAAAAB5ACgARgAAAAAAAAB5ADAARQAAAAAAAAB5ADgARQAAAAAAAAB5AD0ARQAAAAAAAACAACgAQwAAAAAAAACAAC8AQwAAAAAAAACAADcAQwAAAAAAAACAAD0AQwAAAAAAAACLACgAQAAAAAAAAACLADAAQQAAAAAAAACKADgAQQAAAAAAAACKAD4AQQAAAAAAAACFACkAQwAAAAAAAACGADAAQwAAAAAAAACGADgAQwAAAAAAAACFAD4AQwAAAAAAAABTABoAMAAAAAAAAAB6AUsALAAAAAAAAACCAUsALAAAAAAAABCCAUMALAAAAAAAABB6AUMALAAAAAAAAAB6ATsAKwAAAAAAAACCATsAKwAAAAAAABCXATsAKwAAAAAAAACXAUMALAAAAAAAAACXAUsALAAAAAAAAACfATsAKwAAAAAAABCfAUMALAAAAAAAABCfAUsALAAAAAAAABC0ATsAKwAAAAAAAAC0AUMALAAAAAAAAAC0AUsALAAAAAAAAAC8ATsAKwAAAAAAABC8AUMALAAAAAAAABC8AUsALAAAAAAAABDTAUMALAAAAAAAAADTAUsALAAAAAAAAADTASsAKwAAAAAAAADTATMALAAAAAAAAADTATsALAAAAAAAAADbATMAQwAAAAAAAADbATsAQwAAAAAAAADbAUMAQwAAAAAAAADbAUsAQwAAAAAAAADbASsALgAAAAAAAADjASsALgAAAAAAAADjATMAQwAAAAAAAADjATsAQwAAAAAAAADjAUMAQwAAAAAAAADjAUsAQwAAAAAAAADrASsALgAAAAAAAADrATMAQwAAAAAAAADrATsAQwAAAAAAAADrAUMAQwAAAAAAAADrAUsAQwAAAAAAAADzASsAKwAAAAAAABDzATMALAAAAAAAABDzATsALAAAAAAAABDzAUMALAAAAAAAABDzAUsALAAAAAAAABBuAUsAAQAAAAAAAABzAUsAAQAAAAAAAACKAUsAAQAAAAAAAACQAUsAAQAAAAAAAACmAUsAAQAAAAAAAACtAUsAAQAAAAAAAADEAUsAAQAAAAAAAABuAUQAAAAAAAAAAABzAUQAAAAAAAAAAACmAUMAAAAAAAAAAACtAUMAAAAAAAAAAADDAUMAAAAAAAAAAADLAUMAAAAAAAAAAACQAUMAAAAAAAAAAACKAUMAAAAAAAAAAADLAUsAAQAAAAAAAAAMAjsAKwAAAAAAAAAMAkMALAAAAAAAAAAMAksALAAAAAAAAAAUAjsAKwAAAAAAABAUAkMALAAAAAAAABAUAksALAAAAAAAABApAkMAKwAAAAAAAAApAksALAAAAAAAAAAxAkMAKwAAAAAAABAxAksALAAAAAAAABBGAksAKwAAAAAAAABOAksABQAAAAAAAABWAksABQAAAAAAAABeAksABQAAAAAAAABmAksABQAAAAAAAABuAksABQAAAAAAAAB2AksAKwAAAAAAABCLAksAKQAAAAAAAHCTAksAKQAAAAAAAHCbAksAKQAAAAAAAHA=")
-tile_set = SubResource("TileSet_mq8aq")
+[node name="MovingPlatform" type="AnimatableBody2D" parent="." unique_id=1192978266]
+script = ExtResource("123_sa842")
+distance = 320.0
+
+[node name="Sprite2D" type="Sprite2D" parent="MovingPlatform" unique_id=249085916]
+position = Vector2(5204.25, 475.25003)
+scale = Vector2(0.8085952, 0.58984315)
+texture = ExtResource("115_m4ys7")
+
+[node name="Sprite2D5" type="Sprite2D" parent="MovingPlatform" unique_id=18961431]
+position = Vector2(5418, 475.00003)
+scale = Vector2(0.8085952, 0.58984315)
+texture = ExtResource("115_m4ys7")
+
+[node name="Sprite2D6" type="Sprite2D" parent="MovingPlatform" unique_id=1312713828]
+position = Vector2(5639, 474.00003)
+scale = Vector2(0.8085952, 0.58984315)
+texture = ExtResource("115_m4ys7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MovingPlatform" unique_id=2099951413]
+position = Vector2(5203.375, 459.375)
+shape = SubResource("RectangleShape2D_6ikf8")
+one_way_collision = true
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="MovingPlatform" unique_id=919951987]
+position = Vector2(5421, 456)
+shape = SubResource("RectangleShape2D_6ikf8")
+one_way_collision = true
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="MovingPlatform" unique_id=716040592]
+position = Vector2(5638, 458)
+shape = SubResource("RectangleShape2D_6ikf8")
+one_way_collision = true
+
+[node name="enemy_volcano" parent="." unique_id=1347883573 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano2" parent="." unique_id=1406766123 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano3" parent="." unique_id=1864501885 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano4" parent="." unique_id=353095182 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano5" parent="." unique_id=1898424341 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano6" parent="." unique_id=1886698671 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano7" parent="." unique_id=1906738920 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano8" parent="." unique_id=294657648 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano9" parent="." unique_id=1759209762 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano10" parent="." unique_id=1527141279 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano11" parent="." unique_id=913854175 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano12" parent="." unique_id=1279692132 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano13" parent="." unique_id=1974332997 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano14" parent="." unique_id=1617769333 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano15" parent="." unique_id=1005912480 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano16" parent="." unique_id=1758797858 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano17" parent="." unique_id=2016364254 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano18" parent="." unique_id=1443656828 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano19" parent="." unique_id=116505188 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano20" parent="." unique_id=1229405778 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano21" parent="." unique_id=2073526462 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano22" parent="." unique_id=1116742723 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano23" parent="." unique_id=1311460784 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano24" parent="." unique_id=659170762 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano25" parent="." unique_id=1994070794 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano26" parent="." unique_id=2097310331 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano27" parent="." unique_id=815211499 instance=ExtResource("142_ifskl")]
+position = Vector2(235, 486)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano28" parent="." unique_id=1797667835 instance=ExtResource("142_ifskl")]
+position = Vector2(4451, 487)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano29" parent="." unique_id=745399788 instance=ExtResource("142_ifskl")]
+position = Vector2(4722, 549)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano30" parent="." unique_id=569495317 instance=ExtResource("142_ifskl")]
+position = Vector2(3532, 423)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano31" parent="." unique_id=971196910 instance=ExtResource("142_ifskl")]
+position = Vector2(3294, 422)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano32" parent="." unique_id=292240870 instance=ExtResource("142_ifskl")]
+position = Vector2(3887, 298)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano33" parent="." unique_id=1694874393 instance=ExtResource("142_ifskl")]
+position = Vector2(4950, 549)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano34" parent="." unique_id=557005445 instance=ExtResource("142_ifskl")]
+position = Vector2(3063, 422)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano35" parent="." unique_id=198418626 instance=ExtResource("142_ifskl")]
+position = Vector2(2576, 391)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano36" parent="." unique_id=1674036551 instance=ExtResource("142_ifskl")]
+position = Vector2(1468, 487)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano37" parent="." unique_id=1766512049 instance=ExtResource("142_ifskl")]
+position = Vector2(2249, 270)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano38" parent="." unique_id=1821757612 instance=ExtResource("142_ifskl")]
+position = Vector2(1095, 239)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano39" parent="." unique_id=49155475 instance=ExtResource("142_ifskl")]
+position = Vector2(778, 423)
+script = ExtResource("143_qxpbx")
+
+[node name="enemy_volcano40" parent="." unique_id=1096381584 instance=ExtResource("142_ifskl")]
+position = Vector2(671, 160)
+script = ExtResource("143_qxpbx")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=209572158]
+stream = ExtResource("144_qxpbx")
