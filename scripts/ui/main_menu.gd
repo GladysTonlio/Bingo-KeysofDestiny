@@ -18,6 +18,7 @@ func _ready() -> void:
 	%MusicSlider.value_changed.connect(MusicPlayer.set_music_volume)
 	%SfxSlider.value_changed.connect(_on_sfx_changed)
 	%PlayButton.grab_focus()
+	%PlayButton2.pressed.connect(_on_continue_pressed)
 
 func _on_play_pressed() -> void:
 	GameData.reset_all()
@@ -51,3 +52,12 @@ func _on_back_pressed() -> void:
 	%OptionsPanel.visible = false
 	%MenuBox.visible = true
 	%OptionsButton.grab_focus()
+	
+func _on_continue_pressed() -> void:
+	var saved_scene := GameData.load_progress()
+
+	if saved_scene != "" and ResourceLoader.exists(saved_scene):
+		get_tree().change_scene_to_file(saved_scene)
+	else:
+		push_warning("Aucune sauvegarde valide trouvée.")	
+	

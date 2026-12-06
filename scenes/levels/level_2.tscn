@@ -1,0 +1,4792 @@
+[gd_scene format=4 uid="uid://dxxer8k8r50cw"]
+
+[ext_resource type="Texture2D" uid="uid://c4ufvsv63cwrk" path="res://assets/characters/bingo/Idle (1).png" id="2_efxa6"]
+[ext_resource type="Texture2D" uid="uid://b6fj5qjbtjxbs" path="res://assets/characters/bingo/Idle (2).png" id="3_dg77c"]
+[ext_resource type="Texture2D" uid="uid://be8jswse6x2x4" path="res://assets/characters/bingo/Idle (3).png" id="4_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://dn2rhlixl0lpa" path="res://assets/characters/bingo/Idle (4).png" id="5_w48qg"]
+[ext_resource type="Texture2D" uid="uid://bo2j26mrf85bx" path="res://assets/characters/bingo/Idle (5).png" id="6_vivmo"]
+[ext_resource type="Texture2D" uid="uid://du7u0sa483bkm" path="res://assets/characters/bingo/Idle (6).png" id="7_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://b62btwngkt7ql" path="res://assets/characters/bingo/Idle (7).png" id="8_yaehf"]
+[ext_resource type="Texture2D" uid="uid://cuwppjvjecm0" path="res://assets/characters/bingo/Idle (8).png" id="9_074og"]
+[ext_resource type="Texture2D" uid="uid://bnmwvhpg2jadu" path="res://assets/characters/bingo/Idle (9).png" id="10_cegan"]
+[ext_resource type="Texture2D" uid="uid://ce1dvxeuq6fr6" path="res://assets/characters/bingo/Idle (10).png" id="11_82xsv"]
+[ext_resource type="Script" uid="uid://behtaekiaafvq" path="res://scripts/characters/bingo.gd" id="12_ryguw"]
+[ext_resource type="Texture2D" uid="uid://bmqyb2iheuak" path="res://assets/objects/Coin (1).png" id="30_phcyf"]
+[ext_resource type="Texture2D" uid="uid://h6gjnplpcubn" path="res://assets/objects/Key (1).png" id="42_yysqy"]
+[ext_resource type="Texture2D" uid="uid://d317qn8pkqy0y" path="res://assets/volcano/BG.png" id="45_7to3y"]
+[ext_resource type="Texture2D" uid="uid://dvihu6aiab381" path="res://assets/volcano/Separate/128/Tileset/Lava (1).png" id="64_hcbvb"]
+[ext_resource type="Texture2D" uid="uid://bbof673o5a7fh" path="res://assets/volcano/Separate/128/Tileset/Lava (2).png" id="65_16qar"]
+[ext_resource type="Texture2D" uid="uid://25wg6mbn1r8y" path="res://assets/characters/bingo/Dead (1).png" id="65_inymm"]
+[ext_resource type="Texture2D" uid="uid://by4grcwoqaunj" path="res://assets/volcano/Separate/128/Tileset/Tile (8).png" id="66_ftrch"]
+[ext_resource type="Texture2D" uid="uid://ca83yahplbegf" path="res://assets/characters/bingo/Dead (2).png" id="66_jcxqu"]
+[ext_resource type="Texture2D" uid="uid://b2iejarsahssd" path="res://assets/characters/bingo/Dead (3).png" id="67_0arob"]
+[ext_resource type="Texture2D" uid="uid://cvp1asdmmn1ce" path="res://assets/volcano/Separate/128/Tileset/Tile (9).png" id="67_mki5j"]
+[ext_resource type="Texture2D" uid="uid://b8gwakcpsjthi" path="res://assets/characters/bingo/Dead (4).png" id="68_dij0e"]
+[ext_resource type="Texture2D" uid="uid://ccf2lfmyldmok" path="res://assets/volcano/Separate/128/Tileset/Tile (10).png" id="68_dlqj4"]
+[ext_resource type="Texture2D" uid="uid://du88qdpjjvt5s" path="res://assets/characters/bingo/Dead (5).png" id="69_k1udn"]
+[ext_resource type="Texture2D" uid="uid://dujy4x0mpptqm" path="res://assets/volcano/Separate/128/Tileset/Tile (11).png" id="69_kyfxr"]
+[ext_resource type="Texture2D" uid="uid://bsee54blq3beh" path="res://assets/volcano/Separate/128/Tileset/Tile (12).png" id="70_3tak8"]
+[ext_resource type="Texture2D" uid="uid://do1yvw0skadbh" path="res://assets/characters/bingo/Dead (6).png" id="70_wat4s"]
+[ext_resource type="Texture2D" uid="uid://cetqed5dl41dq" path="res://assets/volcano/Separate/128/Tileset/Tile (13).png" id="71_6ikf8"]
+[ext_resource type="Texture2D" uid="uid://dpclbwyfjmwo2" path="res://assets/characters/bingo/Dead (7).png" id="71_ywjan"]
+[ext_resource type="Texture2D" uid="uid://okww2w5d44b1" path="res://assets/characters/bingo/Dead (8).png" id="72_m74q3"]
+[ext_resource type="Texture2D" uid="uid://xsfu7q04qs2j" path="res://assets/volcano/Separate/128/Tileset/Tile (14).png" id="72_plc7n"]
+[ext_resource type="Texture2D" uid="uid://bg5e66v3pj255" path="res://assets/volcano/Separate/128/Tileset/Tile (15).png" id="73_ifskl"]
+[ext_resource type="Texture2D" uid="uid://3r1b8al0s2hu" path="res://assets/characters/bingo/Dead (9).png" id="73_tko6h"]
+[ext_resource type="Texture2D" uid="uid://cbp8due48p7cp" path="res://assets/characters/bingo/Dead (10).png" id="74_am8a1"]
+[ext_resource type="Texture2D" uid="uid://c1dsm7m00fypr" path="res://assets/volcano/Separate/128/Tileset/Tile (16).png" id="74_qxpbx"]
+[ext_resource type="Texture2D" uid="uid://c4h8hgb1ygcav" path="res://assets/characters/bingo/Run (1).png" id="75_4obbf"]
+[ext_resource type="Texture2D" uid="uid://e4ukutkseqqp" path="res://assets/characters/bingo/Jump (1).png" id="75_h6isl"]
+[ext_resource type="Texture2D" uid="uid://dw1raycj1elt5" path="res://assets/volcano/Separate/128/Tileset/Tile (17).png" id="75_yi77s"]
+[ext_resource type="Texture2D" uid="uid://nwo3yhflfc3k" path="res://assets/characters/bingo/Jump (2).png" id="76_53bls"]
+[ext_resource type="Texture2D" uid="uid://docplneshkgdy" path="res://assets/characters/bingo/Run (2).png" id="76_ovcoh"]
+[ext_resource type="Texture2D" uid="uid://0wq7cx522a0g" path="res://assets/volcano/Separate/128/Tileset/Spike.png" id="76_x1c3a"]
+[ext_resource type="Texture2D" uid="uid://dcbej6ebdeu3f" path="res://assets/characters/bingo/Jump (3).png" id="77_lwnsi"]
+[ext_resource type="Texture2D" uid="uid://dgha1ffh2pdra" path="res://assets/characters/bingo/Run (3).png" id="77_ppx11"]
+[ext_resource type="Texture2D" uid="uid://ds30ivsukncv8" path="res://assets/volcano/Separate/128/Tileset/Tile (18).png" id="77_unywo"]
+[ext_resource type="Texture2D" uid="uid://dgu78l5kk17s0" path="res://assets/characters/bingo/Run (4).png" id="78_1yv1y"]
+[ext_resource type="Texture2D" uid="uid://ceeuvtvmh3yoa" path="res://assets/characters/bingo/Jump (4).png" id="78_41lik"]
+[ext_resource type="Texture2D" uid="uid://cra3am78jgb0w" path="res://assets/volcano/Separate/128/Tileset/Tile (19).png" id="78_xpf5m"]
+[ext_resource type="Texture2D" uid="uid://hjbyxa7snj8w" path="res://assets/characters/bingo/Run (5).png" id="79_5yh34"]
+[ext_resource type="Texture2D" uid="uid://cin2gyjhein6v" path="res://assets/characters/bingo/Jump (5).png" id="79_jbvwl"]
+[ext_resource type="Texture2D" uid="uid://cnfc6rd33fb3o" path="res://assets/volcano/Separate/128/Tileset/Tile (20).png" id="79_m2okr"]
+[ext_resource type="Texture2D" uid="uid://ckqo4hue7ulsn" path="res://assets/characters/bingo/Run (6).png" id="80_pjuso"]
+[ext_resource type="Texture2D" uid="uid://0hx0cx75i6f0" path="res://assets/volcano/Separate/128/Tileset/Tile (21).png" id="80_ron1r"]
+[ext_resource type="Texture2D" uid="uid://5htfeh35rbsh" path="res://assets/characters/bingo/Jump (6).png" id="80_sn1fb"]
+[ext_resource type="Texture2D" uid="uid://cb5peklj6kf81" path="res://assets/characters/bingo/Run (7).png" id="81_23xmf"]
+[ext_resource type="Texture2D" uid="uid://dkqm52x5cxn4a" path="res://assets/volcano/Separate/128/Tileset/Tile (22).png" id="81_rk2gi"]
+[ext_resource type="Texture2D" uid="uid://bkodw5hrber10" path="res://assets/characters/bingo/Jump (7).png" id="81_yvsr8"]
+[ext_resource type="Texture2D" uid="uid://b1gw7kjme4nkp" path="res://assets/volcano/Separate/128/Tileset/Tile (23).png" id="82_2rmmu"]
+[ext_resource type="Texture2D" uid="uid://b3niicq6rli4q" path="res://assets/characters/bingo/Run (8).png" id="82_swlj1"]
+[ext_resource type="Texture2D" uid="uid://ngndyrfviqu3" path="res://assets/characters/bingo/Jump (8).png" id="82_vieuh"]
+[ext_resource type="Texture2D" uid="uid://cgtftbjbtcbu6" path="res://assets/volcano/Separate/128/Tileset/Tile (24).png" id="83_wr1fx"]
+[ext_resource type="Texture2D" uid="uid://bcgajq2x78bob" path="res://assets/characters/bingo/Jump (9).png" id="83_yjja3"]
+[ext_resource type="Texture2D" uid="uid://cgdyi1skq3flt" path="res://assets/volcano/Separate/128/Tileset/Tile (25).png" id="84_e5jkd"]
+[ext_resource type="Texture2D" uid="uid://b43c8h7l05l4r" path="res://assets/characters/bingo/Jump (10).png" id="84_l0gw7"]
+[ext_resource type="Texture2D" uid="uid://do3xn24mndvgn" path="res://assets/volcano/Separate/128/Tileset/Tile (26).png" id="85_xetb7"]
+[ext_resource type="Texture2D" uid="uid://v0ijfv68thka" path="res://assets/volcano/Separate/128/Tileset/Tile (27).png" id="86_rlb4d"]
+[ext_resource type="Texture2D" uid="uid://cvj6etl4xurlo" path="res://assets/volcano/Separate/128/Tileset/Tile (1).png" id="87_uumcg"]
+[ext_resource type="Texture2D" uid="uid://dyty15g1rgq3v" path="res://assets/volcano/Separate/128/Tileset/Tile (28).png" id="88_yctfo"]
+[ext_resource type="Texture2D" uid="uid://bm4vlc2mr0upy" path="res://assets/volcano/Separate/128/Tileset/Tile (29).png" id="89_q0twg"]
+[ext_resource type="Texture2D" uid="uid://bky7jgefgtjrx" path="res://assets/volcano/Separate/128/Tileset/Tile (30).png" id="90_cira6"]
+[ext_resource type="Texture2D" uid="uid://ckg2ygtmv3gql" path="res://assets/volcano/Separate/128/Tileset/Tile (31).png" id="91_b6chc"]
+[ext_resource type="Texture2D" uid="uid://ds3cjouu5w3uf" path="res://assets/volcano/Separate/128/Tileset/Tile (32).png" id="92_igh7j"]
+[ext_resource type="Texture2D" uid="uid://buuyfqv3de60g" path="res://assets/volcano/Separate/128/Tileset/Tile (33).png" id="93_o0cvm"]
+[ext_resource type="Texture2D" uid="uid://i7raaxwrjvkh" path="res://assets/volcano/Separate/128/Tileset/Tile (34).png" id="94_qvsp1"]
+[ext_resource type="Texture2D" uid="uid://cutk38irgp02n" path="res://assets/volcano/Separate/128/Tileset/Tile (35).png" id="95_0gp5l"]
+[ext_resource type="Texture2D" uid="uid://byxhrtj2qfe8u" path="res://assets/volcano/Separate/128/Tileset/Tile (36).png" id="96_a1xru"]
+[ext_resource type="Texture2D" uid="uid://b278kbu3dlv1k" path="res://assets/volcano/Separate/128/Tileset/Tile (37).png" id="97_nmxk2"]
+[ext_resource type="Texture2D" uid="uid://d4mo7ak8vhsli" path="res://assets/volcano/Separate/128/Tileset/Tile (2).png" id="98_pndn1"]
+[ext_resource type="Texture2D" uid="uid://bny5r77gyuexp" path="res://assets/volcano/Separate/128/Tileset/Tile (38).png" id="99_cl4v5"]
+[ext_resource type="Texture2D" uid="uid://duw8dy4luct0g" path="res://assets/volcano/Separate/128/Tileset/Tile (39).png" id="100_bbra5"]
+[ext_resource type="Texture2D" uid="uid://iospoifir85i" path="res://assets/volcano/Separate/128/Tileset/Tile (40).png" id="101_vblsd"]
+[ext_resource type="Texture2D" uid="uid://isgnebrp0ro1" path="res://assets/volcano/Separate/128/Tileset/Tile (41).png" id="102_6j2s7"]
+[ext_resource type="Texture2D" uid="uid://cl50ut80d3ew6" path="res://assets/volcano/Separate/128/Tileset/Tile (42).png" id="103_ctj0b"]
+[ext_resource type="Texture2D" uid="uid://ctltth1h7oq1y" path="res://assets/volcano/Separate/128/Tileset/Tile (43).png" id="104_82ucl"]
+[ext_resource type="Texture2D" uid="uid://bq7m8hy70ef0f" path="res://assets/volcano/Separate/128/Tileset/Tile (44).png" id="105_4nefw"]
+[ext_resource type="Texture2D" uid="uid://c2p17xsc6k581" path="res://assets/volcano/Separate/128/Tileset/Tile (45).png" id="106_wro1v"]
+[ext_resource type="Texture2D" uid="uid://cirpjujluf8i2" path="res://assets/volcano/Separate/128/Tileset/Tile (46).png" id="107_0xdex"]
+[ext_resource type="Texture2D" uid="uid://bmd0eyhnmiqsm" path="res://assets/volcano/Separate/128/Tileset/Tile (47).png" id="108_wymj4"]
+[ext_resource type="Texture2D" uid="uid://jvuxdyuhwvp7" path="res://assets/volcano/Separate/128/Tileset/Tile (3).png" id="109_2uew5"]
+[ext_resource type="AudioStream" uid="uid://ch2irk3w7wg5p" path="res://assets/audio/sfx/sfx_jump.wav" id="110_8j51k"]
+[ext_resource type="Texture2D" uid="uid://c4ni560ftyuke" path="res://assets/volcano/Separate/128/Tileset/Tile (48).png" id="110_wgrrf"]
+[ext_resource type="AudioStream" uid="uid://mo41xgo7f80q" path="res://assets/audio/sfx/sfx_lose.wav" id="111_ku67w"]
+[ext_resource type="Texture2D" uid="uid://cfyj4ppkxmx5p" path="res://assets/volcano/Separate/128/Tileset/Tile (49).png" id="111_s0j57"]
+[ext_resource type="Texture2D" uid="uid://bf6ugrfkduqib" path="res://assets/volcano/Separate/128/Tileset/Tile (50).png" id="112_hngg8"]
+[ext_resource type="Texture2D" uid="uid://671c36omdn43" path="res://assets/volcano/Separate/128/Tileset/Tile (51).png" id="113_x3sys"]
+[ext_resource type="Texture2D" uid="uid://c2mher0dvyhmc" path="res://assets/volcano/Separate/128/Tileset/Tile (52).png" id="114_17be7"]
+[ext_resource type="Texture2D" uid="uid://b4mq71eic3uvv" path="res://assets/volcano/Separate/128/Tileset/Tile (53).png" id="115_m4ys7"]
+[ext_resource type="Texture2D" uid="uid://dau2tbe6n6hcc" path="res://assets/volcano/Separate/128/Tileset/Tile (54).png" id="116_cj4yx"]
+[ext_resource type="Script" uid="uid://6qhluc746ufm" path="res://scripts/ui/hud.gd" id="116_fi5fh"]
+[ext_resource type="PackedScene" uid="uid://dy34gr3axo3if" path="res://scenes/objects/key.tscn" id="116_lkwss"]
+[ext_resource type="Script" uid="uid://coa71vi4yev0a" path="res://scripts/objects/kill_zone.gd" id="117_lkwss"]
+[ext_resource type="Texture2D" uid="uid://bm8gbyy2r6o3x" path="res://assets/volcano/Separate/128/Tileset/Tile (55).png" id="117_skn1p"]
+[ext_resource type="Script" uid="uid://64g4l7ko0vdr" path="res://scripts/objects/portal.gd" id="118_7sb8w"]
+[ext_resource type="Texture2D" uid="uid://djkrilyki768b" path="res://assets/volcano/Separate/128/Tileset/Tile (56).png" id="118_3078d"]
+[ext_resource type="Texture2D" uid="uid://c7sqqaqc5msj6" path="res://assets/volcano/Separate/128/Tileset/Tile (57).png" id="119_3ueip"]
+[ext_resource type="AudioStream" uid="uid://c2lje3rownqcv" path="res://assets/audio/sfx/sfx_door_open.wav" id="119_30xvn"]
+[ext_resource type="Texture2D" uid="uid://b6f2xr7dd7qb6" path="res://assets/objects/Door_closed.png" id="119_mknog"]
+[ext_resource type="Texture2D" uid="uid://cq104glp0irco" path="res://assets/volcano/Separate/128/Tileset/Tile (4).png" id="120_g66l2"]
+[ext_resource type="AudioStream" uid="uid://dy3ujg80kccv7" path="res://assets/audio/sfx/sfx_door_locked.wav" id="120_mknog"]
+[ext_resource type="Texture2D" uid="uid://bjl1s88pd5cng" path="res://assets/volcano/Separate/128/Tileset/Tile (58).png" id="121_yq68u"]
+[ext_resource type="Texture2D" uid="uid://ctsxfvoqd0oca" path="res://assets/volcano/Separate/128/Tileset/Tile (59).png" id="122_6rubh"]
+[ext_resource type="Texture2D" uid="uid://6g3hqlmrxmva" path="res://assets/volcano/Separate/128/Tileset/Tile (60).png" id="123_m5su1"]
+[ext_resource type="Texture2D" uid="uid://clw2f4eiro0eh" path="res://assets/volcano/Separate/128/Tileset/Tile (61).png" id="124_n5qch"]
+[ext_resource type="Texture2D" uid="uid://biy3bw640tnw2" path="res://assets/volcano/Separate/128/Tileset/Tile (62).png" id="125_t14rs"]
+[ext_resource type="Texture2D" uid="uid://cohbyjekbmp0d" path="res://assets/volcano/Separate/128/Tileset/Tile (63).png" id="126_7t00k"]
+[ext_resource type="Texture2D" uid="uid://dpg6n6ujfdo7y" path="res://assets/volcano/Separate/128/Tileset/Tile (64).png" id="127_566ln"]
+[ext_resource type="Texture2D" uid="uid://boii5h00xjeq4" path="res://assets/volcano/Separate/128/Tileset/Tile (65).png" id="128_pfl5c"]
+[ext_resource type="Texture2D" uid="uid://b0hqrkg1oxfqc" path="res://assets/volcano/Separate/128/Tileset/Tile (66).png" id="129_k2q8n"]
+[ext_resource type="Texture2D" uid="uid://bso4k5truu47i" path="res://assets/volcano/Separate/128/Tileset/Tile (67).png" id="130_o5yvm"]
+[ext_resource type="Texture2D" uid="uid://chg8p861rxufy" path="res://assets/volcano/Separate/128/Tileset/Tile (5).png" id="131_skaq6"]
+[ext_resource type="Texture2D" uid="uid://cypp70mji44q4" path="res://assets/volcano/Separate/128/Tileset/Tile (68).png" id="132_qlfd0"]
+[ext_resource type="Texture2D" uid="uid://dfx23svmo6swf" path="res://assets/volcano/Separate/128/Static Objects/Barrel (1).png" id="133_2rmmu"]
+[ext_resource type="Texture2D" uid="uid://d3v2p4bdf06k8" path="res://assets/volcano/Separate/128/Tileset/Tile (6).png" id="133_chhcd"]
+[ext_resource type="Texture2D" uid="uid://eekwyft3grgg" path="res://assets/volcano/Separate/128/Tileset/Tile (7).png" id="134_rdw0d"]
+[ext_resource type="Texture2D" uid="uid://0e1lwe5ce8i4" path="res://assets/volcano/Separate/128/Static Objects/Barrel (2).png" id="134_wr1fx"]
+[ext_resource type="Texture2D" uid="uid://bmprtxvl5d5g" path="res://assets/volcano/Separate/128/Static Objects/Barrel (3).png" id="135_e5jkd"]
+[ext_resource type="Texture2D" uid="uid://cov7p4k7x1ls2" path="res://assets/volcano/Separate/128/Static Objects/Crate.png" id="136_xetb7"]
+[ext_resource type="Texture2D" uid="uid://ddotp4wl7fdqv" path="res://assets/volcano/Separate/128/Static Objects/Diamond (1).png" id="137_rlb4d"]
+[ext_resource type="Texture2D" uid="uid://buvaqs24ht5ym" path="res://assets/volcano/Separate/128/Static Objects/Diamond (2).png" id="138_uumcg"]
+[ext_resource type="Texture2D" uid="uid://btjqmmhfe4pi3" path="res://assets/volcano/Separate/128/Static Objects/Diamond (3).png" id="139_yctfo"]
+[ext_resource type="Texture2D" uid="uid://krtxrymfg2wm" path="res://assets/volcano/Separate/128/Static Objects/Door (1).png" id="140_q0twg"]
+[ext_resource type="Texture2D" uid="uid://dt7lkcxhsvd5k" path="res://assets/volcano/Separate/128/Static Objects/Door (2).png" id="141_cira6"]
+[ext_resource type="Texture2D" uid="uid://dxh1qh0d1khmd" path="res://assets/volcano/Separate/128/Static Objects/Door (3).png" id="143_b6chc"]
+[ext_resource type="Texture2D" uid="uid://ccyxdvt3nvgbf" path="res://assets/volcano/Separate/128/Static Objects/Lamp (1).png" id="144_igh7j"]
+[ext_resource type="Texture2D" uid="uid://b441m17uexrpc" path="res://assets/volcano/Separate/128/Static Objects/Lamp (2).png" id="145_o0cvm"]
+[ext_resource type="Texture2D" uid="uid://b5w106sia4h1l" path="res://assets/volcano/Separate/128/Static Objects/Sign (1).png" id="146_qvsp1"]
+[ext_resource type="Texture2D" uid="uid://ds6kasct2co2p" path="res://assets/volcano/Separate/128/Static Objects/Sign (2).png" id="147_0gp5l"]
+[ext_resource type="Texture2D" uid="uid://btkf7llrdayqt" path="res://assets/volcano/Separate/128/Static Objects/Sign (3).png" id="148_a1xru"]
+[ext_resource type="Texture2D" uid="uid://ba4ngna71ag8g" path="res://assets/volcano/Separate/128/Static Objects/Sign (4).png" id="149_nmxk2"]
+[ext_resource type="Texture2D" uid="uid://cdu0bysoqrr05" path="res://assets/volcano/Separate/128/Static Objects/Vase (1).png" id="150_pndn1"]
+[ext_resource type="Texture2D" uid="uid://d12hhav8bdpo5" path="res://assets/volcano/Separate/128/Static Objects/Vase (2).png" id="151_cl4v5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_51fql"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("65_inymm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_jcxqu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_0arob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_dij0e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_k1udn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_wat4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_ywjan")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_m74q3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_tko6h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_am8a1")
+}],
+"loop": 0,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_efxa6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dg77c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ycdy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_w48qg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vivmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2cqfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yaehf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_074og")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_cegan")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_82xsv")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("75_h6isl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_53bls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_lwnsi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_41lik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_jbvwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_sn1fb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_yvsr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_vieuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_yjja3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_l0gw7")
+}],
+"loop": 1,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("75_4obbf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_ovcoh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_ppx11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_1yv1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_5yh34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_pjuso")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_23xmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_swlj1")
+}],
+"loop": 0,
+"name": &"Run",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3tak8"]
+size = Vector2(44, 72)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pth0n"]
+size = Vector2(2098.5, 30.625)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eldx4"]
+size = Vector2(129, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_453yv"]
+size = Vector2(679.5, 61)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t5byb"]
+size = Vector2(1277, 30.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sa842"]
+load_path = "res://.godot/imported/Door_open.png-7a36a0445fcd8bc727ef868a97c66479.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mq8aq"]
+size = Vector2(136, 98)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_51fql"]
+size = Vector2(40, 2000)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t65om"]
+texture = ExtResource("64_hcbvb")
+texture_region_size = Vector2i(128, 128)
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2kup7"]
+texture = ExtResource("65_16qar")
+texture_region_size = Vector2i(128, 128)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xqkfe"]
+texture = ExtResource("66_ftrch")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.834778, -65.00605, 63.834763, -63.83477, 64.4, 62.799995, -63.599995, 61.999992)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s1m4f"]
+texture = ExtResource("67_mki5j")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cssna"]
+texture = ExtResource("68_dlqj4")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-62.436005, -64.37201, 64.371994, -64.37201, 65.34, 64.372, -62.436005, 64.372)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0bqoj"]
+texture = ExtResource("69_kyfxr")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-65.2, -62.799995, 60.4, -62.799995, 64.48482, 63.067566, -62.799995, 64.4)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_prx65"]
+texture = ExtResource("70_3tak8")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.599995, -63.599995, 65.99999, 63.6, -63.599995, 62.799995)
+0:1/0 = 0
+1:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g47ru"]
+texture = ExtResource("71_6ikf8")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-61.65033, -61.65033, 64.48482, -61.65033, 65.90207, 64.48482, -60.233078, 63.067566)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s4uw5"]
+texture = ExtResource("72_plc7n")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-67.34862, -61.49221, 5.324005, 18.876, 33.381485, -5.270767, 61.492203, 4.0994873, 65.34, -60.500004)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q0ukj"]
+texture = ExtResource("73_ifskl")
+texture_region_size = Vector2i(128, 128)
+7:0/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-62.436005, 65.340004, 59.531998, -57.596004, 68.51988, 5.270767, 1.7569122, 62.663483)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sdaoj"]
+texture = ExtResource("74_qxpbx")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-61.492218, -61.49221, -63.404007, 14.036003, 63.404007, 14.036003, 66.17732, -45.094284, 63.834763, -62.66349)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_47plk"]
+texture = ExtResource("75_yi77s")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-65.00606, -63.83477, 61.492203, 63.834763, 2.1258698, 65.90207, -63.06758, 9.212112)
+0:1/0 = 0
+1:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_80qin"]
+texture = ExtResource("76_x1c3a")
+texture_region_size = Vector2i(128, 128)
+0:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64.37201, 63.404, -55.63581, -34.552765, -22.839966, -8.784607, 7.613312, -32.210205, 61.492203, -14.641006, 61.468002, 63.404)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_33gjl"]
+texture = ExtResource("77_unywo")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.404007, -62.436005, 63.404007, -62.436005, 63.404007, -53.724007, 45.979996, -43.076004, 12.099991, 19.844002, -8, 8, -42.108, 15.004005, -52.756004, 4.356003, -62.436005, 10.163994)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+1:5/0 = 0
+4:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dbk2x"]
+texture = ExtResource("78_xpf5m")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64.484825, -61.65033, -63.06758, 63.067566, 63.067566, 63.067566, 61.492203, -62.66349, 61.492203, -62.66349)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_62m1q"]
+texture = ExtResource("79_m2okr")
+texture_region_size = Vector2i(128, 128)
+7:3/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-66, 65.200005, 65.99999, 0.40000153, 64.4, 46.799995, 50.799995, 63.6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_spu2g"]
+texture = ExtResource("80_ron1r")
+6:0/0 = 0
+7:0/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wcmab"]
+texture = ExtResource("81_rk2gi")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+1:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_da5jo"]
+texture = ExtResource("82_2rmmu")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+2:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d2qgj"]
+texture = ExtResource("83_wr1fx")
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cg7ua"]
+texture = ExtResource("84_e5jkd")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+4:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n642u"]
+texture = ExtResource("85_xetb7")
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1csbq"]
+texture = ExtResource("86_rlb4d")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xpkq4"]
+texture = ExtResource("87_uumcg")
+texture_region_size = Vector2i(128, 128)
+7:3/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-61.468002, 64.372, 65.34, 0.48400116, 64.371994, 63.404)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_euenp"]
+texture = ExtResource("88_yctfo")
+texture_region_size = Vector2i(128, 16)
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cq1qr"]
+texture = ExtResource("89_q0twg")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_34t8d"]
+texture = ExtResource("90_cira6")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+1:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t2ola"]
+texture = ExtResource("91_b6chc")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vh71v"]
+texture = ExtResource("92_igh7j")
+texture_region_size = Vector2i(128, 128)
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_weymv"]
+texture = ExtResource("93_o0cvm")
+texture_region_size = Vector2i(128, 128)
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j6t34"]
+texture = ExtResource("94_qvsp1")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_68uv2"]
+texture = ExtResource("95_0gp5l")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jatb1"]
+texture = ExtResource("96_a1xru")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+1:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_03u6b"]
+texture = ExtResource("97_nmxk2")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0act3"]
+texture = ExtResource("98_pndn1")
+texture_region_size = Vector2i(128, 128)
+6:0/0 = 0
+7:0/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64.46281, 0.99173737, 64.4, -63.599995, 65.99999, 63.6, -64.399994, 63.6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wc27o"]
+texture = ExtResource("99_cl4v5")
+texture_region_size = Vector2i(128, 128)
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_atvxx"]
+texture = ExtResource("100_bbra5")
+texture_region_size = Vector2i(128, 128)
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t2kdi"]
+texture = ExtResource("101_vblsd")
+texture_region_size = Vector2i(128, 128)
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c5bn5"]
+texture = ExtResource("102_6j2s7")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-62.436005, -63.404003, 60.5, -62.436005, 62.436005, 64.372, -61.468002, 63.404)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v0j8n"]
+texture = ExtResource("103_ctj0b")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.404007, -65.340004, 63.404007, -62.436005, 61.468002, 64.372, -62.436005, 63.404)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ynbo0"]
+texture = ExtResource("104_82ucl")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-65.00606, -62.66349, 64.371994, -62.436005, 62.436005, -0.48400116, 46.947998, 23.715996, 64.371994, 60.500008, -62.663498, 63.834763)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i1avk"]
+texture = ExtResource("105_4nefw")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-62.663498, -61.49221, 57.978363, -61.49221, 64.371994, 15.004005, 52.755997, 34.364006, 60.320923, 62.663483, -62.436005, 61.46801)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sunxs"]
+texture = ExtResource("106_wro1v")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-65.00606, -62.66349, 63.140503, -62.479332, 62.663483, 9.955887, 36.895325, 6.442047, 38.066605, -6.442047, 4.099472, 20.497406, -50.95069, -36.895325)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+4:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yc07b"]
+texture = ExtResource("107_0xdex")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-61.492218, -61.49221, 61.492203, -61.49221, 12.099991, 24.683998, -8, 8, -40.172005, 14.036003, -64.37201, 4.356003)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+1:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q8i74"]
+texture = ExtResource("108_wymj4")
+7:0/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uf6ar"]
+texture = ExtResource("109_2uew5")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-60.233078, -63.06758, 62.663483, -62.66349, 61.650314, 65.90207, -61.65033, 65.90207)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0wldb"]
+texture = ExtResource("110_wgrrf")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-66, 3.5999985, -66, 3.5999985, -64.37201, -62.436005, 61.468002, -62.436005, 62.799995, 10, 25.200005, 10, 8, -2, -17.199997, 18, -64.399994, 5.2000046)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vfnqf"]
+texture = ExtResource("111_s0j57")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-67.34862, -62.66349, 63.067566, 63.067566, -2.125885, 65.90207, -65.90208, -0.7086334)
+0:1/0 = 0
+1:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_end2h"]
+texture = ExtResource("112_hngg8")
+texture_region_size = Vector2i(128, 128)
+7:3/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-60.32093, 63.834763, 62.663483, 2.9281921, 62.663483, 52.121964, 46.265564, 62.663483)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c4yat"]
+texture = ExtResource("113_x3sys")
+texture_region_size = Vector2i(128, 128)
+6:0/0 = 0
+7:0/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-66, 2.800003, 60.4, -61.199993, 65.34, 8.228004, -43.076004, 63.404, -64.37201, 50.82)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fi4ar"]
+texture = ExtResource("114_17be7")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.834778, -62.66349, 0.5856323, -62.66349, -18.154846, 1.7569122, -40.409172, 22.839966, -62.663498, 6.442047)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+1:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_son43"]
+texture = ExtResource("115_m4ys7")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-38.799995, -13.199997, -21.668686, 1.7569122, -8, -8, 8, -8, 21.66867, -19.326126, 47.436844, -29.867645, 65.00604, -38.066605, 65.00604, -62.66349, -68.399994, -66, -64.399994, -44.399994)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+2:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nmrv0"]
+texture = ExtResource("116_cj4yx")
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2s4cn"]
+texture = ExtResource("117_skn1p")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+4:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x5f4d"]
+texture = ExtResource("118_3078d")
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_otuw8"]
+texture = ExtResource("119_3ueip")
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yb5g6"]
+texture = ExtResource("120_g66l2")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.599995, -62.799995, 65.200005, 2, 64.4, 61.999992, -62.799995, 62.799995)
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dk3kc"]
+texture = ExtResource("121_yq68u")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ukrti"]
+texture = ExtResource("122_6rubh")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+1:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gxst8"]
+texture = ExtResource("123_m5su1")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ymb2y"]
+texture = ExtResource("124_n5qch")
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3lxnk"]
+texture = ExtResource("125_t14rs")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_63q2c"]
+texture = ExtResource("126_7t00k")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rilwu"]
+texture = ExtResource("127_566ln")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+1:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_janxg"]
+texture = ExtResource("128_pfl5c")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_14v61"]
+texture = ExtResource("129_k2q8n")
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_40awx"]
+texture = ExtResource("130_o5yvm")
+texture_region_size = Vector2i(128, 128)
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dn0hc"]
+texture = ExtResource("131_skaq6")
+texture_region_size = Vector2i(128, 128)
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-63.80165, -0.33057404, 63.80165, 64.462814, -64.46281, 63.80165)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qomg0"]
+texture = ExtResource("132_qlfd0")
+texture_region_size = Vector2i(128, 128)
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bbra5"]
+texture = ExtResource("133_2rmmu")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vblsd"]
+texture = ExtResource("134_wr1fx")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6j2s7"]
+texture = ExtResource("135_e5jkd")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ctj0b"]
+texture = ExtResource("136_xetb7")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_82ucl"]
+texture = ExtResource("137_rlb4d")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4nefw"]
+texture = ExtResource("138_uumcg")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wro1v"]
+texture = ExtResource("139_yctfo")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0xdex"]
+texture = ExtResource("140_q0twg")
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wymj4"]
+texture = ExtResource("141_cira6")
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+15:12/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_041op"]
+texture = ExtResource("133_chhcd")
+texture_region_size = Vector2i(128, 128)
+7:0/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-60.399994, 62.799995, 63.6, -61.199993, 62.799995, 62.799995)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2uew5"]
+texture = ExtResource("143_b6chc")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wgrrf"]
+texture = ExtResource("144_igh7j")
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s0j57"]
+texture = ExtResource("145_o0cvm")
+5:0/0 = 0
+6:0/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hngg8"]
+texture = ExtResource("146_qvsp1")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x3sys"]
+texture = ExtResource("147_0gp5l")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+2:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_17be7"]
+texture = ExtResource("148_a1xru")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m4ys7"]
+texture = ExtResource("149_nmxk2")
+texture_region_size = Vector2i(67, 80)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cj4yx"]
+texture = ExtResource("150_pndn1")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_skn1p"]
+texture = ExtResource("151_cl4v5")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cjh3a"]
+texture = ExtResource("134_rdw0d")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-61.492218, -61.49221, 62.663483, -61.49221, 65.00604, 60.320923, -61.468002, 63.404)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_mq8aq"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_t65om")
+sources/1 = SubResource("TileSetAtlasSource_2kup7")
+sources/2 = SubResource("TileSetAtlasSource_80qin")
+sources/3 = SubResource("TileSetAtlasSource_xpkq4")
+sources/4 = SubResource("TileSetAtlasSource_0act3")
+sources/5 = SubResource("TileSetAtlasSource_uf6ar")
+sources/6 = SubResource("TileSetAtlasSource_yb5g6")
+sources/7 = SubResource("TileSetAtlasSource_dn0hc")
+sources/8 = SubResource("TileSetAtlasSource_041op")
+sources/9 = SubResource("TileSetAtlasSource_cjh3a")
+sources/10 = SubResource("TileSetAtlasSource_xqkfe")
+sources/11 = SubResource("TileSetAtlasSource_s1m4f")
+sources/12 = SubResource("TileSetAtlasSource_cssna")
+sources/13 = SubResource("TileSetAtlasSource_0bqoj")
+sources/14 = SubResource("TileSetAtlasSource_prx65")
+sources/15 = SubResource("TileSetAtlasSource_g47ru")
+sources/16 = SubResource("TileSetAtlasSource_s4uw5")
+sources/17 = SubResource("TileSetAtlasSource_q0ukj")
+sources/18 = SubResource("TileSetAtlasSource_sdaoj")
+sources/19 = SubResource("TileSetAtlasSource_47plk")
+sources/20 = SubResource("TileSetAtlasSource_33gjl")
+sources/21 = SubResource("TileSetAtlasSource_dbk2x")
+sources/22 = SubResource("TileSetAtlasSource_62m1q")
+sources/23 = SubResource("TileSetAtlasSource_spu2g")
+sources/24 = SubResource("TileSetAtlasSource_wcmab")
+sources/25 = SubResource("TileSetAtlasSource_da5jo")
+sources/26 = SubResource("TileSetAtlasSource_d2qgj")
+sources/27 = SubResource("TileSetAtlasSource_cg7ua")
+sources/28 = SubResource("TileSetAtlasSource_n642u")
+sources/29 = SubResource("TileSetAtlasSource_1csbq")
+sources/30 = SubResource("TileSetAtlasSource_euenp")
+sources/31 = SubResource("TileSetAtlasSource_cq1qr")
+sources/32 = SubResource("TileSetAtlasSource_34t8d")
+sources/33 = SubResource("TileSetAtlasSource_t2ola")
+sources/34 = SubResource("TileSetAtlasSource_vh71v")
+sources/35 = SubResource("TileSetAtlasSource_weymv")
+sources/36 = SubResource("TileSetAtlasSource_j6t34")
+sources/37 = SubResource("TileSetAtlasSource_68uv2")
+sources/38 = SubResource("TileSetAtlasSource_jatb1")
+sources/39 = SubResource("TileSetAtlasSource_03u6b")
+sources/40 = SubResource("TileSetAtlasSource_wc27o")
+sources/41 = SubResource("TileSetAtlasSource_atvxx")
+sources/42 = SubResource("TileSetAtlasSource_t2kdi")
+sources/43 = SubResource("TileSetAtlasSource_c5bn5")
+sources/44 = SubResource("TileSetAtlasSource_v0j8n")
+sources/45 = SubResource("TileSetAtlasSource_ynbo0")
+sources/46 = SubResource("TileSetAtlasSource_i1avk")
+sources/47 = SubResource("TileSetAtlasSource_sunxs")
+sources/48 = SubResource("TileSetAtlasSource_yc07b")
+sources/49 = SubResource("TileSetAtlasSource_q8i74")
+sources/50 = SubResource("TileSetAtlasSource_0wldb")
+sources/51 = SubResource("TileSetAtlasSource_vfnqf")
+sources/52 = SubResource("TileSetAtlasSource_end2h")
+sources/53 = SubResource("TileSetAtlasSource_c4yat")
+sources/54 = SubResource("TileSetAtlasSource_fi4ar")
+sources/55 = SubResource("TileSetAtlasSource_son43")
+sources/56 = SubResource("TileSetAtlasSource_nmrv0")
+sources/57 = SubResource("TileSetAtlasSource_2s4cn")
+sources/58 = SubResource("TileSetAtlasSource_x5f4d")
+sources/59 = SubResource("TileSetAtlasSource_otuw8")
+sources/60 = SubResource("TileSetAtlasSource_dk3kc")
+sources/61 = SubResource("TileSetAtlasSource_ukrti")
+sources/62 = SubResource("TileSetAtlasSource_gxst8")
+sources/63 = SubResource("TileSetAtlasSource_ymb2y")
+sources/64 = SubResource("TileSetAtlasSource_3lxnk")
+sources/65 = SubResource("TileSetAtlasSource_63q2c")
+sources/66 = SubResource("TileSetAtlasSource_rilwu")
+sources/67 = SubResource("TileSetAtlasSource_janxg")
+sources/68 = SubResource("TileSetAtlasSource_14v61")
+sources/69 = SubResource("TileSetAtlasSource_40awx")
+sources/70 = SubResource("TileSetAtlasSource_qomg0")
+sources/71 = SubResource("TileSetAtlasSource_bbra5")
+sources/72 = SubResource("TileSetAtlasSource_vblsd")
+sources/73 = SubResource("TileSetAtlasSource_6j2s7")
+sources/74 = SubResource("TileSetAtlasSource_ctj0b")
+sources/75 = SubResource("TileSetAtlasSource_82ucl")
+sources/76 = SubResource("TileSetAtlasSource_4nefw")
+sources/77 = SubResource("TileSetAtlasSource_wro1v")
+sources/78 = SubResource("TileSetAtlasSource_0xdex")
+sources/79 = SubResource("TileSetAtlasSource_wymj4")
+sources/80 = SubResource("TileSetAtlasSource_2uew5")
+sources/81 = SubResource("TileSetAtlasSource_wgrrf")
+sources/82 = SubResource("TileSetAtlasSource_s0j57")
+sources/83 = SubResource("TileSetAtlasSource_hngg8")
+sources/84 = SubResource("TileSetAtlasSource_x3sys")
+sources/85 = SubResource("TileSetAtlasSource_17be7")
+sources/86 = SubResource("TileSetAtlasSource_m4ys7")
+sources/87 = SubResource("TileSetAtlasSource_cj4yx")
+sources/88 = SubResource("TileSetAtlasSource_skn1p")
+
+[node name="Main" type="Node2D" unique_id=1945609688]
+
+[node name="Bingo" type="CharacterBody2D" parent="." unique_id=38847164 groups=["player"]]
+position = Vector2(100, 100)
+collision_mask = 17
+script = ExtResource("12_ryguw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Bingo" unique_id=221485653]
+position = Vector2(-58.56249, 225.875)
+scale = Vector2(0.17960216, 0.14714018)
+sprite_frames = SubResource("SpriteFrames_51fql")
+animation = &"Dead"
+
+[node name="Camera2D" type="Camera2D" parent="Bingo" unique_id=750839398]
+position = Vector2(224, 216.155)
+limit_left = 9
+limit_top = -8
+limit_right = 10527
+limit_bottom = 646
+position_smoothing_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bingo" unique_id=328974355]
+position = Vector2(-75, 224)
+shape = SubResource("RectangleShape2D_3tak8")
+
+[node name="JumpSound" type="AudioStreamPlayer" parent="Bingo" unique_id=889265424]
+stream = ExtResource("110_8j51k")
+volume_db = -10.0
+
+[node name="LoseSound" type="AudioStreamPlayer" parent="Bingo" unique_id=27994511]
+stream = ExtResource("111_ku67w")
+
+[node name="BackgroundLayer" type="CanvasLayer" parent="." unique_id=2135587487]
+layer = -10
+
+[node name="Background" type="TextureRect" parent="BackgroundLayer" unique_id=692684602]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = -17.0
+offset_right = 7.0
+offset_bottom = -17.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("45_7to3y")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=929255543]
+script = ExtResource("116_fi5fh")
+
+[node name="Counter" type="HBoxContainer" parent="HUD" unique_id=894618369]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 10
+
+[node name="CoinIcon" type="TextureRect" parent="HUD/Counter" unique_id=1477347577]
+custom_minimum_size = Vector2(30, 40)
+layout_mode = 2
+texture = ExtResource("30_phcyf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CoinLabel" type="Label" parent="HUD/Counter" unique_id=1169639386]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+
+[node name="KeyIcon" type="TextureRect" parent="HUD/Counter" unique_id=693892066]
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("42_yysqy")
+
+[node name="KeyLabel" type="Label" parent="HUD/Counter" unique_id=1835153696]
+layout_mode = 2
+text = "0/3
+"
+
+[node name="Banner" type="Label" parent="HUD" unique_id=1473523117]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 120.0
+offset_bottom = 169.0
+grow_horizontal = 2
+text = "Niveau 2:
+   La terre volcanique"
+horizontal_alignment = 1
+
+[node name="Key2" parent="." unique_id=1776240083 instance=ExtResource("116_lkwss")]
+position = Vector2(10181, 414)
+
+[node name="KillZone" type="Area2D" parent="." unique_id=198263694]
+position = Vector2(559, 525)
+script = ExtResource("117_lkwss")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=1668139001]
+position = Vector2(989.75, 107.3125)
+shape = SubResource("RectangleShape2D_pth0n")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="KillZone" unique_id=1398065794]
+position = Vector2(2620, 123)
+shape = SubResource("RectangleShape2D_eldx4")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="KillZone" unique_id=633994899]
+position = Vector2(4144, 105)
+shape = SubResource("RectangleShape2D_453yv")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="KillZone" unique_id=1838235413]
+position = Vector2(5705, 111)
+shape = SubResource("RectangleShape2D_t5byb")
+
+[node name="Portal" type="Area2D" parent="." unique_id=508116553]
+position = Vector2(10459, 399)
+script = ExtResource("118_7sb8w")
+keys_needed = 1
+closed_texture = ExtResource("119_mknog")
+open_texture = SubResource("CompressedTexture2D_sa842")
+next_scene = "uid://dxxer8k8r50cw"
+
+[node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1749384659]
+scale = Vector2(0.5, 0.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=928160117]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_mq8aq")
+
+[node name="OpenSound" type="AudioStreamPlayer" parent="Portal" unique_id=2048859578]
+stream = ExtResource("119_30xvn")
+
+[node name="LockedSound" type="AudioStreamPlayer" parent="Portal" unique_id=114119196]
+stream = ExtResource("120_mknog")
+
+[node name="WallLeft" type="StaticBody2D" parent="." unique_id=2050967292]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallLeft" unique_id=817684240]
+position = Vector2(-18, -7)
+shape = SubResource("RectangleShape2D_51fql")
+
+[node name="WallRight" type="StaticBody2D" parent="." unique_id=1503814140]
+position = Vector2(1, 7)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallRight" unique_id=264388555]
+position = Vector2(10544, -351)
+shape = SubResource("RectangleShape2D_51fql")
+
+[node name="terrain" type="TileMapLayer" parent="." unique_id=475927147]
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray("AAAEAEsADwAAAAAAAAAMAEsADwAAAAAAAAAUAEsADwAAAAAAAAAcAEsADAAAAAAAAAAcAEMADQAAAAAAAAAEAEMADQAAAAAAAAAUAEMADQAAAAAAAAAMAEMADQAAAAAAAABBAEsACwAAAAAAAABJAEsACwAAAAAAAABRAEsACwAAAAAAAABZAEsACwAAAAAAAABBAEMABQAAAAAAAABJADsAFgAAAAAAAABJAEMAFQAAAAAAAABRAEMAFQAAAAAAAABZAEMAFQAAAAAAAABRADsABAAAAAAAAABZADsABQAAAAAAAAA5AEMADQAAAAAAABA5AEsADAAAAAAAABAdADYANwAAAAAAAAA5ADYANwAAAAAAAAArAC0ANwAAAAAAAABgADUAVgAAAAAAAAAjAEsAAQAAAAAAAAArAEsAAQAAAAAAAAAzAEsAAQAAAAAAAAAkAEMAAAAAAAAAAAAsAEMAAAAAAAAAAAAyAEMAAAAAAAAAAABwAEsAAQAAAAAAAAB4AEsAAQAAAAAAAACAAEsAAQAAAAAAAACIAEsAAQAAAAAAAACQAEsAAQAAAAAAAABwAEMAAAAAAAAAAAB4AEMAAAAAAAAAAACAAEMAAAAAAAAAAACIAEMAAAAAAAAAAACQAEMAAAAAAAAAAABDABoALwAAAAAAAABLABoAMgAAAAAAAABlACgALwAAAAAAAABtACgAMgAAAAAAAAB1ACQANQAAAAAAAAB9ACQAMgAAAAAAAACFACQAMgAAAAAAAACNACQAMgAAAAAAAACVACQANQAAAAAAABCdACgAMgAAAAAAAAClACgAMAAAAAAAAACYAEsAAQAAAAAAAACgAEsAAQAAAAAAAACoAEsAAQAAAAAAAACYAEMAAAAAAAAAAACgAEMAAAAAAAAAAACoAEMAAAAAAAAAAABoAEsAAQAAAAAAAABoAEMAAAAAAAAAAABgAEsADAAAAAAAAABgAEMADAAAAAAAAACwAEMADQAAAAAAABCwAEsADAAAAAAAABC4AEMABQAAAAAAAAC4AEsACwAAAAAAAADAAEsACwAAAAAAAADIAEsACwAAAAAAAADAAEMACwAAAAAAAADIAEMACwAAAAAAAADAADsADQAAAAAAABDIADsABQAAAAAAAABgADsABQAAAAAAAADQAEsABQAAAAAAAADYAEsABQAAAAAAAADfAEsABQAAAAAAAADQAEMAAgAAAAAAAADXAEMAAgAAAAAAAADfAEMAAgAAAAAAAADnADsABQAAAAAAAADnAEMACwAAAAAAAADnAEsACwAAAAAAAADvADsABQAAAAAAAADvAEMACwAAAAAAAADvAEsACwAAAAAAAAD3ADMACAAAAAAAAAD/ADMACQAAAAAAABD3ADsACwAAAAAAAAD3AEMACwAAAAAAAAD/ADsADAAAAAAAAAD/AEMADAAAAAAAAAD/AEsADAAAAAAAAAD3AEsACwAAAAAAAAAGAUMAAAAAAAAAAAAGAUsAAQAAAAAAAAAOAUMAAAAAAAAAAAAOAUsAAQAAAAAAAAAWAUMAAAAAAAAAAAAWAUsAAQAAAAAAAAARASgALwAAAAAAAAAZASgAMgAAAAAAAAAhASgAMAAAAAAAAAA5ATcALwAAAAAAAABBATcAMgAAAAAAAABJATcAMAAAAAAAAAAeAUMAAAAAAAAAAAAeAUsAAQAAAAAAAAAmAUMAAAAAAAAAAAAmAUsAAQAAAAAAAAAuAUMAAAAAAAAAAAAuAUsAAQAAAAAAAAA2AUMAAAAAAAAAAAA2AUsAAQAAAAAAAAA+AUMAAAAAAAAAAAA+AUsAAQAAAAAAAABGAUMAAAAAAAAAAABGAUsAAQAAAAAAAABOAUsACgAAAAAAAABOAUMACQAAAAAAAABWAUMABQAAAAAAAABeAUMABQAAAAAAAABmAUMABQAAAAAAAABWAUsACwAAAAAAAABeAUsACwAAAAAAAABmAUsACwAAAAAAAAAFAAEAJwAAAAAAAAAUAAEAIAAAAAAAAAAcAAEAIAAAAAAAAAAkAAEAIAAAAAAAAAAsAAEAIAAAAAAAAAA0AAEAIAAAAAAAAAA8AAEAIAAAAAAAAABEAAEAIAAAAAAAAABMAAEAIAAAAAAAAABUAAEAIAAAAAAAAABcAAEAIAAAAAAAAABkAAEAIAAAAAAAAABrAAEAIAAAAAAAAAByAAEAIAAAAAAAAAB6AAEAIQAAAAAAAAAMAAEAIQAAAAAAABCCAAEAJwAAAAAAAAB6AAkAKQAAAAAAAAB6ABEAKQAAAAAAAAB6ABkAKQAAAAAAAAB6ABwAKQAAAAAAAACCAAkAJwAAAAAAAACCABEAJwAAAAAAAACCABkAJwAAAAAAAACCABwAJwAAAAAAAACKAAEAJQAAAAAAAACKAAgAJQAAAAAAAACKAA8AJQAAAAAAAACKABcAJQAAAAAAAACKABwAJQAAAAAAAAB5ACgARgAAAAAAAAB5ADAARQAAAAAAAAB5ADgARQAAAAAAAAB5AD0ARQAAAAAAAACAACgAQwAAAAAAAACAAC8AQwAAAAAAAACAADcAQwAAAAAAAACAAD0AQwAAAAAAAACLACgAQAAAAAAAAACLADAAQQAAAAAAAACKADgAQQAAAAAAAACKAD4AQQAAAAAAAACFACkAQwAAAAAAAACGADAAQwAAAAAAAACGADgAQwAAAAAAAACFAD4AQwAAAAAAAABTABoAMAAAAAAAAAB6AUsALAAAAAAAAACCAUsALAAAAAAAABCCAUMALAAAAAAAABB6AUMALAAAAAAAAAB6ATsAKwAAAAAAAACCATsAKwAAAAAAABCXATsAKwAAAAAAAACXAUMALAAAAAAAAACXAUsALAAAAAAAAACfATsAKwAAAAAAABCfAUMALAAAAAAAABCfAUsALAAAAAAAABC0ATsAKwAAAAAAAAC0AUMALAAAAAAAAAC0AUsALAAAAAAAAAC8ATsAKwAAAAAAABC8AUMALAAAAAAAABC8AUsALAAAAAAAABDTAUMALAAAAAAAAADTAUsALAAAAAAAAADTASsAKwAAAAAAAADTATMALAAAAAAAAADTATsALAAAAAAAAADbATMAQwAAAAAAAADbATsAQwAAAAAAAADbAUMAQwAAAAAAAADbAUsAQwAAAAAAAADbASsALgAAAAAAAADjASsALgAAAAAAAADjATMAQwAAAAAAAADjATsAQwAAAAAAAADjAUMAQwAAAAAAAADjAUsAQwAAAAAAAADrASsALgAAAAAAAADrATMAQwAAAAAAAADrATsAQwAAAAAAAADrAUMAQwAAAAAAAADrAUsAQwAAAAAAAADzASsAKwAAAAAAABDzATMALAAAAAAAABDzATsALAAAAAAAABDzAUMALAAAAAAAABDzAUsALAAAAAAAABBuAUsAAQAAAAAAAABzAUsAAQAAAAAAAACKAUsAAQAAAAAAAACQAUsAAQAAAAAAAACmAUsAAQAAAAAAAACtAUsAAQAAAAAAAADEAUsAAQAAAAAAAABuAUQAAAAAAAAAAABzAUQAAAAAAAAAAACmAUMAAAAAAAAAAACtAUMAAAAAAAAAAADDAUMAAAAAAAAAAADLAUMAAAAAAAAAAACQAUMAAAAAAAAAAACKAUMAAAAAAAAAAADLAUsAAQAAAAAAAAAMAjsAKwAAAAAAAAAMAkMALAAAAAAAAAAMAksALAAAAAAAAAAUAjsAKwAAAAAAABAUAkMALAAAAAAAABAUAksALAAAAAAAABApAkMAKwAAAAAAAAApAksALAAAAAAAAAAxAkMAKwAAAAAAABAxAksALAAAAAAAABBGAksAKwAAAAAAAABOAksABQAAAAAAAABWAksABQAAAAAAAABeAksABQAAAAAAAABmAksABQAAAAAAAABuAksABQAAAAAAAAB2AksAKwAAAAAAABCLAksAKQAAAAAAAHCTAksAKQAAAAAAAHCbAksAKQAAAAAAAHA=")
+tile_set = SubResource("TileSet_mq8aq")

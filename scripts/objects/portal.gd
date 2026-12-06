@@ -3,7 +3,7 @@ extends Area2D
 @export var keys_needed := 3
 @export var closed_texture: Texture2D
 @export var open_texture: Texture2D
-@export_file("*.tscn") var next_scene := "res://scenes/ui/main_menu.tscn"
+@export_file("*.tscn") var next_scene := "res://scenes/levels/level_2.tscn"
 
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var open_sound: AudioStreamPlayer = $OpenSound
@@ -24,6 +24,7 @@ func _on_body_entered(body: Node2D) -> void:
 		sprite.texture = open_texture
 		open_sound.play()
 		await get_tree().create_timer(1.5).timeout
+		GameData.save_progress(next_scene)
 		get_tree().change_scene_to_file(next_scene)
 	elif not locked_cooldown:
 		locked_cooldown = true

@@ -57,3 +57,67 @@ func reset_all() -> void:
 	boost_time_left = 0.0
 	coins_changed.emit(coins)
 	keys_changed.emit(keys)
+	
+	
+# ==============================
+# SYSTEME DE SAUVEGARDE
+# ==============================
+
+const SAVE_PATH := "user://save_game.json"
+
+var saved_scene := ""
+
+
+func save_progress(scene_path: String) -> void:
+	saved_scene = scene_path
+
+	var save_data := {
+		"saved_scene": saved_scene
+	}
+
+	var file := FileAccess.open(SAVE_PATH, FileAccess.WRITE)
+
+	if file == null:
+		push_error("Impossible de sauvegarder la progression.")
+		return
+
+	file.store_string(JSON.stringify(save_data))
+	file.close()
+
+	print("Progression sauvegardée : ", saved_scene)
+
+
+func load_progress() -> String:
+	if not FileAccess.file_exists(SAVE_PATH):
+		return ""
+
+	var file := FileAccess.open(SAVE_PATH, FileAccess.READ)
+
+	if file == null:
+		return ""
+
+	var content := file.get_as_text()
+	file.close()
+
+	var data = JSON.parse_string(content)
+
+	if typeof(data) != TYPE_DICTIONARY:
+		return ""
+
+	saved_scene = str(data.get("saved_scene", ""))
+
+	return saved_scene
+
+
+func has_save() -> bool:
+	return FileAccess.file_exists(SAVE_PATH)
+
+
+func delete_save() -> void:
+	if FileAccess.file_exists(SAVE_PATH):
+		DirAccess.remove_absolute(
+			ProjectSettings.globalize_path(SAVE_PATH)
+		)
+
+	saved_scene = ""
+	print("Sauvegarde supprimée.")
