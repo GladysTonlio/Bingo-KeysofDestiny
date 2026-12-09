@@ -975,10 +975,8 @@ script = ExtResource("x33")
 [node name="Portal" type="Area2D" parent="." unique_id=344725850]
 position = Vector2(9248, 332)
 script = ExtResource("x35")
-keys_needed = 3
 closed_texture = ExtResource("x36")
 open_texture = ExtResource("x37")
-next_scene = "res://scenes/ui/main_menu.tscn"
 
 [node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=796596737]
 scale = Vector2(0.5, 0.5)
