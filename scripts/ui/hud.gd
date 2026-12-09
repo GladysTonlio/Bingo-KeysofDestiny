@@ -1,3 +1,4 @@
+
 extends CanvasLayer
 
 @onready var label: Label = $Counter/CoinLabel
@@ -7,8 +8,11 @@ extends CanvasLayer
 func _ready() -> void:
 	GameData.coins_changed.connect(_on_coins_changed)
 	GameData.keys_changed.connect(_on_keys_changed)
-	GameData.reset()
+
+	# Afficher les totaux déjà conservés dans GameData
+	label.text = "x %d" % GameData.coins
 	key_label.text = "%d/%d" % [GameData.keys, GameData.TOTAL_KEYS]
+
 	_show_banner()
 
 func _show_banner() -> void:
@@ -18,11 +22,12 @@ func _show_banner() -> void:
 	banner.add_theme_color_override("font_color", Color(1, 0.86, 0.3))
 	banner.add_theme_color_override("font_outline_color", Color(0, 0, 0))
 	banner.add_theme_constant_override("outline_size", 10)
-	banner.modulate.a = 0.0
+	banner.modulate.a = 0.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+
 	var tw := create_tween()
-	tw.tween_property(banner, "modulate:a", 1.0, 0.5)   # apparition en fondu
-	tw.tween_interval(2.0)                              # reste affiché
-	tw.tween_property(banner, "modulate:a", 0.0, 0.5)   # disparition en fondu
+	tw.tween_property(banner, "modulate:a", 1.0, 0.5)
+	tw.tween_interval(2.0)
+	tw.tween_property(banner, "modulate:a", 0.0, 0.5)
 	tw.tween_callback(banner.hide)
 
 func _on_coins_changed(total: int) -> void:

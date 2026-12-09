@@ -13,6 +13,8 @@ func _ready() -> void:
 func _on_retry_pressed() -> void:
 	get_tree().paused = false
 	GameData.restart_level_state()
+
+
 	get_tree().reload_current_scene()
 
 func _on_menu_pressed() -> void:

@@ -15,6 +15,8 @@ var keys := 0
 var keys_at_level_start := 0   # clés possédées en entrant dans le niveau (pour « Recommencer »)
 var magnet_time_left := 0.0
 var boost_time_left := 0.0
+var checkpoint_coins := 0
+var checkpoint_keys := 0
 
 func _process(delta: float) -> void:
 	if magnet_time_left > 0.0:
@@ -68,6 +70,19 @@ func reset_all() -> void:
 	boost_time_left = 0.0
 	coins_changed.emit(coins)
 	keys_changed.emit(keys)
+	save_checkpoint()
+	
+func save_checkpoint() -> void:
+	checkpoint_coins = coins
+	checkpoint_keys = keys
+
+func restore_checkpoint() -> void:
+	coins = checkpoint_coins
+	keys = checkpoint_keys
+	magnet_time_left = 0.0
+	boost_time_left = 0.0
+	coins_changed.emit(coins)
+	keys_changed.emit(keys)
 	
 	
 # ==============================
@@ -80,10 +95,13 @@ var saved_scene := ""
 
 
 func save_progress(scene_path: String) -> void:
+	save_checkpoint()
 	saved_scene = scene_path
 
 	var save_data := {
-		"saved_scene": saved_scene
+		"saved_scene": saved_scene,
+		"coins": coins,
+		"keys": keys
 	}
 
 	var file := FileAccess.open(SAVE_PATH, FileAccess.WRITE)
@@ -116,7 +134,12 @@ func load_progress() -> String:
 		return ""
 
 	saved_scene = str(data.get("saved_scene", ""))
+	coins = int(data.get("coins", 0))
+	keys = int(data.get("keys", 0))
+	coins_changed.emit(coins)
+	keys_changed.emit(keys)
 
+	save_checkpoint()
 	return saved_scene
 
 

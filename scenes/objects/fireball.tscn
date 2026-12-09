@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://gqkj78uvwa6a"]
+
+[ext_resource type="Script" uid="uid://dtn4qiskmt5rm" path="res://scripts/objects/fireball.gd" id="1_7747e"]
+[ext_resource type="Texture2D" uid="uid://bms1qj0npaah3" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (1).png" id="2_2fcb1"]
+[ext_resource type="Texture2D" uid="uid://dfnbtad4nl2h5" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (2).png" id="3_p5hkt"]
+[ext_resource type="Texture2D" uid="uid://n6evvu8m18gw" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (3).png" id="4_r26aq"]
+[ext_resource type="Texture2D" uid="uid://derbshol0u4c1" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (4).png" id="5_7m85f"]
+[ext_resource type="Texture2D" uid="uid://40aofnajr3wk" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (5).png" id="6_6mqqu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xpf5m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_2fcb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p5hkt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_r26aq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_7m85f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6mqqu")
+}],
+"loop": 1,
+"name": &"fireball",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_m2okr"]
+radius = 9.486833
+
+[node name="Fireball" type="Area2D" unique_id=572131286]
+script = ExtResource("1_7747e")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1226657409]
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_xpf5m")
+animation = &"fireball"
+frame = 2
+frame_progress = 0.6499902
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2050847351]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_m2okr")
