@@ -1,0 +1,28 @@
+Niveau 3 — La forêt glaciale (150 colonnes de 64 px)
+# sol  I sol glissant  = plateforme (traversable par le bas)  M mobile  F qui tombe  C caisse
+~ eau (mortelle)  ^ cristaux (mortels)  v stalactite  E slime  P départ  k clé 1  K clé finale  D porte  A aimant  B booster
+
+                                                                           
+                                                                           
+                                                                           
+                                   ====        k             v             
+                                 B            ==        A                  
+                                 E        ==      ==      E    E           
+   P                   C ^^   ##########              ############   MMM   
+###############   ##########  ##########              ############         
+###############~~~##########~~##########~~~~~~~~~~~~~~############~~~~~~~~~
+###############   ##########  ##########              ############         
+###############   ##########  ##########              ############         
+
+                                                                           
+                                                                           
+                                                                           
+                                    v                  v                   
+ MMM        C                                                              
+        ^^ CCE                E  ^^  K ^ E         ^^      ^^  E     D     
+    IIIIIIIIIIIIII  FF  FF  ################   IIIIIIIIIIIIIIIIIIIIIIIIIIII
+    IIIIIIIIIIIIII          ################   IIIIIIIIIIIIIIIIIIIIIIIIIIII
+~~~~IIIIIIIIIIIIII~~~~~~~~~~################~~~IIIIIIIIIIIIIIIIIIIIIIIIIIII
+    IIIIIIIIIIIIII          ################   IIIIIIIIIIIIIIIIIIIIIIIIIIII
+    IIIIIIIIIIIIII          ################   IIIIIIIIIIIIIIIIIIIIIIIIIIII
+
