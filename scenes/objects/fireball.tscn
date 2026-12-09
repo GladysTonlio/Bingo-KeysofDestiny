@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://gqkj78uvwa6a"]
 
 [ext_resource type="Script" uid="uid://dtn4qiskmt5rm" path="res://scripts/objects/fireball.gd" id="1_7747e"]
-[ext_resource type="Texture2D" uid="uid://bms1qj0npaah3" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (1).png" id="2_2fcb1"]
-[ext_resource type="Texture2D" uid="uid://dfnbtad4nl2h5" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (2).png" id="3_p5hkt"]
-[ext_resource type="Texture2D" uid="uid://n6evvu8m18gw" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (3).png" id="4_r26aq"]
-[ext_resource type="Texture2D" uid="uid://derbshol0u4c1" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (4).png" id="5_7m85f"]
-[ext_resource type="Texture2D" uid="uid://40aofnajr3wk" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (5).png" id="6_6mqqu"]
+[ext_resource type="Texture2D" uid="uid://bms1qj0npaah3" path="res://assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (1).png" id="2_2fcb1"]
+[ext_resource type="Texture2D" uid="uid://dfnbtad4nl2h5" path="res://assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (2).png" id="3_p5hkt"]
+[ext_resource type="Texture2D" uid="uid://n6evvu8m18gw" path="res://assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (3).png" id="4_r26aq"]
+[ext_resource type="Texture2D" uid="uid://derbshol0u4c1" path="res://assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (4).png" id="5_7m85f"]
+[ext_resource type="Texture2D" uid="uid://40aofnajr3wk" path="res://assets/volcano/Separate/256/Animated Objects/Fireball Small/Fireball Small (5).png" id="6_6mqqu"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xpf5m"]
 animations = [{
