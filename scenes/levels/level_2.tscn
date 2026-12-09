@@ -4874,27 +4874,6 @@ shape = SubResource("RectangleShape2D_u6f14")
 position = Vector2(7962.5, -257)
 shape = SubResource("RectangleShape2D_dcu6l")
 
-[node name="Portal" type="Area2D" parent="." unique_id=508116553]
-position = Vector2(10459, 399)
-script = SubResource("GDScript_ifskl")
-keys_needed = 1
-closed_texture = ExtResource("119_mknog")
-open_texture = SubResource("CompressedTexture2D_sa842")
-next_scene = "uid://dxxer8k8r50cw"
-
-[node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1749384659]
-scale = Vector2(0.5, 0.5)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=928160117]
-position = Vector2(-25.5, -6.5)
-shape = SubResource("RectangleShape2D_mq8aq")
-
-[node name="OpenSound" type="AudioStreamPlayer" parent="Portal" unique_id=2048859578]
-stream = ExtResource("119_30xvn")
-
-[node name="LockedSound" type="AudioStreamPlayer" parent="Portal" unique_id=114119196]
-stream = ExtResource("120_mknog")
-
 [node name="WallLeft" type="StaticBody2D" parent="." unique_id=2050967292]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WallLeft" unique_id=817684240]
@@ -5113,6 +5092,7 @@ script = ExtResource("145_unywo")
 keys_needed = 2
 closed_texture = ExtResource("146_xpf5m")
 open_texture = ExtResource("147_m2okr")
+next_scene = "res://scenes/levels/level_3.tscn"
 
 [node name="Sprite2D" type="Sprite2D" parent="Portal2" unique_id=997717021]
 scale = Vector2(0.5, 0.5)

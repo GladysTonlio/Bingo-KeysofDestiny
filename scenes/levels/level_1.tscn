@@ -21862,6 +21862,7 @@ script = ExtResource("118_7sb8w")
 keys_needed = 1
 closed_texture = ExtResource("119_mknog")
 open_texture = ExtResource("122_c5hdu")
+next_scene = "res://scenes/levels/level_2.tscn"
 
 [node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1749384659]
 scale = Vector2(0.5, 0.5)

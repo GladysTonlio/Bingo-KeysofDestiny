@@ -13,6 +13,7 @@ func _ready() -> void:
 	label.text = "x %d" % GameData.coins
 	key_label.text = "%d/%d" % [GameData.keys, GameData.TOTAL_KEYS]
 
+	GameData.begin_level.call_deferred()   # note les pièces/clés du début de niveau + sauvegarde
 	_show_banner()
 
 func _show_banner() -> void:
