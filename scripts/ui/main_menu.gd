@@ -20,6 +20,7 @@ func _ready() -> void:
 	%SfxSlider.value_changed.connect(_on_sfx_changed)
 	%PlayButton.grab_focus()
 	%PlayButton2.pressed.connect(_on_continue_pressed)
+	%PlayButton2.disabled = not GameData.has_save()
 
 func _on_play_pressed() -> void:
 	GameData.reset_all()
