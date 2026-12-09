@@ -12,6 +12,7 @@ const BOOST_MULTIPLIER := 1.3  # force du saut : 1.3 donne environ 1,7x plus hau
 
 var coins := 0
 var keys := 0
+var keys_at_level_start := 0   # clés possédées en entrant dans le niveau (pour « Recommencer »)
 var magnet_time_left := 0.0
 var boost_time_left := 0.0
 
@@ -48,7 +49,17 @@ func reset() -> void:
 	coins = 0
 	magnet_time_left = 0.0
 	boost_time_left = 0.0
+	keys_at_level_start = keys
 	coins_changed.emit(coins)
+
+# « Recommencer » : on rejoue le niveau avec les clés déjà gagnées dans les niveaux précédents
+func restart_level_state() -> void:
+	coins = 0
+	keys = keys_at_level_start
+	magnet_time_left = 0.0
+	boost_time_left = 0.0
+	coins_changed.emit(coins)
+	keys_changed.emit(keys)
 
 func reset_all() -> void:
 	coins = 0
