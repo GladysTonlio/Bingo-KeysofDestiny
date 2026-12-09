@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://dxg0g2qu86f1e"]
 
-[ext_resource type="Texture2D" uid="uid://o6jlec57ckd5" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Torch/Torch (1).png" id="1_si6la"]
-[ext_resource type="Texture2D" uid="uid://bvtk85v3w2yjb" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Torch/Torch (2).png" id="2_0r25l"]
-[ext_resource type="Texture2D" uid="uid://ja7qytn6ugg5" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Torch/Torch (3).png" id="3_ixpgn"]
-[ext_resource type="Texture2D" uid="uid://bnt5r512vb6ob" path="res://Nouveau dossier/assets/volcano/Separate/256/Animated Objects/Torch/Torch (4).png" id="4_x4uh8"]
+[ext_resource type="Texture2D" uid="uid://o6jlec57ckd5" path="res://assets/volcano/Separate/256/Animated Objects/Torch/Torch (1).png" id="1_si6la"]
+[ext_resource type="Texture2D" uid="uid://bvtk85v3w2yjb" path="res://assets/volcano/Separate/256/Animated Objects/Torch/Torch (2).png" id="2_0r25l"]
+[ext_resource type="Texture2D" uid="uid://ja7qytn6ugg5" path="res://assets/volcano/Separate/256/Animated Objects/Torch/Torch (3).png" id="3_ixpgn"]
+[ext_resource type="Texture2D" uid="uid://bnt5r512vb6ob" path="res://assets/volcano/Separate/256/Animated Objects/Torch/Torch (4).png" id="4_x4uh8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_mq8aq"]
 animations = [{
