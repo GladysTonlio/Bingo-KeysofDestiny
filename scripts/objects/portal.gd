@@ -1,9 +1,9 @@
 extends Area2D
 
-@export var keys_needed := 3
+@export var keys_needed := 1
 @export var closed_texture: Texture2D
 @export var open_texture: Texture2D
-@export_file("*.tscn") var next_scene := "res://scenes/ui/main_menu.tscn"
+@export_file("*.tscn") var next_scene := "res://scenes/levels/level_3.tscn"
 
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var open_sound: AudioStreamPlayer = $OpenSound

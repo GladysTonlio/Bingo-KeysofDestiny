@@ -21860,10 +21860,9 @@ shape = SubResource("RectangleShape2D_t5byb")
 [node name="Portal" type="Area2D" parent="." unique_id=508116553]
 position = Vector2(10459, 399)
 script = ExtResource("118_7sb8w")
-keys_needed = 1
 closed_texture = ExtResource("119_mknog")
 open_texture = SubResource("CompressedTexture2D_sa842")
-next_scene = "uid://c2f4n67kbb1la"
+next_scene = "uid://ceteopobwf2hi"
 
 [node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1749384659]
 scale = Vector2(0.5, 0.5)
