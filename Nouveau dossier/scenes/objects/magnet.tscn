@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://dmobuy6idg6f8"]
+
+[node name="Magnet" type="Area2D" unique_id=1539247595]

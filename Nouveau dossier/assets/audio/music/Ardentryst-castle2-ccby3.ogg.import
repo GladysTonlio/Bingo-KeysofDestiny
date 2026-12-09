@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://8x3jmxn23bob"
+path="res://.godot/imported/Ardentryst-castle2-ccby3.ogg-2aa475a38d7aedf6c78a4630327d467d.oggvorbisstr"
+
+[deps]
+
+source_file="res://Nouveau dossier/assets/audio/music/Ardentryst-castle2-ccby3.ogg"
+dest_files=["res://.godot/imported/Ardentryst-castle2-ccby3.ogg-2aa475a38d7aedf6c78a4630327d467d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -12,7 +12,7 @@ func _ready() -> void:
 
 func _on_retry_pressed() -> void:
 	get_tree().paused = false
-	GameData.reset_all()
+	GameData.restore_checkpoint()
 	get_tree().reload_current_scene()
 
 func _on_menu_pressed() -> void:

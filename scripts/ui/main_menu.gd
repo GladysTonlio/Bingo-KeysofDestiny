@@ -6,6 +6,7 @@ const LEVEL_SCENE := "res://scenes/levels/level_1.tscn"
 var _loading := false
 
 func _ready() -> void:
+	MusicPlayer.play_music(preload("res://assets/audio/music/music_forest.wav"))
 	theme = UITheme.create()
 	ResourceLoader.load_threaded_request(LEVEL_SCENE)   # préchargement pendant le menu
 	%OptionsPanel.visible = false
