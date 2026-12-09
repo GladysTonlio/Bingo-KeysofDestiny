@@ -2,6 +2,7 @@ extends AudioStreamPlayer
 
 var music_volume := 0.7
 var sfx_volume := 0.9
+var _default_stream: AudioStream   # musique du menu / niveau 1, rétablie à la sortie d'un niveau spécial
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -14,6 +15,7 @@ func _ready() -> void:
 	bus = "Music"
 	set_music_volume(music_volume)
 	set_sfx_volume(sfx_volume)
+	_default_stream = stream
 	if stream and not playing:
 		play()
 	# Les sons de saut, pièce, clé... passent automatiquement par le réglage « Effets »
@@ -43,3 +45,20 @@ func play_sfx(sound: AudioStream) -> void:
 	add_child(p)
 	p.finished.connect(p.queue_free)
 	p.play()
+
+# Change la musique (ex. niveau de glace). Ne relance pas la piste si c'est déjà celle-ci.
+func change_music(new_stream: AudioStream) -> void:
+	if new_stream == null or stream == new_stream:
+		return
+	var wav := new_stream as AudioStreamWAV
+	if wav:
+		wav.loop_mode = AudioStreamWAV.LOOP_FORWARD
+		wav.loop_begin = 0
+		wav.loop_end = wav.data.size() >> 1   # 16 bits mono : 2 octets par échantillon
+	stream = new_stream
+	play()
+
+func restore_default_music() -> void:
+	if _default_stream != null and stream != _default_stream:
+		stream = _default_stream
+		play()
