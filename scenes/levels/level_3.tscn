@@ -60,7 +60,7 @@
 [ext_resource type="Texture2D" uid="uid://dxhwbjupb1dmp" path="res://assets/ice/png/256/objects/Barrel (2).png" id="x14"]
 [ext_resource type="Texture2D" uid="uid://c34xwok8u1s7t" path="res://assets/ice/png/256/objects/Tree (1).png" id="x15"]
 [ext_resource type="TileSet" uid="uid://bto7qnw0dfnq3" path="res://scenes/levels/tileset_ice.tres" id="x16"]
-[ext_resource type="Script" uid="uid://bwr8wswiuryyj" path="res://scripts/objects/moving_platform.gd" id="x17"]
+[ext_resource type="Script" uid="uid://ifurguk3fdgc" path="res://scripts/objects/moving_platform_l1.gd" id="x17"]
 [ext_resource type="Texture2D" uid="uid://dhcg3jaxdlq3d" path="res://assets/ice/png/256/tiles/Tile (7).png" id="x18"]
 [ext_resource type="Texture2D" uid="uid://xkd66soy7qog" path="res://assets/ice/png/256/tiles/Tile (22).png" id="x19"]
 [ext_resource type="Texture2D" uid="uid://nh5eky5al12v" path="res://assets/ice/png/256/tiles/Tile (9).png" id="x20"]
@@ -475,9 +475,9 @@ tile_map_data = PackedByteArray("AAAPAAgALwAAAAAAAAAPAAkAMAAAAAAAAAAPAAoAMAAAAAA
 tile_set = ExtResource("x16")
 
 [node name="MovingPlatform1" type="AnimatableBody2D" parent="." unique_id=101193440]
-position = Vector2(4512, 417)
+position = Vector2(4384, 417)
 script = ExtResource("x17")
-distance = 256.0
+distance = 128.0
 duration = 2.6
 
 [node name="Sprite2D1" type="Sprite2D" parent="MovingPlatform1" unique_id=1220289824]
@@ -501,9 +501,9 @@ shape = SubResource("S1")
 one_way_collision = true
 
 [node name="MovingPlatform2" type="AnimatableBody2D" parent="." unique_id=829744921]
-position = Vector2(4960, 289)
+position = Vector2(4896, 417)
 script = ExtResource("x17")
-distance = -256.0
+distance = -128.0
 duration = 2.6
 
 [node name="Sprite2D1" type="Sprite2D" parent="MovingPlatform2" unique_id=630835102]
@@ -859,10 +859,10 @@ position = Vector2(2752, 303)
 position = Vector2(3264, 303)
 
 [node name="Coin28" parent="." unique_id=1725849531 instance=ExtResource("x27")]
-position = Vector2(4704, 199)
+position = Vector2(4640, 330)
 
 [node name="Coin29" parent="." unique_id=764535938 instance=ExtResource("x27")]
-position = Vector2(4928, 165)
+position = Vector2(4768, 300)
 
 [node name="Coin30" parent="." unique_id=1036980291 instance=ExtResource("x27")]
 position = Vector2(3616, 373)
@@ -946,7 +946,7 @@ position = Vector2(8544, 373)
 position = Vector2(4544, 297)
 
 [node name="Coin57" parent="." unique_id=1110674656 instance=ExtResource("x27")]
-position = Vector2(4736, 267)
+position = Vector2(4896, 330)
 
 [node name="Coin58" parent="." unique_id=914844719 instance=ExtResource("x27")]
 position = Vector2(6176, 307)
