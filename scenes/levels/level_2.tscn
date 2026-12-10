@@ -5147,6 +5147,7 @@ color = Color(1, 0.78431374, 0.23529412, 1)
 color_ramp = SubResource("Gradient_kfvix")
 
 [node name="Coins" type="Node2D" parent="."]
+z_index = -1
 
 [node name="Coin1" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(272, 390)
