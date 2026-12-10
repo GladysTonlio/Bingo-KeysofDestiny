@@ -132,7 +132,7 @@
 [ext_resource type="Texture2D" uid="uid://krtxrymfg2wm" path="res://assets/volcano/Separate/128/Static Objects/Door (1).png" id="140_q0twg"]
 [ext_resource type="Texture2D" uid="uid://dt7lkcxhsvd5k" path="res://assets/volcano/Separate/128/Static Objects/Door (2).png" id="141_cira6"]
 [ext_resource type="PackedScene" uid="uid://11svc80ksh8u" path="res://scenes/characters/enemy_volcano.tscn" id="142_ifskl"]
-[ext_resource type="PackedScene" path="res://scenes/objects/diamond.tscn" id="diamond_scene"]
+[ext_resource type="PackedScene" uid="uid://cgf5xlnuqu8xx" path="res://scenes/objects/coin.tscn" id="coin_scene"]
 [ext_resource type="Texture2D" uid="uid://dxh1qh0d1khmd" path="res://assets/volcano/Separate/128/Static Objects/Door (3).png" id="143_b6chc"]
 [ext_resource type="Script" uid="uid://cpymod730uru3" path="res://scripts/characters/enemy_volcano.gd" id="143_qxpbx"]
 [ext_resource type="Script" uid="uid://gp3h3fh7sni3" path="res://scripts/objects/level_music.gd" id="143_yi77s"]
@@ -5146,159 +5146,159 @@ scale_amount_max = 4.0
 color = Color(1, 0.78431374, 0.23529412, 1)
 color_ramp = SubResource("Gradient_kfvix")
 
-[node name="Diamonds" type="Node2D" parent="."]
+[node name="Coins" type="Node2D" parent="."]
 
-[node name="Diamond1" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin1" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1350, 466)
 
-[node name="Diamond2" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin2" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1390, 450)
 
-[node name="Diamond3" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin3" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1430, 450)
 
-[node name="Diamond4" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin4" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1470, 466)
 
-[node name="Diamond5" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin5" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1670, 466)
 
-[node name="Diamond6" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin6" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1708, 450)
 
-[node name="Diamond7" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin7" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1746, 450)
 
-[node name="Diamond8" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin8" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(1784, 466)
 
-[node name="Diamond9" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin9" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2360, 466)
 
-[node name="Diamond10" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin10" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2390, 453)
 
-[node name="Diamond11" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin11" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2420, 448)
 
-[node name="Diamond12" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin12" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2450, 453)
 
-[node name="Diamond13" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin13" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2480, 466)
 
-[node name="Diamond14" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin14" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2680, 466)
 
-[node name="Diamond15" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin15" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2725, 453)
 
-[node name="Diamond16" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin16" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2770, 448)
 
-[node name="Diamond17" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin17" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2815, 453)
 
-[node name="Diamond18" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin18" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(2860, 466)
 
-[node name="Diamond19" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin19" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(4600, 530)
 
-[node name="Diamond20" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin20" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(4670, 519)
 
-[node name="Diamond21" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin21" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(4740, 513)
 
-[node name="Diamond22" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin22" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(4810, 513)
 
-[node name="Diamond23" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin23" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(4880, 519)
 
-[node name="Diamond24" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin24" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(4950, 530)
 
-[node name="Diamond25" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin25" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5170, 522)
 
-[node name="Diamond26" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin26" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5270, 511)
 
-[node name="Diamond27" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin27" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5370, 505)
 
-[node name="Diamond28" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin28" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5470, 505)
 
-[node name="Diamond29" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin29" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5570, 511)
 
-[node name="Diamond30" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin30" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5670, 522)
 
-[node name="Diamond31" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin31" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5900, 402)
 
-[node name="Diamond32" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin32" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(5990, 391)
 
-[node name="Diamond33" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin33" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(6080, 385)
 
-[node name="Diamond34" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin34" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(6170, 385)
 
-[node name="Diamond35" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin35" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(6260, 391)
 
-[node name="Diamond36" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin36" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(6350, 402)
 
-[node name="Diamond37" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin37" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(7300, 450)
 
-[node name="Diamond38" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin38" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(7345, 437)
 
-[node name="Diamond39" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin39" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(7390, 432)
 
-[node name="Diamond40" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin40" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(7435, 437)
 
-[node name="Diamond41" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin41" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(7480, 450)
 
-[node name="Diamond42" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin42" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(8380, 482)
 
-[node name="Diamond43" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin43" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(8405, 464)
 
-[node name="Diamond44" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin44" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(8430, 482)
 
-[node name="Diamond45" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin45" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(9640, 506)
 
-[node name="Diamond46" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin46" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(9680, 488)
 
-[node name="Diamond47" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin47" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(9720, 506)
 
-[node name="Diamond48" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin48" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(9940, 418)
 
-[node name="Diamond49" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin49" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(10000, 402)
 
-[node name="Diamond50" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin50" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(10060, 402)
 
-[node name="Diamond51" parent="Diamonds" instance=ExtResource("diamond_scene")]
+[node name="Coin51" parent="Coins" instance=ExtResource("coin_scene")]
 position = Vector2(10120, 418)
 
 [node name="enemy_volcano41" parent="." instance=ExtResource("142_ifskl")]
