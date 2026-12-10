@@ -62,6 +62,7 @@
 [ext_resource type="Texture2D" uid="uid://c34xwok8u1s7t" path="res://assets/ice/png/256/objects/Tree (1).png" id="x15"]
 [ext_resource type="TileSet" uid="uid://bto7qnw0dfnq3" path="res://scenes/levels/tileset_ice.tres" id="x16"]
 [ext_resource type="Script" uid="uid://ifurguk3fdgc" path="res://scripts/objects/moving_platform_l1.gd" id="x17"]
+[ext_resource type="PackedScene" path="res://scenes/objects/snow_fx.tscn" id="snow_fx"]
 [ext_resource type="Texture2D" uid="uid://dhcg3jaxdlq3d" path="res://assets/ice/png/256/tiles/Tile (7).png" id="x18"]
 [ext_resource type="Texture2D" uid="uid://nh5eky5al12v" path="res://assets/ice/png/256/tiles/Tile (9).png" id="x20"]
 [ext_resource type="Script" uid="uid://bnhngmwd7wehf" path="res://scripts/objects/falling_platform.gd" id="x21"]
@@ -1070,3 +1071,5 @@ grow_horizontal = 2
 text = "Niveau 3:
    La forêt glaciale"
 horizontal_alignment = 1
+
+[node name="SnowFX" parent="." instance=ExtResource("snow_fx")]
