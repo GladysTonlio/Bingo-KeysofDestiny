@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://bnmwvhpg2jadu" path="res://assets/characters/bingo/Idle (9).png" id="10_cegan"]
 [ext_resource type="Texture2D" uid="uid://ce1dvxeuq6fr6" path="res://assets/characters/bingo/Idle (10).png" id="11_82xsv"]
 [ext_resource type="Script" uid="uid://behtaekiaafvq" path="res://scripts/characters/bingo.gd" id="12_ryguw"]
+[ext_resource type="Texture2D" uid="uid://5lpgykrlujqk" path="res://assets/ice/png/128/tiles/Tile (8).png" id="19_getng"]
 [ext_resource type="Texture2D" uid="uid://bmqyb2iheuak" path="res://assets/objects/Coin (1).png" id="30_phcyf"]
 [ext_resource type="Texture2D" uid="uid://h6gjnplpcubn" path="res://assets/objects/Key (1).png" id="42_yysqy"]
 [ext_resource type="Texture2D" uid="uid://25wg6mbn1r8y" path="res://assets/characters/bingo/Dead (1).png" id="65_inymm"]
@@ -60,9 +61,8 @@
 [ext_resource type="Texture2D" uid="uid://dxhwbjupb1dmp" path="res://assets/ice/png/256/objects/Barrel (2).png" id="x14"]
 [ext_resource type="Texture2D" uid="uid://c34xwok8u1s7t" path="res://assets/ice/png/256/objects/Tree (1).png" id="x15"]
 [ext_resource type="TileSet" uid="uid://bto7qnw0dfnq3" path="res://scenes/levels/tileset_ice.tres" id="x16"]
-[ext_resource type="Script" uid="uid://bwr8wswiuryyj" path="res://scripts/objects/moving_platform.gd" id="x17"]
+[ext_resource type="Script" uid="uid://ifurguk3fdgc" path="res://scripts/objects/moving_platform_l1.gd" id="x17"]
 [ext_resource type="Texture2D" uid="uid://dhcg3jaxdlq3d" path="res://assets/ice/png/256/tiles/Tile (7).png" id="x18"]
-[ext_resource type="Texture2D" uid="uid://xkd66soy7qog" path="res://assets/ice/png/256/tiles/Tile (22).png" id="x19"]
 [ext_resource type="Texture2D" uid="uid://nh5eky5al12v" path="res://assets/ice/png/256/tiles/Tile (9).png" id="x20"]
 [ext_resource type="Script" uid="uid://bnhngmwd7wehf" path="res://scripts/objects/falling_platform.gd" id="x21"]
 [ext_resource type="Texture2D" uid="uid://doelgm2ho5g06" path="res://assets/ice/png/256/objects/Crate.png" id="x22"]
@@ -475,9 +475,9 @@ tile_map_data = PackedByteArray("AAAPAAgALwAAAAAAAAAPAAkAMAAAAAAAAAAPAAoAMAAAAAA
 tile_set = ExtResource("x16")
 
 [node name="MovingPlatform1" type="AnimatableBody2D" parent="." unique_id=101193440]
-position = Vector2(4512, 417)
+position = Vector2(4384, 417)
 script = ExtResource("x17")
-distance = 256.0
+distance = 128.0
 duration = 2.6
 
 [node name="Sprite2D1" type="Sprite2D" parent="MovingPlatform1" unique_id=1220289824]
@@ -486,9 +486,9 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("x18")
 
 [node name="Sprite2D2" type="Sprite2D" parent="MovingPlatform1" unique_id=809962001]
-position = Vector2(0, 32)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("x19")
+position = Vector2(0.00018978119, 29.000013)
+scale = Vector2(0.5253911, 0.4531252)
+texture = ExtResource("19_getng")
 
 [node name="Sprite2D3" type="Sprite2D" parent="MovingPlatform1" unique_id=417504966]
 position = Vector2(64, 32)
@@ -496,14 +496,14 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("x20")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MovingPlatform1" unique_id=515911557]
-position = Vector2(0, 13.5)
+position = Vector2(-4, 15)
 shape = SubResource("S1")
 one_way_collision = true
 
 [node name="MovingPlatform2" type="AnimatableBody2D" parent="." unique_id=829744921]
-position = Vector2(4960, 289)
+position = Vector2(4896, 417)
 script = ExtResource("x17")
-distance = -256.0
+distance = -128.0
 duration = 2.6
 
 [node name="Sprite2D1" type="Sprite2D" parent="MovingPlatform2" unique_id=630835102]
@@ -512,9 +512,9 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("x18")
 
 [node name="Sprite2D2" type="Sprite2D" parent="MovingPlatform2" unique_id=782225296]
-position = Vector2(0, 32)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("x19")
+position = Vector2(1.0001793, 27.000002)
+scale = Vector2(0.53515345, 0.41406253)
+texture = ExtResource("19_getng")
 
 [node name="Sprite2D3" type="Sprite2D" parent="MovingPlatform2" unique_id=1785063934]
 position = Vector2(64, 32)
@@ -522,7 +522,7 @@ scale = Vector2(0.25, 0.25)
 texture = ExtResource("x20")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MovingPlatform2" unique_id=1584497639]
-position = Vector2(0, 13.5)
+position = Vector2(-9, 16)
 shape = SubResource("S2")
 one_way_collision = true
 
@@ -859,10 +859,10 @@ position = Vector2(2752, 303)
 position = Vector2(3264, 303)
 
 [node name="Coin28" parent="." unique_id=1725849531 instance=ExtResource("x27")]
-position = Vector2(4704, 199)
+position = Vector2(4640, 330)
 
 [node name="Coin29" parent="." unique_id=764535938 instance=ExtResource("x27")]
-position = Vector2(4928, 165)
+position = Vector2(4768, 300)
 
 [node name="Coin30" parent="." unique_id=1036980291 instance=ExtResource("x27")]
 position = Vector2(3616, 373)
@@ -946,7 +946,7 @@ position = Vector2(8544, 373)
 position = Vector2(4544, 297)
 
 [node name="Coin57" parent="." unique_id=1110674656 instance=ExtResource("x27")]
-position = Vector2(4736, 267)
+position = Vector2(4896, 330)
 
 [node name="Coin58" parent="." unique_id=914844719 instance=ExtResource("x27")]
 position = Vector2(6176, 307)
