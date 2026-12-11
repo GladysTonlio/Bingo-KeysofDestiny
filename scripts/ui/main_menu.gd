@@ -10,6 +10,11 @@ func _ready() -> void:
 	_fit_background()
 	MusicPlayer.play_music(preload("res://assets/audio/music/music_forest.wav"))
 	theme = UITheme.create()
+	# un bouton par monde : forêt, volcan, glace, et l'or des séparations pour Quit
+	UITheme.style_world_button(%PlayButton2, Color(0.4, 0.85, 0.5))
+	UITheme.style_world_button(%PlayButton, Color(1.0, 0.55, 0.2))
+	UITheme.style_world_button(%OptionsButton, Color(0.55, 0.82, 1.0))
+	UITheme.style_world_button(%QuitButton, Color(1.0, 0.82, 0.32))
 	ResourceLoader.load_threaded_request(LEVEL_SCENE)   # préchargement pendant le menu
 	%OptionsPanel.visible = false
 	%MusicSlider.value = MusicPlayer.music_volume
