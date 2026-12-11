@@ -6,6 +6,8 @@ const LEVEL_SCENE := "res://scenes/levels/level_1.tscn"
 var _loading := false
 
 func _ready() -> void:
+	resized.connect(_fit_background)
+	_fit_background()
 	MusicPlayer.play_music(preload("res://assets/audio/music/music_forest.wav"))
 	theme = UITheme.create()
 	ResourceLoader.load_threaded_request(LEVEL_SCENE)   # préchargement pendant le menu
@@ -63,3 +65,16 @@ func _on_continue_pressed() -> void:
 	else:
 		push_warning("Aucune sauvegarde valide trouvée.")	
 	
+
+# Fond des trois mondes : le shader et les particules suivent la taille de la fenêtre.
+func _fit_background() -> void:
+	var s := size
+	if s.x <= 0.0 or s.y <= 0.0:
+		return
+	(%Background.material as ShaderMaterial).set_shader_parameter("screen_size", s)
+	%FxForest.position = Vector2(s.x * 0.17, s.y * 0.55)
+	%FxForest.emission_rect_extents = Vector2(s.x * 0.17, s.y * 0.4)
+	%FxEmbers.position = Vector2(s.x * 0.5, s.y + 12.0)
+	%FxEmbers.emission_rect_extents = Vector2(s.x * 0.17, 4.0)
+	%FxSnow.position = Vector2(s.x * 0.83, -12.0)
+	%FxSnow.emission_rect_extents = Vector2(s.x * 0.2, 1.0)
