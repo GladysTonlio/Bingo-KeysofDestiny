@@ -152,15 +152,15 @@
 [ext_resource type="Texture2D" uid="uid://bpjd26yf5weum" path="res://assets/volcano/Separate/256/Static Objects/Lamp (2).png" id="151_rk2gi"]
 [ext_resource type="Texture2D" uid="uid://dk1rw0qytgrum" path="res://assets/volcano/Separate/256/Tileable Objects/Ladder (2).png" id="154_rlb4d"]
 [ext_resource type="PackedScene" uid="uid://cgf5xlnuqu8xx" path="res://scenes/objects/coin.tscn" id="coin_scene"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Tileable Objects/Rock (1).png" id="decor_rock1"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Tileable Objects/Rock (5).png" id="decor_rock5"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Tileable Objects/Rock (6).png" id="decor_rock6"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Static Objects/Barrel (1).png" id="decor_barrel"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Static Objects/Crate.png" id="decor_crate"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Static Objects/Vase (1).png" id="decor_vase1"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Static Objects/Vase (2).png" id="decor_vase2"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Static Objects/Sign (1).png" id="decor_sign1"]
-[ext_resource type="Texture2D" path="res://assets/volcano/Separate/256/Static Objects/Sign (2).png" id="decor_sign2"]
+[ext_resource type="Texture2D" uid="uid://cmp8i5eu7i28t" path="res://assets/volcano/Separate/256/Static Objects/Barrel (1).png" id="decor_barrel"]
+[ext_resource type="Texture2D" uid="uid://b13ho408rnub8" path="res://assets/volcano/Separate/256/Static Objects/Crate.png" id="decor_crate"]
+[ext_resource type="Texture2D" uid="uid://dbofoq8xiknvt" path="res://assets/volcano/Separate/256/Tileable Objects/Rock (1).png" id="decor_rock1"]
+[ext_resource type="Texture2D" uid="uid://dhmgu8jymxwg2" path="res://assets/volcano/Separate/256/Tileable Objects/Rock (5).png" id="decor_rock5"]
+[ext_resource type="Texture2D" uid="uid://ctyabvlwwoydd" path="res://assets/volcano/Separate/256/Tileable Objects/Rock (6).png" id="decor_rock6"]
+[ext_resource type="Texture2D" uid="uid://b3mn181gklnya" path="res://assets/volcano/Separate/256/Static Objects/Sign (4).png" id="decor_sign1"]
+[ext_resource type="Texture2D" uid="uid://duyvin2r7iqwt" path="res://assets/volcano/Separate/256/Static Objects/Sign (2).png" id="decor_sign2"]
+[ext_resource type="Texture2D" uid="uid://cht44nl8aa64f" path="res://assets/volcano/Separate/256/Static Objects/Vase (1).png" id="decor_vase1"]
+[ext_resource type="Texture2D" uid="uid://c32o0pmbvllyw" path="res://assets/volcano/Separate/256/Static Objects/Vase (2).png" id="decor_vase2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t65om"]
 texture = ExtResource("64_hcbvb")
@@ -4703,6 +4703,7 @@ texture = ExtResource("154_rlb4d")
 
 [node name="Bingo" type="CharacterBody2D" parent="." unique_id=38847164 groups=["player"]]
 position = Vector2(100, 100)
+z_index = 3
 collision_mask = 17
 script = ExtResource("12_ryguw")
 
@@ -4895,154 +4896,192 @@ one_way_collision = true
 
 [node name="enemy_volcano" parent="." unique_id=1347883573 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano2" parent="." unique_id=1406766123 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano3" parent="." unique_id=1864501885 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano4" parent="." unique_id=353095182 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano5" parent="." unique_id=1898424341 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano6" parent="." unique_id=1886698671 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano7" parent="." unique_id=1906738920 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano8" parent="." unique_id=294657648 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano9" parent="." unique_id=1759209762 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano10" parent="." unique_id=1527141279 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano11" parent="." unique_id=913854175 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano12" parent="." unique_id=1279692132 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano13" parent="." unique_id=1974332997 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano14" parent="." unique_id=1617769333 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano15" parent="." unique_id=1005912480 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano16" parent="." unique_id=1758797858 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano17" parent="." unique_id=2016364254 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano18" parent="." unique_id=1443656828 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano19" parent="." unique_id=116505188 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano20" parent="." unique_id=1229405778 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano21" parent="." unique_id=2073526462 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano22" parent="." unique_id=1116742723 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano23" parent="." unique_id=1311460784 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano24" parent="." unique_id=659170762 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano25" parent="." unique_id=1994070794 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano26" parent="." unique_id=2097310331 instance=ExtResource("142_ifskl")]
 position = Vector2(235, 486)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano27" parent="." unique_id=815211499 instance=ExtResource("142_ifskl")]
 position = Vector2(6047, 422)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano30" parent="." unique_id=569495317 instance=ExtResource("142_ifskl")]
 position = Vector2(3532, 423)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano31" parent="." unique_id=971196910 instance=ExtResource("142_ifskl")]
 position = Vector2(3294, 422)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano32" parent="." unique_id=292240870 instance=ExtResource("142_ifskl")]
 position = Vector2(3887, 298)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano33" parent="." unique_id=1694874393 instance=ExtResource("142_ifskl")]
 position = Vector2(4950, 549)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano34" parent="." unique_id=557005445 instance=ExtResource("142_ifskl")]
 position = Vector2(3063, 422)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano35" parent="." unique_id=198418626 instance=ExtResource("142_ifskl")]
 position = Vector2(2576, 391)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano36" parent="." unique_id=1674036551 instance=ExtResource("142_ifskl")]
 position = Vector2(1468, 487)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano37" parent="." unique_id=1766512049 instance=ExtResource("142_ifskl")]
 position = Vector2(2249, 270)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano38" parent="." unique_id=1821757612 instance=ExtResource("142_ifskl")]
 position = Vector2(1095, 239)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano39" parent="." unique_id=49155475 instance=ExtResource("142_ifskl")]
 position = Vector2(718, 425)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano40" parent="." unique_id=1096381584 instance=ExtResource("142_ifskl")]
 position = Vector2(671, 160)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="LevelMusic" type="AudioStreamPlayer" parent="." unique_id=1802137211]
@@ -5102,8 +5141,216 @@ scale_amount_max = 4.0
 color = Color(1, 0.78431374, 0.23529412, 1)
 color_ramp = SubResource("Gradient_kfvix")
 
+[node name="Sparks2" type="CPUParticles2D" parent="LavaFX" unique_id=1772301935]
+position = Vector2(6988, 569)
+amount = 178
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(536, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks3" type="CPUParticles2D" parent="LavaFX" unique_id=660263614]
+position = Vector2(1092, 585)
+amount = 96
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(288, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks4" type="CPUParticles2D" parent="LavaFX" unique_id=424900246]
+position = Vector2(2356, 585)
+amount = 96
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(288, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks5" type="CPUParticles2D" parent="LavaFX" unique_id=529436125]
+position = Vector2(3180, 585)
+amount = 18
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(56, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks6" type="CPUParticles2D" parent="LavaFX" unique_id=1159058360]
+position = Vector2(3408, 585)
+amount = 20
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(60, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks7" type="CPUParticles2D" parent="LavaFX" unique_id=647574708]
+position = Vector2(3644, 585)
+amount = 21
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(64, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks8" type="CPUParticles2D" parent="LavaFX" unique_id=605583405]
+position = Vector2(4340, 585)
+amount = 18
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(56, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks9" type="CPUParticles2D" parent="LavaFX" unique_id=1198595035]
+position = Vector2(2952, 593)
+amount = 17
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(52, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks10" type="CPUParticles2D" parent="LavaFX" unique_id=108357482]
+position = Vector2(4100, 593)
+amount = 24
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(72, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks11" type="CPUParticles2D" parent="LavaFX" unique_id=1408494623]
+position = Vector2(8212, 601)
+amount = 85
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(256, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks12" type="CPUParticles2D" parent="LavaFX" unique_id=299217760]
+position = Vector2(9328, 625)
+amount = 142
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(428, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks13" type="CPUParticles2D" parent="LavaFX" unique_id=146406730]
+position = Vector2(5448, 641)
+amount = 124
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(372, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
+[node name="Sparks14" type="CPUParticles2D" parent="LavaFX" unique_id=1119877683]
+position = Vector2(4580, 649)
+amount = 18
+lifetime = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(56, 30)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 40.0
+initial_velocity_max = 120.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.78431374, 0.23529412, 1)
+color_ramp = SubResource("Gradient_kfvix")
+
 [node name="Coins" type="Node2D" parent="." unique_id=1740311253]
-z_index = -1
+z_index = 1
 
 [node name="Coin1" parent="Coins" unique_id=654009641 instance=ExtResource("coin_scene")]
 position = Vector2(244, 374)
@@ -5322,7 +5569,7 @@ position = Vector2(8312, 342)
 position = Vector2(8364, 342)
 
 [node name="Coin73" parent="Coins" unique_id=357306306 instance=ExtResource("coin_scene")]
-position = Vector2(8508, 182)
+position = Vector2(6210, 420)
 
 [node name="Coin74" parent="Coins" unique_id=215030732 instance=ExtResource("coin_scene")]
 position = Vector2(9068, 366)
@@ -5377,417 +5624,213 @@ position = Vector2(10082, 430)
 
 [node name="enemy_volcano41" parent="." unique_id=1298376320 instance=ExtResource("142_ifskl")]
 position = Vector2(4700, 550)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano42" parent="." unique_id=20052373 instance=ExtResource("142_ifskl")]
-position = Vector2(5450, 542)
+position = Vector2(5420, 415)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano43" parent="." unique_id=1283258812 instance=ExtResource("142_ifskl")]
-position = Vector2(7380, 470)
+position = Vector2(7236, 335)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
 [node name="enemy_volcano44" parent="." unique_id=1675266418 instance=ExtResource("142_ifskl")]
 position = Vector2(8280, 350)
+z_index = 2
 script = ExtResource("143_qxpbx")
 
-[node name="Decor" type="Node2D" parent="."]
+[node name="Decor" type="Node2D" parent="." unique_id=1813242087]
 z_index = -1
 
-[node name="Decor1_sign1" type="Sprite2D" parent="Decor"]
-position = Vector2(160, 495)
+[node name="Decor1_sign1" type="Sprite2D" parent="Decor" unique_id=630873276]
+position = Vector2(160, 490)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_sign1")
 
-[node name="Decor2_vase1" type="Sprite2D" parent="Decor"]
-position = Vector2(340, 482)
+[node name="Decor2_vase1" type="Sprite2D" parent="Decor" unique_id=1753146505]
+position = Vector2(541, 477)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_vase1")
 
-[node name="Decor3_crate" type="Sprite2D" parent="Decor"]
-position = Vector2(1240, 482)
+[node name="Decor3_crate" type="Sprite2D" parent="Decor" unique_id=2102625955]
+position = Vector2(1568, 411)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_crate")
 
-[node name="Decor4_rock5" type="Sprite2D" parent="Decor"]
-position = Vector2(1400, 476)
+[node name="Decor4_rock5" type="Sprite2D" parent="Decor" unique_id=2108488795]
+position = Vector2(1425, 476)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock5")
 
-[node name="Decor5_barrel" type="Sprite2D" parent="Decor"]
-position = Vector2(2250, 476)
+[node name="Decor5_barrel" type="Sprite2D" parent="Decor" unique_id=1211137550]
+position = Vector2(2044, 341)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_barrel")
 
-[node name="Decor6_sign1" type="Sprite2D" parent="Decor"]
-position = Vector2(2450, 495)
+[node name="Decor6_sign1" type="Sprite2D" parent="Decor" unique_id=200912664]
+position = Vector2(2310, 276)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_sign1")
 
-[node name="Decor7_rock5" type="Sprite2D" parent="Decor"]
+[node name="Decor7_rock5" type="Sprite2D" parent="Decor" unique_id=1764838364]
 position = Vector2(2790, 476)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock5")
 
-[node name="Decor8_rock1" type="Sprite2D" parent="Decor"]
-position = Vector2(4620, 540)
+[node name="Decor8_rock1" type="Sprite2D" parent="Decor" unique_id=353364308]
+position = Vector2(4465, 470)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock1")
 
-[node name="Decor9_barrel" type="Sprite2D" parent="Decor"]
+[node name="Decor9_barrel" type="Sprite2D" parent="Decor" unique_id=916102189]
 position = Vector2(4830, 540)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_barrel")
 
-[node name="Decor10_sign2" type="Sprite2D" parent="Decor"]
-position = Vector2(5260, 546)
+[node name="Decor10_sign2" type="Sprite2D" parent="Decor" unique_id=1224479102]
+position = Vector2(4243, 420)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_sign2")
 
-[node name="Decor11_vase1" type="Sprite2D" parent="Decor"]
-position = Vector2(5500, 538)
+[node name="Decor11_vase1" type="Sprite2D" parent="Decor" unique_id=243421632]
+position = Vector2(5649, 404)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_vase1")
 
-[node name="Decor12_crate" type="Sprite2D" parent="Decor"]
-position = Vector2(5690, 538)
+[node name="Decor12_crate" type="Sprite2D" parent="Decor" unique_id=646005894]
+position = Vector2(3791, 283)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_crate")
 
-[node name="Decor13_rock6" type="Sprite2D" parent="Decor"]
+[node name="Decor13_rock6" type="Sprite2D" parent="Decor" unique_id=648599071]
 position = Vector2(5990, 412)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock6")
 
-[node name="Decor14_sign1" type="Sprite2D" parent="Decor"]
-position = Vector2(6300, 431)
+[node name="Decor14_sign1" type="Sprite2D" parent="Decor" unique_id=847242442]
+position = Vector2(6300, 426)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_sign1")
 
-[node name="Decor15_rock5" type="Sprite2D" parent="Decor"]
-position = Vector2(6700, 460)
+[node name="Decor15_rock5" type="Sprite2D" parent="Decor" unique_id=737231360]
+position = Vector2(6605, 322)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock5")
 
-[node name="Decor16_crate" type="Sprite2D" parent="Decor"]
-position = Vector2(6990, 466)
+[node name="Decor16_crate" type="Sprite2D" parent="Decor" unique_id=238204008]
+position = Vector2(6954.0005, 356)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_crate")
 
-[node name="Decor17_barrel" type="Sprite2D" parent="Decor"]
-position = Vector2(7260, 460)
+[node name="Decor17_barrel" type="Sprite2D" parent="Decor" unique_id=939884728]
+position = Vector2(8863, 461)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_barrel")
 
-[node name="Decor18_vase2" type="Sprite2D" parent="Decor"]
-position = Vector2(7420, 477)
+[node name="Decor18_vase2" type="Sprite2D" parent="Decor" unique_id=1019466957]
+position = Vector2(7678, 414.00003)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_vase2")
 
-[node name="Decor19_rock1" type="Sprite2D" parent="Decor"]
-position = Vector2(7700, 401)
+[node name="Decor19_rock1" type="Sprite2D" parent="Decor" unique_id=1737494832]
+position = Vector2(8166, 335.00003)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock1")
 
-[node name="Decor20_rock5" type="Sprite2D" parent="Decor"]
-position = Vector2(8110, 492)
+[node name="Decor20_rock5" type="Sprite2D" parent="Decor" unique_id=1562906862]
+position = Vector2(8340, 333.00003)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock5")
 
-[node name="Decor21_barrel" type="Sprite2D" parent="Decor"]
-position = Vector2(8420, 492)
+[node name="Decor21_barrel" type="Sprite2D" parent="Decor" unique_id=1446151026]
+position = Vector2(8515, 463.00003)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_barrel")
 
-[node name="Decor22_sign2" type="Sprite2D" parent="Decor"]
+[node name="Decor22_sign2" type="Sprite2D" parent="Decor" unique_id=1410138743]
 position = Vector2(8700, 482)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_sign2")
 
-[node name="Decor23_barrel" type="Sprite2D" parent="Decor"]
-position = Vector2(9020, 516)
+[node name="Decor23_barrel" type="Sprite2D" parent="Decor" unique_id=1351336223]
+position = Vector2(9519, 425)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_barrel")
 
-[node name="Decor24_vase1" type="Sprite2D" parent="Decor"]
-position = Vector2(9500, 522)
+[node name="Decor24_vase1" type="Sprite2D" parent="Decor" unique_id=329922491]
+position = Vector2(9930, 428)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_vase1")
 
-[node name="Decor25_rock1" type="Sprite2D" parent="Decor"]
-position = Vector2(9640, 516)
+[node name="Decor25_rock1" type="Sprite2D" parent="Decor" unique_id=678810534]
+position = Vector2(9209, 390)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_rock1")
 
-[node name="Decor26_sign1" type="Sprite2D" parent="Decor"]
-position = Vector2(10300, 447)
+[node name="Decor26_sign1" type="Sprite2D" parent="Decor" unique_id=2106911822]
+position = Vector2(10300, 442)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("decor_sign1")
 
-[node name="Torch2" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch2" parent="." unique_id=138359376 instance=ExtResource("149_m2okr")]
 position = Vector2(400, 401)
 script = ExtResource("150_ron1r")
 
-[node name="Torch3" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch3" parent="." unique_id=1816625393 instance=ExtResource("149_m2okr")]
 position = Vector2(1250, 401)
 script = ExtResource("150_ron1r")
 
-[node name="Torch4" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch4" parent="." unique_id=1838368217 instance=ExtResource("149_m2okr")]
 position = Vector2(2250, 401)
 script = ExtResource("150_ron1r")
 
-[node name="Torch5" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch5" parent="." unique_id=976284324 instance=ExtResource("149_m2okr")]
 position = Vector2(2700, 401)
 script = ExtResource("150_ron1r")
 
-[node name="Torch6" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch6" parent="." unique_id=282938299 instance=ExtResource("149_m2okr")]
 position = Vector2(4650, 465)
 script = ExtResource("150_ron1r")
 
-[node name="Torch7" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch7" parent="." unique_id=1394957123 instance=ExtResource("149_m2okr")]
 position = Vector2(5000, 465)
 script = ExtResource("150_ron1r")
 
-[node name="Torch8" parent="." instance=ExtResource("149_m2okr")]
-position = Vector2(5400, 457)
+[node name="Torch8" parent="." unique_id=1805444372 instance=ExtResource("149_m2okr")]
+position = Vector2(5359, 332)
 script = ExtResource("150_ron1r")
 
-[node name="Torch9" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch9" parent="." unique_id=915087662 instance=ExtResource("149_m2okr")]
 position = Vector2(6100, 337)
 script = ExtResource("150_ron1r")
 
-[node name="Torch10" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch10" parent="." unique_id=1524757589 instance=ExtResource("149_m2okr")]
 position = Vector2(6800, 385)
 script = ExtResource("150_ron1r")
 
-[node name="Torch11" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch11" parent="." unique_id=109973761 instance=ExtResource("149_m2okr")]
 position = Vector2(7200, 385)
 script = ExtResource("150_ron1r")
 
-[node name="Torch12" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch12" parent="." unique_id=264441016 instance=ExtResource("149_m2okr")]
 position = Vector2(8200, 417)
 script = ExtResource("150_ron1r")
 
-[node name="Torch13" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch13" parent="." unique_id=2001847507 instance=ExtResource("149_m2okr")]
 position = Vector2(8700, 393)
 script = ExtResource("150_ron1r")
 
-[node name="Torch14" parent="." instance=ExtResource("149_m2okr")]
-position = Vector2(9200, 441)
+[node name="Torch14" parent="." unique_id=1801906896 instance=ExtResource("149_m2okr")]
+position = Vector2(9239, 216)
 script = ExtResource("150_ron1r")
 
-[node name="Torch15" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch15" parent="." unique_id=1790199343 instance=ExtResource("149_m2okr")]
 position = Vector2(9600, 441)
 script = ExtResource("150_ron1r")
 
-[node name="Torch16" parent="." instance=ExtResource("149_m2okr")]
+[node name="Torch16" parent="." unique_id=211941243 instance=ExtResource("149_m2okr")]
 position = Vector2(10250, 353)
 script = ExtResource("150_ron1r")
-
-[node name="Sparks2" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(6988, 569)
-amount = 178
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(536, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks3" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(1092, 585)
-amount = 96
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(288, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks4" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(2356, 585)
-amount = 96
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(288, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks5" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(3180, 585)
-amount = 18
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(56, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks6" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(3408, 585)
-amount = 20
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(60, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks7" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(3644, 585)
-amount = 21
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(64, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks8" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(4340, 585)
-amount = 18
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(56, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks9" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(2952, 593)
-amount = 17
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(52, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks10" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(4100, 593)
-amount = 24
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(72, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks11" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(8212, 601)
-amount = 85
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(256, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks12" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(9328, 625)
-amount = 142
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(428, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks13" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(5448, 641)
-amount = 124
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(372, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
-
-[node name="Sparks14" type="CPUParticles2D" parent="LavaFX"]
-position = Vector2(4580, 649)
-amount = 18
-lifetime = 1.5
-emission_shape = 3
-emission_rect_extents = Vector2(56, 30)
-direction = Vector2(0, -1)
-spread = 25.0
-gravity = Vector2(0, 120)
-initial_velocity_min = 40.0
-initial_velocity_max = 120.0
-scale_amount_min = 2.0
-scale_amount_max = 4.0
-color = Color(1, 0.78431374, 0.23529412, 1)
-color_ramp = SubResource("Gradient_kfvix")
