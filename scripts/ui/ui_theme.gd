@@ -29,3 +29,31 @@ static func create() -> Theme:
 	t.set_color("font_outline_color", "Label", Color(0, 0, 0, 0.85))
 	t.set_constant("outline_size", "Label", 5)
 	return t
+
+# Bouton du menu principal teinté aux couleurs d'un des mondes du fond (verre sombre + bordure colorée).
+static func style_world_button(btn: Button, accent: Color) -> void:
+	var gold := Color(1, 0.85, 0.3)
+	var normal := _glass(accent.darkened(0.78), 0.78, accent.lightened(0.05), 3)
+	var hover := _glass(accent.darkened(0.55), 0.88, gold, 3)
+	var pressed := _glass(accent.darkened(0.85), 0.92, gold, 3)
+	var focus := _glass(accent.darkened(0.55), 0.88, gold, 4)
+	var disabled := _glass(Color(0.1, 0.12, 0.14), 0.7, Color(0.4, 0.45, 0.5, 0.7), 2)
+	btn.add_theme_stylebox_override("normal", normal)
+	btn.add_theme_stylebox_override("hover", hover)
+	btn.add_theme_stylebox_override("pressed", pressed)
+	btn.add_theme_stylebox_override("focus", focus)
+	btn.add_theme_stylebox_override("disabled", disabled)
+	btn.add_theme_color_override("font_color", accent.lightened(0.75))
+	btn.add_theme_color_override("font_hover_color", Color(1, 0.95, 0.65))
+	btn.add_theme_color_override("font_focus_color", Color(1, 0.95, 0.65))
+	btn.add_theme_color_override("font_pressed_color", Color(1, 0.95, 0.65))
+	btn.add_theme_color_override("font_disabled_color", Color(0.6, 0.65, 0.7, 0.8))
+	btn.add_theme_color_override("font_outline_color", Color(0, 0.03, 0.06, 0.9))
+	btn.add_theme_constant_override("outline_size", 4)
+
+static func _glass(bg: Color, alpha: float, border: Color, width: int) -> StyleBoxFlat:
+	var s := _box(Color(bg.r, bg.g, bg.b, alpha), border, width, 14)
+	s.shadow_color = Color(0, 0, 0, 0.45)
+	s.shadow_size = 6
+	s.shadow_offset = Vector2(0, 3)
+	return s

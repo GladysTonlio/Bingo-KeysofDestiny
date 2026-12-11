@@ -44,7 +44,6 @@ frame_progress = 0.27904826
 [node name="CoinSound" type="AudioStreamPlayer" parent="." unique_id=1610903724]
 stream = ExtResource("6_s0mny")
 volume_db = 8.0
-autoplay = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=359890029]
 shape = SubResource("CircleShape2D_8j51k")

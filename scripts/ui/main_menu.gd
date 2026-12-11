@@ -6,8 +6,15 @@ const LEVEL_SCENE := "res://scenes/levels/level_1.tscn"
 var _loading := false
 
 func _ready() -> void:
+	resized.connect(_fit_background)
+	_fit_background()
 	MusicPlayer.play_music(preload("res://assets/audio/music/music_forest.wav"))
 	theme = UITheme.create()
+	# un bouton par monde : forêt, volcan, glace, et l'or des séparations pour Quit
+	UITheme.style_world_button(%PlayButton2, Color(0.4, 0.85, 0.5))
+	UITheme.style_world_button(%PlayButton, Color(1.0, 0.55, 0.2))
+	UITheme.style_world_button(%OptionsButton, Color(0.55, 0.82, 1.0))
+	UITheme.style_world_button(%QuitButton, Color(1.0, 0.82, 0.32))
 	ResourceLoader.load_threaded_request(LEVEL_SCENE)   # préchargement pendant le menu
 	%OptionsPanel.visible = false
 	%MusicSlider.value = MusicPlayer.music_volume
@@ -63,3 +70,16 @@ func _on_continue_pressed() -> void:
 	else:
 		push_warning("Aucune sauvegarde valide trouvée.")	
 	
+
+# Fond des trois mondes : le shader et les particules suivent la taille de la fenêtre.
+func _fit_background() -> void:
+	var s := size
+	if s.x <= 0.0 or s.y <= 0.0:
+		return
+	(%Background.material as ShaderMaterial).set_shader_parameter("screen_size", s)
+	%FxForest.position = Vector2(s.x * 0.17, s.y * 0.55)
+	%FxForest.emission_rect_extents = Vector2(s.x * 0.17, s.y * 0.4)
+	%FxEmbers.position = Vector2(s.x * 0.5, s.y + 12.0)
+	%FxEmbers.emission_rect_extents = Vector2(s.x * 0.17, 4.0)
+	%FxSnow.position = Vector2(s.x * 0.83, -12.0)
+	%FxSnow.emission_rect_extents = Vector2(s.x * 0.2, 1.0)

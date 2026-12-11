@@ -2,7 +2,40 @@
 
 [ext_resource type="Script" uid="uid://csiryakeoqd2u" path="res://scripts/ui/main_menu.gd" id="1_ekxnf"]
 [ext_resource type="Texture2D" uid="uid://dpx53kfdaoydq" path="res://assets/backgrounds/BG.png" id="1_l6cm7"]
+[ext_resource type="Texture2D" path="res://assets/volcano/BG.png" id="bg_volcano"]
+[ext_resource type="Texture2D" path="res://assets/ice/png/BG.png" id="bg_ice"]
+[ext_resource type="Shader" path="res://shaders/menu_background.gdshader" id="bg_shader"]
 [ext_resource type="Texture2D" uid="uid://c4ufvsv63cwrk" path="res://assets/characters/bingo/Idle (1).png" id="3_bqqt6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_menu_bg"]
+shader = ExtResource("bg_shader")
+shader_parameter/forest_tex = ExtResource("1_l6cm7")
+shader_parameter/volcano_tex = ExtResource("bg_volcano")
+shader_parameter/ice_tex = ExtResource("bg_ice")
+
+[sub_resource type="Gradient" id="Gradient_dot"]
+offsets = PackedFloat32Array(0, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_dot"]
+gradient = SubResource("Gradient_dot")
+width = 16
+height = 16
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_firefly"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.8, 1, 0.5, 0, 0.9, 1, 0.55, 1, 0.8, 1, 0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_ember"]
+offsets = PackedFloat32Array(0, 0.15, 0.8, 1)
+colors = PackedColorArray(1, 0.6, 0.15, 0, 1, 0.65, 0.2, 1, 1, 0.3, 0.1, 0.7, 0.6, 0.1, 0.05, 0)
+
+[sub_resource type="Gradient" id="Gradient_snow"]
+offsets = PackedFloat32Array(0, 0.1, 0.85, 1)
+colors = PackedColorArray(1, 1, 1, 0, 0.95, 0.98, 1, 0.95, 0.9, 0.96, 1, 0.8, 0.9, 0.96, 1, 0)
 
 [node name="MainMenu" type="Control" unique_id=1112943150]
 layout_mode = 3
@@ -13,20 +46,17 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ekxnf")
 
-[node name="Background" type="TextureRect" parent="." unique_id=634508194]
+[node name="Background" type="ColorRect" parent="." unique_id=634508194]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_menu_bg")
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 3.0
-offset_top = 5.0
-offset_right = 3.0
-offset_bottom = 5.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_l6cm7")
-expand_mode = 1
-stretch_mode = 6
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
 
 [node name="Shade" type="ColorRect" parent="." unique_id=675963011]
 layout_mode = 1
@@ -35,7 +65,104 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0.039215688, 0.078431375, 0.4509804)
+color = Color(0, 0.039215688, 0.078431375, 0.18)
+
+[node name="FxForest" type="CPUParticles2D" parent="." unique_id=910000001]
+unique_name_in_owner = true
+position = Vector2(196, 356)
+amount = 28
+lifetime = 5.0
+preprocess = 5.0
+texture = SubResource("GradientTexture2D_dot")
+emission_shape = 3
+emission_rect_extents = Vector2(196, 260)
+spread = 180.0
+gravity = Vector2(0, -2)
+initial_velocity_min = 4.0
+initial_velocity_max = 14.0
+scale_amount_min = 0.25
+scale_amount_max = 0.6
+color_ramp = SubResource("Gradient_firefly")
+
+[node name="FxEmbers" type="CPUParticles2D" parent="." unique_id=910000002]
+unique_name_in_owner = true
+position = Vector2(576, 660)
+amount = 45
+lifetime = 6.0
+preprocess = 6.0
+texture = SubResource("GradientTexture2D_dot")
+emission_shape = 3
+emission_rect_extents = Vector2(196, 4)
+direction = Vector2(0.1, -1)
+spread = 20.0
+gravity = Vector2(6, -10)
+initial_velocity_min = 35.0
+initial_velocity_max = 85.0
+scale_amount_min = 0.15
+scale_amount_max = 0.4
+color_ramp = SubResource("Gradient_ember")
+
+[node name="FxSnow" type="CPUParticles2D" parent="." unique_id=910000003]
+unique_name_in_owner = true
+position = Vector2(956, -12)
+amount = 60
+lifetime = 12.0
+preprocess = 12.0
+texture = SubResource("GradientTexture2D_dot")
+emission_shape = 3
+emission_rect_extents = Vector2(230, 1)
+direction = Vector2(0.2, 1)
+spread = 14.0
+gravity = Vector2(10, 6)
+initial_velocity_min = 25.0
+initial_velocity_max = 55.0
+angle_max = 360.0
+scale_amount_min = 0.2
+scale_amount_max = 0.55
+color_ramp = SubResource("Gradient_snow")
+
+[node name="WorldNames" type="HBoxContainer" parent="." unique_id=910000004]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 14.0
+offset_bottom = 48.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="World1" type="Label" parent="WorldNames" unique_id=910000011]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.75, 1, 0.75, 1)
+theme_override_colors/font_outline_color = Color(0, 0.03, 0.06, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+text = "I  ·  La forêt enchantée"
+horizontal_alignment = 1
+mouse_filter = 2
+
+[node name="World2" type="Label" parent="WorldNames" unique_id=910000012]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.8, 0.5, 1)
+theme_override_colors/font_outline_color = Color(0, 0.03, 0.06, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+text = "II  ·  Les terres volcaniques"
+horizontal_alignment = 1
+mouse_filter = 2
+
+[node name="World3" type="Label" parent="WorldNames" unique_id=910000013]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.8, 0.93, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.03, 0.06, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+text = "III  ·  La forêt glaciale"
+horizontal_alignment = 1
+mouse_filter = 2
 
 [node name="BingoPreview" type="TextureRect" parent="." unique_id=32743498]
 layout_mode = 1
