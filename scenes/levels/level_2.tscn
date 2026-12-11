@@ -5857,7 +5857,7 @@ script = ExtResource("150_ron1r")
 
 [node name="Smoke1" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(340, 563)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -5876,7 +5876,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke2" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(6988, 547)
-amount = 82
+amount = 53
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -5895,7 +5895,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke3" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(1092, 563)
-amount = 44
+amount = 29
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -5914,7 +5914,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke4" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(2356, 563)
-amount = 44
+amount = 29
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -5933,7 +5933,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke5" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(3180, 563)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -5952,7 +5952,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke6" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(3408, 563)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -5971,7 +5971,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke7" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(3644, 563)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -5990,7 +5990,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke8" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(4340, 563)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -6009,7 +6009,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke9" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(2952, 571)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -6028,7 +6028,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke10" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(4100, 571)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -6047,7 +6047,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke11" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(8212, 579)
-amount = 38
+amount = 25
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -6066,7 +6066,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke12" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(9328, 603)
-amount = 64
+amount = 42
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -6085,7 +6085,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke13" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(5448, 619)
-amount = 56
+amount = 36
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
@@ -6104,7 +6104,7 @@ color_ramp = SubResource("Gradient_smoke_life")
 
 [node name="Smoke14" type="CPUParticles2D" parent="LavaFX"]
 position = Vector2(4580, 627)
-amount = 12
+amount = 8
 lifetime = 4.5
 preprocess = 4.5
 texture = SubResource("GradientTexture2D_smoke")
