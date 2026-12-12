@@ -23,6 +23,7 @@ driver/output_latency=30
 
 GameData="*uid://ep8vx5hty8xj"
 MusicPlayer="*uid://cgqy4o58wha0t"
+PauseMenu="*res://scripts/ui/pause_menu.gd"
 
 [display]
 
