@@ -25,6 +25,7 @@ func _ready() -> void:
 	%BackButton.pressed.connect(_on_back_pressed)
 	%MusicSlider.value_changed.connect(MusicPlayer.set_music_volume)
 	%SfxSlider.value_changed.connect(_on_sfx_changed)
+	_build_extra_options()
 	%PlayButton.grab_focus()
 	%PlayButton2.pressed.connect(_on_continue_pressed)
 	%PlayButton2.disabled = not GameData.has_save()
@@ -58,6 +59,7 @@ func _on_options_pressed() -> void:
 	%BackButton.grab_focus()
 
 func _on_back_pressed() -> void:
+	Settings.save()
 	%OptionsPanel.visible = false
 	%MenuBox.visible = true
 	%OptionsButton.grab_focus()
@@ -83,3 +85,38 @@ func _fit_background() -> void:
 	%FxEmbers.emission_rect_extents = Vector2(s.x * 0.17, 4.0)
 	%FxSnow.position = Vector2(s.x * 0.83, -12.0)
 	%FxSnow.emission_rect_extents = Vector2(s.x * 0.2, 1.0)
+
+
+# Options ajoutees par code : volume general, plein ecran, effets visuels.
+func _build_extra_options() -> void:
+	var box: VBoxContainer = %OptionsBox
+	var back: Control = %BackButton
+
+	var row := HBoxContainer.new()
+	var lbl := Label.new()
+	lbl.text = "Général"
+	lbl.custom_minimum_size = Vector2(130, 0)
+	row.add_child(lbl)
+	var sl := HSlider.new()
+	sl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	sl.max_value = 1.0
+	sl.step = 0.05
+	sl.value = Settings.master_volume
+	sl.value_changed.connect(Settings.set_master_volume)
+	row.add_child(sl)
+	box.add_child(row)
+	box.move_child(row, 1)   # juste sous le titre
+
+	var fs := CheckButton.new()
+	fs.text = "Plein écran (F11)"
+	fs.button_pressed = Settings.fullscreen
+	fs.toggled.connect(func(on: bool): Settings.set_fullscreen(on); Settings.save())
+	box.add_child(fs)
+
+	var fx := CheckButton.new()
+	fx.text = "Effets visuels (particules)"
+	fx.button_pressed = Settings.visual_fx
+	fx.toggled.connect(func(on: bool): Settings.set_visual_fx(on); Settings.save())
+	box.add_child(fx)
+
+	box.move_child(back, box.get_child_count() - 1)

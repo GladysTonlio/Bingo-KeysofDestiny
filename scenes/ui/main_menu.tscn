@@ -280,7 +280,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="OptionsPanel/OptionsBox/HBoxContainer" unique_id=478922206]
 custom_minimum_size = Vector2(130, 0)
 layout_mode = 2
-text = "Music"
+text = "Musique"
 
 [node name="MusicSlider" type="HSlider" parent="OptionsPanel/OptionsBox/HBoxContainer" unique_id=1083683384]
 unique_name_in_owner = true
@@ -296,7 +296,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="OptionsPanel/OptionsBox/HBoxContainer2" unique_id=1340911280]
 custom_minimum_size = Vector2(130, 0)
 layout_mode = 2
-text = "Effects"
+text = "Effets"
 
 [node name="SfxSlider" type="HSlider" parent="OptionsPanel/OptionsBox/HBoxContainer2" unique_id=166549446]
 unique_name_in_owner = true
@@ -309,7 +309,7 @@ value = 0.5
 [node name="BackButton" type="Button" parent="OptionsPanel/OptionsBox" unique_id=1072323723]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Back"
+text = "Retour"
 
 [node name="Credits" type="Label" parent="." unique_id=299157007]
 layout_mode = 1
