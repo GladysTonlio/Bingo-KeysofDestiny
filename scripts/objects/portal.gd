@@ -1,6 +1,7 @@
 extends Area2D
 
 @export var keys_needed := 3
+@export var requires_boss := false   # niveau 3 : le gardien des glaces doit être vaincu
 @export var closed_texture: Texture2D
 @export var open_texture: Texture2D
 @export_file("*.tscn") var next_scene := "res://scenes/ui/main_menu.tscn"
@@ -19,12 +20,13 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if opened or not body.is_in_group("player"):
 		return
-	if GameData.keys >= keys_needed:
+	var boss_alive := requires_boss and get_tree().get_nodes_in_group("boss").size() > 0
+	if GameData.keys >= keys_needed and not boss_alive:
 		opened = true
 		sprite.texture = open_texture
 		open_sound.play()
 		await get_tree().create_timer(1.5).timeout
-		if next_scene.ends_with("main_menu.tscn"):
+		if next_scene.ends_with("main_menu.tscn") or next_scene.ends_with("ending.tscn"):
 			GameData.delete_save()   # fin du jeu : plus rien à continuer
 		get_tree().change_scene_to_file(next_scene)
 	elif not locked_cooldown:

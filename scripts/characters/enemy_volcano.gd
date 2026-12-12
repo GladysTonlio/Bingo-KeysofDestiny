@@ -54,11 +54,13 @@ func _on_hitbox_body_entered(body: Node2D) -> void:
 	if from_above:
 		_get_stomped(body)
 	else:
-		body.die()
+		if body.has_method("take_hit"):
+			body.take_hit(global_position.x)
 
 func _get_stomped(body: Node2D) -> void:
 	dead = true
 	body.velocity.y = BOUNCE
+	GameData.add_kill()
 	sprite.hide()
 	$CollisionShape2D.set_deferred("disabled", true)
 	hitbox.set_deferred("monitoring", false)

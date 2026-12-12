@@ -2,8 +2,11 @@ extends Node
 
 signal coins_changed(total: int)
 signal keys_changed(total: int)
+signal health_changed(value: int)
 
 const TOTAL_KEYS := 3
+const MAX_HEALTH := 3          # coeurs de Bingo
+const LEVELS_DIR := "res://scenes/levels/"
 const MAGNET_DURATION := 8.0   # secondes pendant lesquelles les pièces sont attirées
 const MAGNET_RADIUS := 250.0   # distance d'attraction (pixels)
 const MAGNET_SPEED := 600.0    # vitesse des pièces attirées
@@ -18,12 +21,47 @@ var magnet_time_left := 0.0
 var boost_time_left := 0.0
 var checkpoint_coins := 0
 var checkpoint_keys := 0
+var health := MAX_HEALTH
+# Statistiques de la partie (écran de victoire)
+var enemies_killed := 0
+var deaths := 0
+var hits_taken := 0
+var play_time := 0.0
 
 func _process(delta: float) -> void:
+	var sc := get_tree().current_scene
+	if sc != null and sc.scene_file_path.begins_with(LEVELS_DIR):
+		play_time += delta
 	if magnet_time_left > 0.0:
 		magnet_time_left = maxf(magnet_time_left - delta, 0.0)
 	if boost_time_left > 0.0:
 		boost_time_left = maxf(boost_time_left - delta, 0.0)
+
+func heal_full() -> void:
+	health = MAX_HEALTH
+	health_changed.emit(health)
+
+# Appelée quand Bingo reçoit un coup (ennemi, boule de feu, stalactite...)
+func add_hit() -> void:
+	hits_taken += 1
+	health = maxi(health - 1, 0)
+	health_changed.emit(health)
+
+func add_kill() -> void:
+	enemies_killed += 1
+
+func add_death() -> void:
+	deaths += 1
+
+func reset_stats() -> void:
+	enemies_killed = 0
+	deaths = 0
+	hits_taken = 0
+	play_time = 0.0
+
+func format_time(seconds: float) -> String:
+	var total := int(seconds)
+	return "%02d:%02d" % [floori(total / 60.0), total % 60]
 
 func add_coin() -> void:
 	coins += 1
@@ -60,6 +98,7 @@ func reset() -> void:
 func begin_level() -> void:
 	coins_at_level_start = coins
 	keys_at_level_start = keys
+	heal_full()
 	magnet_time_left = 0.0
 	boost_time_left = 0.0
 	var scene := get_tree().current_scene
@@ -68,6 +107,7 @@ func begin_level() -> void:
 
 # « Recommencer » : on rejoue le niveau avec les pièces et les clés qu'on avait en y entrant
 func restart_level_state() -> void:
+	heal_full()
 	coins = coins_at_level_start
 	keys = keys_at_level_start
 	magnet_time_left = 0.0
@@ -76,6 +116,8 @@ func restart_level_state() -> void:
 	keys_changed.emit(keys)
 
 func reset_all() -> void:
+	reset_stats()
+	heal_full()
 	coins = 0
 	keys = 0
 	magnet_time_left = 0.0
@@ -89,6 +131,7 @@ func save_checkpoint() -> void:
 	checkpoint_keys = keys
 
 func restore_checkpoint() -> void:
+	heal_full()
 	coins = checkpoint_coins
 	keys = checkpoint_keys
 	magnet_time_left = 0.0
@@ -113,7 +156,11 @@ func save_progress(scene_path: String) -> void:
 	var save_data := {
 		"saved_scene": saved_scene,
 		"coins": coins,
-		"keys": keys
+		"keys": keys,
+		"enemies_killed": enemies_killed,
+		"deaths": deaths,
+		"hits_taken": hits_taken,
+		"play_time": play_time
 	}
 
 	var file := FileAccess.open(SAVE_PATH, FileAccess.WRITE)
@@ -148,6 +195,10 @@ func load_progress() -> String:
 	saved_scene = str(data.get("saved_scene", ""))
 	coins = int(data.get("coins", 0))
 	keys = int(data.get("keys", 0))
+	enemies_killed = int(data.get("enemies_killed", 0))
+	deaths = int(data.get("deaths", 0))
+	hits_taken = int(data.get("hits_taken", 0))
+	play_time = float(data.get("play_time", 0.0))
 	coins_changed.emit(coins)
 	keys_changed.emit(keys)
 

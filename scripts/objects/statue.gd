@@ -39,5 +39,5 @@ func _fall() -> void:
 	falling = false
 
 func _on_body_entered(body: Node2D) -> void:
-	if falling and body.is_in_group("player") and body.has_method("die"):
-		body.die()
+	if falling and body.is_in_group("player") and body.has_method("take_hit"):
+		body.take_hit(global_position.x)

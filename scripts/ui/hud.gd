@@ -6,6 +6,10 @@ extends CanvasLayer
 @onready var banner: Label = $Banner
 
 func _ready() -> void:
+	var hearts := Control.new()
+	hearts.set_script(preload("res://scripts/ui/hearts.gd"))
+	hearts.position = Vector2(8, 52)
+	add_child(hearts)
 	GameData.coins_changed.connect(_on_coins_changed)
 	GameData.keys_changed.connect(_on_keys_changed)
 

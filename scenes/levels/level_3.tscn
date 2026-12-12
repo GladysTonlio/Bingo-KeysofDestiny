@@ -84,6 +84,7 @@
 [ext_resource type="Texture2D" uid="uid://babwf3stbi14u" path="res://assets/objects/Door_open.png" id="x37"]
 [ext_resource type="AudioStream" uid="uid://c2lje3rownqcv" path="res://assets/audio/sfx/sfx_door_open.wav" id="x38"]
 [ext_resource type="AudioStream" uid="uid://dy3ujg80kccv7" path="res://assets/audio/sfx/sfx_door_locked.wav" id="x39"]
+[ext_resource type="PackedScene" path="res://scenes/characters/boss_ice.tscn" id="boss_ice"]
 
 [sub_resource type="RectangleShape2D" id="S1"]
 size = Vector2(186, 27)
@@ -978,6 +979,8 @@ position = Vector2(9248, 332)
 script = ExtResource("x35")
 closed_texture = ExtResource("x36")
 open_texture = ExtResource("x37")
+requires_boss = true
+next_scene = "res://scenes/ui/ending.tscn"
 
 [node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=796596737]
 scale = Vector2(0.5, 0.5)
