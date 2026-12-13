@@ -45,6 +45,8 @@
 [ext_resource type="AudioStream" uid="uid://ch2irk3w7wg5p" path="res://assets/audio/sfx/sfx_jump.wav" id="110_8j51k"]
 [ext_resource type="AudioStream" uid="uid://mo41xgo7f80q" path="res://assets/audio/sfx/sfx_lose.wav" id="111_ku67w"]
 [ext_resource type="Script" uid="uid://6qhluc746ufm" path="res://scripts/ui/hud.gd" id="116_fi5fh"]
+[ext_resource type="PackedScene" path="res://scenes/characters/boss_ice.tscn" id="boss_ice"]
+[ext_resource type="PackedScene" path="res://scenes/objects/snow_fx.tscn" id="snow_fx"]
 [ext_resource type="Script" uid="uid://dxuu5dq6yabuh" path="res://scripts/levels/level_music.gd" id="x1"]
 [ext_resource type="AudioStream" uid="uid://db2dy2kjcgknp" path="res://assets/audio/music/music_ice.wav" id="x2"]
 [ext_resource type="Texture2D" uid="uid://nw4ot0wda452" path="res://assets/ice/png/BG.png" id="x3"]
@@ -62,7 +64,6 @@
 [ext_resource type="Texture2D" uid="uid://c34xwok8u1s7t" path="res://assets/ice/png/256/objects/Tree (1).png" id="x15"]
 [ext_resource type="TileSet" uid="uid://bto7qnw0dfnq3" path="res://scenes/levels/tileset_ice.tres" id="x16"]
 [ext_resource type="Script" uid="uid://ifurguk3fdgc" path="res://scripts/objects/moving_platform_l1.gd" id="x17"]
-[ext_resource type="PackedScene" path="res://scenes/objects/snow_fx.tscn" id="snow_fx"]
 [ext_resource type="Texture2D" uid="uid://dhcg3jaxdlq3d" path="res://assets/ice/png/256/tiles/Tile (7).png" id="x18"]
 [ext_resource type="Texture2D" uid="uid://nh5eky5al12v" path="res://assets/ice/png/256/tiles/Tile (9).png" id="x20"]
 [ext_resource type="Script" uid="uid://bnhngmwd7wehf" path="res://scripts/objects/falling_platform.gd" id="x21"]
@@ -84,7 +85,6 @@
 [ext_resource type="Texture2D" uid="uid://babwf3stbi14u" path="res://assets/objects/Door_open.png" id="x37"]
 [ext_resource type="AudioStream" uid="uid://c2lje3rownqcv" path="res://assets/audio/sfx/sfx_door_open.wav" id="x38"]
 [ext_resource type="AudioStream" uid="uid://dy3ujg80kccv7" path="res://assets/audio/sfx/sfx_door_locked.wav" id="x39"]
-[ext_resource type="PackedScene" path="res://scenes/characters/boss_ice.tscn" id="boss_ice"]
 
 [sub_resource type="RectangleShape2D" id="S1"]
 size = Vector2(186, 27)
@@ -756,7 +756,7 @@ position = Vector2(3936, 247)
 position = Vector2(7136, 247)
 
 [node name="Icicle3" parent="." unique_id=1836852337 instance=ExtResource("x25")]
-position = Vector2(8352, 247)
+position = Vector2(5815, 189)
 
 [node name="enemy1" parent="." unique_id=1304832494 instance=ExtResource("x26")]
 position = Vector2(2144, 413)
@@ -777,7 +777,7 @@ position = Vector2(6752, 413)
 position = Vector2(7456, 413)
 
 [node name="enemy7" parent="." unique_id=1515525684 instance=ExtResource("x26")]
-position = Vector2(8864, 413)
+position = Vector2(912, 457)
 
 [node name="Coin1" parent="." unique_id=1905012962 instance=ExtResource("x27")]
 position = Vector2(352, 437)
@@ -974,24 +974,22 @@ stream = ExtResource("x32")
 position = Vector2(2144, 357)
 script = ExtResource("x33")
 
-[node name="BossIce" parent="." instance=ExtResource("boss_ice")]
-position = Vector2(8740, 395)
-min_x = 8420.0
-max_x = 9080.0
+[node name="BossIce" parent="." unique_id=1974985525 instance=ExtResource("boss_ice")]
+position = Vector2(8770, 379)
 
 [node name="Portal" type="Area2D" parent="." unique_id=344725850]
-position = Vector2(9248, 332)
+position = Vector2(9535, 330)
 script = ExtResource("x35")
+requires_boss = true
 closed_texture = ExtResource("x36")
 open_texture = ExtResource("x37")
-requires_boss = true
 next_scene = "res://scenes/ui/ending.tscn"
 
 [node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=796596737]
 scale = Vector2(0.5, 0.5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=1851070054]
-position = Vector2(-2, 0)
+position = Vector2(1, 3)
 shape = SubResource("S22")
 
 [node name="OpenSound" type="AudioStreamPlayer" parent="Portal" unique_id=978011567]
@@ -1080,4 +1078,4 @@ text = "Niveau 3:
    La forêt glaciale"
 horizontal_alignment = 1
 
-[node name="SnowFX" parent="." instance=ExtResource("snow_fx")]
+[node name="SnowFX" parent="." unique_id=130280704 instance=ExtResource("snow_fx")]

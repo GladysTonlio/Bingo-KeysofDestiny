@@ -19,6 +19,7 @@ const HURT_SOUND = preload("res://assets/audio/sfx/sfx_door_locked.wav")
 
 var is_dead := false
 var on_ice := false
+var entering := false   # vrai quand Bingo traverse le portail final
 var hurt_time := 0.0
 var invuln_time := 0.0
 var _base_scale := Vector2.ONE
@@ -97,7 +98,7 @@ func _update_look(delta: float) -> void:
 # Bingo reçoit un coup (ennemi, boule de feu, stalactite...) : il perd un coeur, il est repoussé
 # et clignote un moment. Plus de coeurs : il meurt. from_x = position X de ce qui le frappe.
 func take_hit(from_x: float = NAN) -> void:
-	if is_dead or invuln_time > 0.0:
+	if is_dead or entering or invuln_time > 0.0:
 		return
 	GameData.add_hit()
 	if GameData.health <= 0:
@@ -114,6 +115,21 @@ func take_hit(from_x: float = NAN) -> void:
 	var tw := create_tween()
 	tw.tween_property(animated_sprite, "scale", _base_scale * Vector2(1.25, 0.75), 0.07)
 	tw.tween_property(animated_sprite, "scale", _base_scale, 0.18).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+
+# Appelée par le portail : Bingo glisse vers le centre du portail, rapetisse et disparaît.
+func enter_portal(target: Vector2) -> void:
+	if is_dead or entering:
+		return
+	entering = true
+	velocity = Vector2.ZERO
+	set_physics_process(false)
+	$CollisionShape2D.set_deferred("disabled", true)
+	animated_sprite.play("Idle")
+	animated_sprite.modulate = Color.WHITE
+	var tw := create_tween().set_parallel(true)
+	tw.tween_property(self, "global_position:x", target.x, 0.7).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
+	tw.tween_property(animated_sprite, "scale", _base_scale * 0.15, 0.9).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+	tw.tween_property(animated_sprite, "modulate:a", 0.0, 0.9).set_delay(0.2)
 
 # À appeler depuis n'importe où : chute, lave... (ex: body.die()). Tue Bingo même s'il est invincible.
 func die(delay: float = RESPAWN_DELAY) -> void:

@@ -24,6 +24,8 @@ func _on_body_entered(body: Node2D) -> void:
 	if GameData.keys >= keys_needed and not boss_alive:
 		opened = true
 		sprite.texture = open_texture
+		if body.has_method("enter_portal"):
+			body.enter_portal(global_position)   # Bingo est aspiré par le portail et disparaît
 		open_sound.play()
 		await get_tree().create_timer(1.5).timeout
 		if next_scene.ends_with("main_menu.tscn") or next_scene.ends_with("ending.tscn"):
