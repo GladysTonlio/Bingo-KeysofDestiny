@@ -4,3 +4,5 @@
 
 # Version exportee du jeu (le .exe va dans une Release GitHub, pas dans le depot)
 build/
+*.exe
+*.zip
