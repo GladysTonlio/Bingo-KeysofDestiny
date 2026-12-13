@@ -137,9 +137,12 @@ func _check_player_contact() -> void:
 			continue
 		var shape: CollisionShape2D = body.get_node("CollisionShape2D")
 		var feet: float = shape.global_position.y + (shape.shape as CapsuleShape2D).height / 2.0
-		var from_above: bool = body.velocity.y > 0.0 and feet < $CollisionShape2D.global_position.y - 4.0
+		# « Sur la tête » = les pieds de Bingo sont au-dessus du centre du boss (même s'il est posé
+		# dessus et ne tombe plus), sauf s'il monte très vite.
+		var from_above: bool = feet < $CollisionShape2D.global_position.y - 6.0 and body.velocity.y > -150.0
 		if from_above:
 			body.velocity.y = BOUNCE
+			body.invuln_time = maxf(body.invuln_time, 0.6)   # pas de coup pendant le rebond
 			if invuln <= 0.0:
 				_take_damage()
 		else:
