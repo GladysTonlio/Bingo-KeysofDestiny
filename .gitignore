@@ -1,3 +1,8 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Version exportee du jeu (le .exe va dans une Release GitHub, pas dans le depot)
+build/
+*.exe
+*.zip
