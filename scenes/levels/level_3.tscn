@@ -974,6 +974,11 @@ stream = ExtResource("x32")
 position = Vector2(2144, 357)
 script = ExtResource("x33")
 
+[node name="BossIce" parent="." instance=ExtResource("boss_ice")]
+position = Vector2(8740, 395)
+min_x = 8420.0
+max_x = 9080.0
+
 [node name="Portal" type="Area2D" parent="." unique_id=344725850]
 position = Vector2(9248, 332)
 script = ExtResource("x35")

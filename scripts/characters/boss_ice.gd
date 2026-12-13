@@ -9,11 +9,11 @@ const GRAVITY := 900.0
 const BOUNCE := -480.0
 const WIN_SOUND = preload("res://assets/audio/sfx/sfx_win.wav")
 
-@export var max_hp := 5
+@export var max_hp := 3
 @export var min_x := 8420.0      # limites de l'arène (position X du monde)
 @export var max_x := 9080.0
-@export var walk_speed := 70.0
-@export var coin_reward := 15
+@export var walk_speed := 55.0
+@export var coin_reward := 10
 
 var hp := 5
 var direction := -1
@@ -103,11 +103,11 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity.y += GRAVITY * delta
 	else:
-		velocity.x = direction * (walk_speed + rage * 25.0)
+		velocity.x = direction * (walk_speed + rage * 12.0)
 		jump_timer -= delta
 		if jump_timer <= 0.0:
 			_hop_toward_player()
-			jump_timer = maxf(randf_range(1.8, 3.0) - rage * 0.25, 0.9)
+			jump_timer = maxf(randf_range(2.6, 3.8) - rage * 0.3, 1.6)
 
 	move_and_slide()
 
@@ -128,8 +128,8 @@ func _hop_toward_player() -> void:
 	var player := get_tree().get_first_node_in_group("player")
 	if player != null:
 		direction = 1 if player.global_position.x > global_position.x else -1
-	velocity.y = -520.0
-	velocity.x = direction * 260.0
+	velocity.y = -430.0
+	velocity.x = direction * 170.0
 
 func _check_player_contact() -> void:
 	for body in hitbox.get_overlapping_bodies():
@@ -137,7 +137,7 @@ func _check_player_contact() -> void:
 			continue
 		var shape: CollisionShape2D = body.get_node("CollisionShape2D")
 		var feet: float = shape.global_position.y + (shape.shape as CapsuleShape2D).height / 2.0
-		var from_above: bool = body.velocity.y > 0.0 and feet < $CollisionShape2D.global_position.y - 8.0
+		var from_above: bool = body.velocity.y > 0.0 and feet < $CollisionShape2D.global_position.y - 4.0
 		if from_above:
 			body.velocity.y = BOUNCE
 			if invuln <= 0.0:
@@ -147,7 +147,7 @@ func _check_player_contact() -> void:
 
 func _take_damage() -> void:
 	hp -= 1
-	invuln = 1.0
+	invuln = 1.2
 	_bar.value = hp
 	stomp_sound.play()
 	if hp <= 0:
@@ -155,8 +155,8 @@ func _take_damage() -> void:
 		return
 	# petit « aïe » du boss
 	var tw := create_tween()
-	tw.tween_property(sprite, "scale", Vector2(1.9, 1.1), 0.08)
-	tw.tween_property(sprite, "scale", Vector2(1.5, 1.5), 0.2).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tw.tween_property(sprite, "scale", Vector2(1.3, 0.75), 0.08)
+	tw.tween_property(sprite, "scale", Vector2(1.0, 1.0), 0.2).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 
 func _die() -> void:
 	dead = true
@@ -171,7 +171,7 @@ func _die() -> void:
 	defeated.emit()
 	sprite.modulate = _base_modulate
 	var tw := create_tween().set_parallel(true)
-	tw.tween_property(sprite, "scale", Vector2(2.4, 0.2), 0.9).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+	tw.tween_property(sprite, "scale", Vector2(1.6, 0.15), 0.9).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
 	tw.tween_property(sprite, "modulate:a", 0.0, 0.9)
 	await tw.finished
 	queue_free()
