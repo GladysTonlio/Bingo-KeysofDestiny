@@ -103,6 +103,11 @@ func begin_level() -> void:
 	boost_time_left = 0.0
 	var scene := get_tree().current_scene
 	if scene != null and scene.scene_file_path != "":
+		var n := level_number(scene.scene_file_path)
+		if n > 0 and keys < n - 1:
+			# Niveau lancé « hors ordre » (ex. test depuis l'éditeur) : on ne touche pas à la vraie sauvegarde
+			push_warning("Niveau %d lancé avec %d clé(s) : sauvegarde non modifiée." % [n, keys])
+			return
 		save_progress(scene.scene_file_path)
 
 # « Recommencer » : on rejoue le niveau avec les pièces et les clés qu'on avait en y entrant
@@ -143,17 +148,33 @@ func restore_checkpoint() -> void:
 # ==============================
 # SYSTEME DE SAUVEGARDE
 # ==============================
+# Un seul fichier JSON. Il est écrit au début de chaque niveau (voir begin_level) et effacé à la fin du jeu.
+# - L'éditeur Godot et le jeu exporté utilisent chacun leur fichier, pour ne pas s'écraser.
+# - Une sauvegarde incohérente (niveau inconnu, clés qui ne correspondent pas au niveau) est ignorée.
+# - L'écriture passe par un fichier temporaire, pour ne jamais laisser un fichier à moitié écrit.
 
-const SAVE_PATH := "user://save_game.json"
+const SAVE_VERSION := 2
+const SAVE_PATH_GAME := "user://save_game.json"
+const SAVE_PATH_EDITOR := "user://save_game_editor.json"
 
 var saved_scene := ""
+var _save_path := SAVE_PATH_EDITOR if OS.has_feature("editor") else SAVE_PATH_GAME
 
+# « res://scenes/levels/level_2.tscn » -> 2   (0 si ce n'est pas un niveau)
+func level_number(path: String) -> int:
+	if not path.begins_with(LEVELS_DIR):
+		return 0
+	var rx := RegEx.new()
+	rx.compile("level_(\\d+)\\.tscn$")
+	var m := rx.search(path)
+	return int(m.get_string(1)) if m else 0
 
 func save_progress(scene_path: String) -> void:
 	save_checkpoint()
 	saved_scene = scene_path
 
 	var save_data := {
+		"version": SAVE_VERSION,
 		"saved_scene": saved_scene,
 		"coins": coins,
 		"keys": keys,
@@ -163,58 +184,85 @@ func save_progress(scene_path: String) -> void:
 		"play_time": play_time
 	}
 
-	var file := FileAccess.open(SAVE_PATH, FileAccess.WRITE)
+	if _write_save(save_data):
+		print("Progression sauvegardée : ", saved_scene)
 
+func _write_save(data: Dictionary) -> bool:
+	var tmp_path := _save_path + ".tmp"
+	var file := FileAccess.open(tmp_path, FileAccess.WRITE)
 	if file == null:
 		push_error("Impossible de sauvegarder la progression.")
-		return
-
-	file.store_string(JSON.stringify(save_data))
+		return false
+	file.store_string(JSON.stringify(data))
 	file.close()
+	# on remplace l'ancien fichier d'un coup ; si le renommage échoue, on écrit directement
+	if DirAccess.rename_absolute(tmp_path, _save_path) != OK:
+		var direct := FileAccess.open(_save_path, FileAccess.WRITE)
+		if direct == null:
+			push_error("Impossible de sauvegarder la progression.")
+			return false
+		direct.store_string(JSON.stringify(data))
+		direct.close()
+		DirAccess.remove_absolute(tmp_path)
+	return true
 
-	print("Progression sauvegardée : ", saved_scene)
-
-
-func load_progress() -> String:
-	if not FileAccess.file_exists(SAVE_PATH):
-		return ""
-
-	var file := FileAccess.open(SAVE_PATH, FileAccess.READ)
-
+# Lit et vérifie la sauvegarde. Retourne {} si elle n'existe pas ou n'est pas valide.
+func _read_save() -> Dictionary:
+	if not FileAccess.file_exists(_save_path):
+		return {}
+	var file := FileAccess.open(_save_path, FileAccess.READ)
 	if file == null:
-		return ""
-
+		return {}
 	var content := file.get_as_text()
 	file.close()
 
 	var data = JSON.parse_string(content)
-
 	if typeof(data) != TYPE_DICTIONARY:
+		return {}
+
+	var path := str(data.get("saved_scene", ""))
+	var n := level_number(path)
+	if n <= 0 or not ResourceLoader.exists(path):
+		return {}
+	var k := clampi(int(data.get("keys", 0)), 0, TOTAL_KEYS)
+	if k < n - 1:
+		return {}   # incohérent : au niveau n, on doit déjà avoir n-1 clés
+
+	return {
+		"saved_scene": path,
+		"coins": maxi(int(data.get("coins", 0)), 0),
+		"keys": k,
+		"enemies_killed": maxi(int(data.get("enemies_killed", 0)), 0),
+		"deaths": maxi(int(data.get("deaths", 0)), 0),
+		"hits_taken": maxi(int(data.get("hits_taken", 0)), 0),
+		"play_time": maxf(float(data.get("play_time", 0.0)), 0.0),
+	}
+
+# Charge la sauvegarde dans GameData. Retourne la scène du niveau à lancer, ou "" s'il n'y a rien de valide.
+func load_progress() -> String:
+	var data := _read_save()
+	if data.is_empty():
 		return ""
 
-	saved_scene = str(data.get("saved_scene", ""))
-	coins = int(data.get("coins", 0))
-	keys = int(data.get("keys", 0))
-	enemies_killed = int(data.get("enemies_killed", 0))
-	deaths = int(data.get("deaths", 0))
-	hits_taken = int(data.get("hits_taken", 0))
-	play_time = float(data.get("play_time", 0.0))
+	saved_scene = data["saved_scene"]
+	coins = data["coins"]
+	keys = data["keys"]
+	enemies_killed = data["enemies_killed"]
+	deaths = data["deaths"]
+	hits_taken = data["hits_taken"]
+	play_time = data["play_time"]
 	coins_changed.emit(coins)
 	keys_changed.emit(keys)
 
 	save_checkpoint()
 	return saved_scene
 
-
 func has_save() -> bool:
-	return FileAccess.file_exists(SAVE_PATH)
-
+	return not _read_save().is_empty()
 
 func delete_save() -> void:
-	if FileAccess.file_exists(SAVE_PATH):
-		DirAccess.remove_absolute(
-			ProjectSettings.globalize_path(SAVE_PATH)
-		)
-
+	for path in [_save_path, _save_path + ".tmp"]:
+		if FileAccess.file_exists(path):
+			DirAccess.remove_absolute(ProjectSettings.globalize_path(path))
 	saved_scene = ""
 	print("Sauvegarde supprimée.")

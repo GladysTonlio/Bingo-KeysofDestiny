@@ -31,6 +31,22 @@ func _ready() -> void:
 	%PlayButton2.disabled = not GameData.has_save()
 
 func _on_play_pressed() -> void:
+	if not GameData.has_save():
+		_start_new_game()
+		return
+	# une partie sauvegardée existe : on demande avant de l'effacer
+	var d := ConfirmationDialog.new()
+	d.title = "Nouvelle partie"
+	d.dialog_text = "Une partie sauvegardée existe.\nCommencer une nouvelle partie l'effacera.\nContinuer ?"
+	d.ok_button_text = "Nouvelle partie"
+	d.cancel_button_text = "Annuler"
+	d.confirmed.connect(_start_new_game)
+	d.confirmed.connect(d.queue_free)
+	d.canceled.connect(d.queue_free)
+	add_child(d)
+	d.popup_centered()
+
+func _start_new_game() -> void:
 	GameData.reset_all()
 	%PlayButton.disabled = true
 	%PlayButton.text = "Chargement..."
